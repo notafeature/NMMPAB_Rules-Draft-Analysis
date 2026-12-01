@@ -251,7 +251,7 @@ DOCUMENTS = [
                 "didactic hours, stated in plain language",
         "status": "current",
         "notes": "Five pages. Not published on this site; its figures are stated in full on "
-                 "<a href=\"recommendation.html\">The committee recommendation</a>",
+                 "<a href=\"history/recommendation.html\">The committee recommendation</a>",
     },
     {
         "slug": "rules-draft-2026-07-23-published",
@@ -420,7 +420,7 @@ DOCUMENTS = [
         "chain": True,
         "notes": "9 pages. Origin of the 100 and 120 practicum hours and the 20 supervisory "
                  "hours. Compared provision by provision on "
-                 "<a href=\"changes.html\">Section by section</a>",
+                 "<a href=\"history/changes.html\">Section by section</a>",
     },
     {
         "slug": "recording-2026-06-12-committee",
@@ -582,10 +582,10 @@ EVENTS = [
              "social, cultural, and historical topic and the SERT topic move into it from the New "
              "Mexico module, with the Native American wording unchanged, 7.35.3.18 (A) and (B)(1), "
              "p. 12. The practicum hours are unchanged.",
-             "hours.html", "The training hours"),
+             "history/hours.html", "The training hours"),
             ("<b>The reciprocity practicum.</b> Two individual sessions and one group session, "
              "7.35.3.10 (D)(1), p. 5.",
-             "deferred.html", "What a practicum change touches"),
+             "history/deferred.html", "What a practicum change touches"),
             ("<b>Healing centers.</b> No person entering may possess firearms or other weapons, "
              "7.35.3.20 (B), p. 14. Staffing: one practitioner for every nine patients and one "
              "additional practitioner, facilitator, or qualified student for every three, "
@@ -624,7 +624,7 @@ EVENTS = [
                 "The revisions were proposed here and adopted, with differences, on "
                 "<a href=\"#e-2026-11-19\">November 19</a>. The response does not address the proposed "
                 "amendments to 7.35.2 NMAC. What the comments asked for, beside the response, is "
-                "on <a href=\"comments.html\">Comments and the response</a>.",
+                "on <a href=\"history/comments.html\">Comments and the response</a>.",
         "changed": [
             ("<b>The certifying clinician.</b> The department proposes to remove the certifying "
              "clinician from the rule, with its requirements at 7.35.3.18 (B) and its continuing "
@@ -662,9 +662,9 @@ EVENTS = [
             ("<b>The reciprocity practicum.</b> The department identifies the conflict between "
              "7.35.3.10 (D)(1) and 7.35.3.19 (H)(4)(b) as a typographic error and proposes "
              "that both read one group session. Response, p. 7.",
-             "deferred.html", "What a practicum change touches"),
+             "history/deferred.html", "What a practicum change touches"),
             ("<b>The practicum hours.</b> The department declines to reduce them. Response, p. 6.",
-             "hours.html", "The training hours"),
+             "history/hours.html", "The training hours"),
             ("<b>Appeals.</b> The department proposes that at 7.35.3.27 (L) the appellant bear "
              "the burden on the denial of an initial application and the department bear it on "
              "a suspension or revocation. Response, p. 10.",
@@ -760,18 +760,18 @@ EVENTS = [
              "screener and licensed provider appear nowhere in the published texts. The "
              "definitions now live in the amended 7.35.2.7, the certifying clinician's with "
              "the controlled-substance number inside it.",
-             "cs-number.html", "The controlled-substance number"),
+             "history/cs-number.html", "The controlled-substance number"),
             ("<b>The adopted rule.</b> The amendments let producers sell to healing centers, "
              "extend psilocybin transportation to certified practitioners and healing "
              "centers, and add a chain-of-custody duty on the treatment side.",
-             "changes.html", "Section by section"),
+             "history/changes.html", "Section by section"),
         ],
         "attached": ["rules-draft-2026-08-25-published",
                      "rules-7.35.2-amendments-2026-08-25-published",
                      "hearing-notice-2026-08-25"],
         "deeper": [("rule.html", "All twenty-eight sections, verbatim and annotated"),
-                   ("changes.html", "What changed from the July 23 text, provision by provision"),
-                   ("recommendation.html", "The recommendation beside the published text")],
+                   ("history/changes.html", "What changed from the July 23 text, provision by provision"),
+                   ("history/recommendation.html", "The recommendation beside the published text")],
     },
     {
         "id": "e-2026-08-21",
@@ -873,26 +873,26 @@ EVENTS = [
             ("<b>Didactic hours.</b> The recommendation sets one standard of 80 hours for both "
              "permits, with minimum hours in nine content areas, where the published text sets "
              "40. Certifying clinicians complete 8.",
-             "recommendation.html", "The committee recommendation"),
+             "history/recommendation.html", "The committee recommendation"),
             ("<b>Practicum, facilitator.</b> The recommendation reduces it from 100 hours to "
              "60, staged from well participants onward.",
-             "recommendation.html", "The committee recommendation"),
+             "history/recommendation.html", "The committee recommendation"),
             ("<b>Practicum, practitioner.</b> The recommendation reduces it from 120 hours to "
              "70, staged the same way.",
-             "recommendation.html", "The committee recommendation"),
+             "history/recommendation.html", "The committee recommendation"),
             ("<b>Hours after the practicum.</b> The published 10 hours of mentoring become 20 "
              "hours of case presentation and consultation, on two cases the student personally "
              "provided.",
-             "recommendation.html", "The committee recommendation"),
+             "history/recommendation.html", "The committee recommendation"),
             ("<b>The permit name.</b> \"Practitioner\" becomes \"Licensed Provider\".",
-             "recommendation.html", "The committee recommendation"),
+             "history/recommendation.html", "The committee recommendation"),
             ("<b>The transition pathway.</b> Applicants who complete their didactic "
              "requirements by December 31, 2027 may satisfy a reduced practicum of 40 contact "
              "hours, or an approved out-of-state practicum.",
-             "recommendation.html", "The committee recommendation"),
+             "history/recommendation.html", "The committee recommendation"),
         ],
         "attached": ["summary-recommended-rules"],
-        "deeper": [("recommendation.html",
+        "deeper": [("history/recommendation.html",
                     "The recommended figures beside the published text")],
     },
     {
@@ -915,7 +915,7 @@ EVENTS = [
              "rule.html#s10", "7.35.3.10 (D)"),
             ("<b>Certifying-clinician exam pathways.</b> The three ways to meet the in-person "
              "requirement, read into the record on July 17, appear in the published text.",
-             "cs-number.html#update", "The controlled-substance number"),
+             "history/cs-number.html#update", "The controlled-substance number"),
             ("<b>When the practicum may begin.</b> New in the published text: it may not begin "
              "until half the didactic requirements and all the simulated-patient requirements "
              "are complete.",
@@ -927,7 +927,7 @@ EVENTS = [
         ],
         "attached": ["rules-draft-2026-07-23-published"],
         "deeper": [("rule.html", "All twenty-eight sections, verbatim and annotated"),
-                   ("changes.html", "What changed, provision by provision")],
+                   ("history/changes.html", "What changed, provision by provision")],
     },
     {
         "id": "e-2026-07-17-pm",
@@ -943,11 +943,11 @@ EVENTS = [
         "changed": [
             ("<b>The deferred hours.</b> The committee took them up the same day the board sent "
              "them, and its recommendation reached the department on July 27.",
-             "recommendation.html", "The committee recommendation"),
+             "history/recommendation.html", "The committee recommendation"),
             ("<b>Dr. Anne Metz's figures.</b> In the submission the 84 didactic hours became "
              "80, the 62 to 72 practicum hours became 60 and 70, and the 20 to 30 consultation "
              "hours became 20.",
-             "recommendation.html", "The committee recommendation"),
+             "history/recommendation.html", "The committee recommendation"),
         ],
         "said": {
             "basis": "The committee transcript carries no speaker labels. The names below are "
@@ -965,7 +965,7 @@ EVENTS = [
         },
         "attached": ["nmmpab-2026-07-17-committee-transcript", "metz-recommendations-2026-07-17",
                      "metz-onepager-2026-07-17", "metz-slides-2026-07-17"],
-        "deeper": [("training-hours-record.html#july17",
+        "deeper": [("history/training-hours-record.html#july17",
                     "The July 17 committee session in full, with benchmarks and cost")],
     },
     {
@@ -978,18 +978,18 @@ EVENTS = [
         "changed": [
             ("<b>Practicum and didactic hours.</b> Sent to the Training and Education Committee "
              "by a 7-0 vote, with the definitions.",
-             "recommendation.html", "The committee recommendation"),
+             "history/recommendation.html", "The committee recommendation"),
             ("<b>The certifying-clinician controlled-substance number.</b> Kept in the rule the "
              "department puts forward, after the department took the earlier concerns to the "
              "Secretary of Health and its attorneys. The board did not vote to remove it.",
-             "cs-number.html#update", "The controlled-substance number"),
+             "history/cs-number.html#update", "The controlled-substance number"),
             ("<b>Certifying-clinician exam language.</b> The department read in revised "
              "language with three ways to meet the in-person requirement.",
-             "cs-number.html#update", "The controlled-substance number"),
+             "history/cs-number.html#update", "The controlled-substance number"),
             ("<b>A question to the department.</b> The board asked how many New Mexico "
              "providers hold prescriptive authority without the state controlled-substance "
              "number.",
-             "cs-number.html", "The controlled-substance number"),
+             "history/cs-number.html", "The controlled-substance number"),
         ],
         "said": {
             "basis": "The board transcript carries no speaker labels. The names below are fixed "
@@ -1005,7 +1005,7 @@ EVENTS = [
             ],
         },
         "attached": ["nmmpab-2026-07-17-board-transcript"],
-        "deeper": [("cs-number.html#update",
+        "deeper": [("history/cs-number.html#update",
                     "The controlled-substance number, through July 23, with the verbatim exam "
                     "language")],
     },
@@ -1018,10 +1018,10 @@ EVENTS = [
         "changed": [
             ("<b>Specialization.</b> Raised as a proposal. Nothing in the published rule "
              "creates one.",
-             "specialization.html", "Specialized domains"),
+             "history/specialization.html", "Specialized domains"),
         ],
         "attached": ["recording-2026-07-16-eolc"],
-        "deeper": [("specialization.html",
+        "deeper": [("history/specialization.html",
                     "The proposal, its hour ranges, and who raised what")],
     },
     {
@@ -1039,13 +1039,13 @@ EVENTS = [
              "rule.html#s10", "7.35.3.10 (D)"),
             ("<b>Practicum and didactic hours.</b> Tabled for the Training and Education "
              "Committee.",
-             "hours.html", "The training hours"),
+             "history/hours.html", "The training hours"),
             ("<b>The controlled-substance number.</b> Sent back to the department to weigh "
              "alternatives.",
-             "cs-number.html#record", "The controlled-substance number"),
+             "history/cs-number.html#record", "The controlled-substance number"),
             ("<b>The role name.</b> \"Diagnostic clinician\" became \"certifying clinician\" "
              "throughout the draft.",
-             "cs-number.html", "The controlled-substance number"),
+             "history/cs-number.html", "The controlled-substance number"),
             ("<b>Individual training certifications.</b> AED certification was added alongside "
              "BLS and CPR.",
              "rule.html#s9", "7.35.3.9 (E), (F)"),
@@ -1055,9 +1055,9 @@ EVENTS = [
              None, None),
         ],
         "attached": ["rules-draft-2026-07-09", "nmmpab-2026-07-09-transcript"],
-        "deeper": [("cs-number.html#record",
+        "deeper": [("history/cs-number.html#record",
                     "The full July 9 record on the controlled-substance number, by speaker"),
-                   ("training-hours-record.html#record",
+                   ("history/training-hours-record.html#record",
                     "The July 9 record on the hours")],
     },
     {
@@ -1070,7 +1070,7 @@ EVENTS = [
         "changed": [
             ("<b>The June 12 committee recommendation.</b> Accepted 3-2 and sent to the "
              "department, with three items set aside.",
-             "changes.html", "Section by section"),
+             "history/changes.html", "Section by section"),
         ],
         "said": {
             "basis": "The account below comes from a meeting-note summary. No official minutes "
@@ -1116,7 +1116,7 @@ EVENTS = [
              "rule.html#s19", "7.35.3.19"),
         ],
         "attached": ["recommendation-2026-06-12", "recording-2026-06-12-committee"],
-        "deeper": [("changes.html",
+        "deeper": [("history/changes.html",
                     "This recommendation against the department drafts, provision by provision")],
     },
     {

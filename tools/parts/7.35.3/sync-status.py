@@ -204,7 +204,7 @@ def render_strip():
 BLOCKS = [
     ("index.html", "status stand", render_stand),
     ("index.html", "status scheduled", render_scheduled),
-    ("hours.html", "status kicker", render_kicker),
+    ("history/hours.html", "status kicker", render_kicker),
     ("eligibility.html", "status legend", render_legend),
-    ("training-hours-record.html", "status strip", render_strip),
+    ("history/training-hours-record.html", "status strip", render_strip),
 ]

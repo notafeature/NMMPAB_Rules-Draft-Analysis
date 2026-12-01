@@ -54,35 +54,41 @@ MENU_DOCUMENTS = [
 ]
 
 # The nav groups. Each entry is (href, data-nav slug or None, sub-line). The
-# label comes from NAMES where a slug is given, so a name is written once.
+# label comes from NAMES where a slug is given, so a name is written once. Two
+# groups: the rule in force, and How the rule was made, the history section in
+# history/, which documents the rulemaking that produced the adopted rule.
 GROUPS = [
-    ("start", "Start here", [
+    ("rule", "The rule in force", [
         ("/", None, "Every Part of Chapter 35, and where each stands", "All parts of 7.35 NMAC"),
-        ("index.html", "index", "What is open, what is settled, what is next"),
-        ("index.html#directory", None, "Every page, in one list", "What is on this site"),
-        ("/about/", None, "Sources, method, and how to report an error", "How this site is built"),
-    ]),
-    ("provider", "Becoming a provider", [
+        ("index.html", "index", "Adopted, effective December 8, 2026"),
+        ("rule.html", "rule", "All twenty-eight sections, verbatim"),
         ("pathways.html", "pathways", "Pick where you start; the route to each permit"),
         ("eligibility.html", "eligibility", "The license-by-permit tables"),
-        ("hours.html", "hours", "The working model of the training hours"),
-        ("specialization.html", "specialization", "An overlay on a core permit, not in the rule"),
-        ("cs-number.html", "cs-number", "The certifying clinician requirement"),
-        ("deferred.html", "deferred", "Every provision a practicum change reaches"),
-    ]),
-    ("rule", "The rule", [
-        ("rule.html", "rule", "All twenty-eight sections, verbatim, annotated"),
-        ("changes.html", "changes", "What each publication changed, layer by layer"),
-        ("recommendation.html", "recommendation", "The August 21 position, beside the published text"),
-    ]),
-    ("record", "The record", [
         ("record.html", "record", "The dated chain, newest first"),
         ("record.html#documents", None, "The register: every document and its status", "All documents"),
-        ("comments.html", "comments", "What the comments asked for, and what the November 9 response proposes"),
-        ("training-hours-record.html", "training-hours-record",
+        ("index.html#directory", None, "Every page, in one list", "What is on this site"),
+        ("/about/", None, "Sources, method, and corrections", "How this site is built"),
+    ]),
+    ("history", "How the rule was made", [
+        ("history/changes.html", "changes", "What each publication changed, through the adopted rule"),
+        ("history/recommendation.html", "recommendation", "The committee's August 21 position, beside the August 25 text"),
+        ("history/comments.html", "comments", "What the comments asked for, and what the November 9 response proposed"),
+        ("history/hours.html", "hours", "The working model of the training hours during the rulemaking"),
+        ("history/training-hours-record.html", "training-hours-record",
          "July 9 through August 25, with benchmarks and community comment"),
+        ("history/deferred.html", "deferred", "Every provision a practicum change reached"),
+        ("history/cs-number.html", "cs-number", "The certifying clinician requirement the adopted rule removed"),
+        ("history/specialization.html", "specialization", "The July 16 specialized-domain proposal"),
     ]),
 ]
+
+# The banner at the top of every page in history/. Relative links are written
+# from the Part's folder; tools/sync-nav.py adds the ../ a history page needs.
+HISTORY_BANNER = (
+    'This page documents how 7.35.3 NMAC was made: the drafts, the recommendation, and the '
+    'comments that came before adoption. The rule in force is <a href="rule.html">the adopted '
+    'rule</a>, effective December 8, 2026.'
+)
 
 # The call to action sits between the groups and the Documents dropdown. It
 # carries no data-nav, so the active-page marker stays on the dropdown entry.

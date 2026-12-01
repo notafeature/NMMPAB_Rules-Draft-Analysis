@@ -179,6 +179,24 @@ Replace its content with a redirect stub (copy one at the root of `docs/`) point
 page that now owns the content by root-absolute path, with the anchor. Remove it from `sync-nav.py`. `check-site.py` verifies the
 stub's target and anchor exist.
 
+### 3.2a Move a page into a Part's history section
+
+When a rule is adopted, a page that compared proposals documents how the rule was made and
+moves, unedited, into `docs/<part>/history/`.
+
+1. `git mv` the page into `docs/<part>/history/`. Prefix its relative links to the Part's own
+   pages with `../`; links to pages that moved with it stay as they are. Change no prose.
+2. Write a redirect stub at the old address pointing at `history/<slug>.html`, with
+   `<script>location.replace("history/<slug>.html"+location.hash);</script>` after the
+   meta refresh so an anchor still lands. Re-point every root stub that named the old address
+   at the new one directly; a stub never points at a stub.
+3. Move the page's entry in `GROUPS` to the How the rule was made group with an
+   `history/<slug>.html` href, and set `HISTORY_BANNER` if the Part has none. Re-point any
+   record or status data that links the page (`BLOCKS` in the status data names pages by
+   path).
+4. Run every sync tool, with a `REVISIONS` entry saying where the page moved, then
+   `check-site.py`, which fails until the banner, the menu, the stubs, and every anchor agree.
+
 ### 3.3 Add a document
 
 Follow `UPDATING.md`, Event A or C: the PDF into `docs/documents/` with a dated name, the
