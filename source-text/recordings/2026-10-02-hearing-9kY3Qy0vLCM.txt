@@ -1,0 +1,3645 @@
+[00:00:03] All right. And the recording has
+[00:00:04] started.
+[00:00:05] >> Thank you.
+[00:00:06] This hearing of the New Mexico
+[00:00:08] Department of Health will now come to
+[00:00:09] order. I would like to welcome you to
+[00:00:12] the public hearing on the proposed new
+[00:00:14] rule 7.35.3
+[00:00:17] NMAC, the New Mexico psilocybin program,
+[00:00:21] in particular patients certifying
+[00:00:22] clinicians, practitioners, facilitators,
+[00:00:25] healing centers,
+[00:00:27] other approved locations and educational
+[00:00:29] programs, and also proposed amendments
+[00:00:32] to rule section 7.35.2.7,
+[00:00:37] 7.35.2.10,
+[00:00:40] and 735.224
+[00:00:43] NMAC.
+[00:00:44] My name is Craig Erickson and I've been
+[00:00:46] appointed by
+[00:00:48] by New Mexico Department of Health
+[00:00:49] Cabinet Secretary Gina DeBlasi to act as
+[00:00:52] the hearing officer in this matter
+[00:00:54] today, and I'll be presiding over the
+[00:00:56] hearing.
+[00:00:58] Uh
+[00:00:59] Deputy General Counsel Chris Woodward
+[00:01:02] will be advising the department in this
+[00:01:03] proceeding, and Dominic Zerillo,
+[00:01:05] director of the Center for Medical
+[00:01:07] Cannabis and Psilocybin, will provide a
+[00:01:10] brief summary of what is happening in
+[00:01:11] the proposed new rule and the proposed
+[00:01:14] amendments to 7.35.2
+[00:01:17] NMAC.
+[00:01:19] Pursuant to notice, this matter is being
+[00:01:21] heard the second day of October 2026 via
+[00:01:24] an in-person hearing as well as a live
+[00:01:26] web web conference platform and via
+[00:01:29] telephone.
+[00:01:31] Also pursuant to notice, the public has
+[00:01:33] been given the opportunity to comment on
+[00:01:35] the proposed rule in and the proposed
+[00:01:38] amendments to the rule
+[00:01:40] in person and via live web conference
+[00:01:44] platform and telephonically.
+[00:01:46] The opportunity was also given to the
+[00:01:48] public to submit written comments to the
+[00:01:51] close of business today.
+[00:01:53] This is a recorded proceeding. The time
+[00:01:56] is approximately 9:07 a.m.
+[00:02:00] This hearing I mean this proceeding is
+[00:02:02] held in accordance with New Mexico
+[00:02:05] statute
+[00:02:06] section 9-7-6E
+[00:02:09] of the Department of Health Act
+[00:02:13] and
+[00:02:15] uh sections 20 section 26 2D 7 of the
+[00:02:19] Medical Psilocybin Act
+[00:02:22] which requires that the department
+[00:02:23] promulgate requirements, restriction,
+[00:02:26] and limitation of the psilocybin program
+[00:02:29] as well as necessary training, safety
+[00:02:31] protocols, best practices, and
+[00:02:33] requirements for data collection.
+[00:02:36] We'll proceed with the hearing in the
+[00:02:38] following manner. Dr. Zirolo will give a
+[00:02:41] brief introduction regarding the
+[00:02:42] proposed rule and the amendments to the
+[00:02:45] uh
+[00:02:46] subsections the second subsection of the
+[00:02:48] rule. Mr. Woodwill will move to enter
+[00:02:52] exhibits into the record and then we'll
+[00:02:54] take public comments on each section
+[00:02:56] from those who wish to offer comments.
+[00:02:59] I will remind those given today that
+[00:03:01] this is here this hearing is being
+[00:03:02] recorded and before you speak, please
+[00:03:05] state for the record your phone name and
+[00:03:07] who you represent if you're here on
+[00:03:08] behalf of some entity.
+[00:03:11] There will be a five minute limitation
+[00:03:13] on the length of public comments, so
+[00:03:15] please keep that in mind as well. And
+[00:03:17] there's a very handy
+[00:03:19] instrument over here that has it's like
+[00:03:21] a stop light
+[00:03:24] and it gives you a warning and then
+[00:03:26] tells you when to stop.
+[00:03:28] I haven't seen that before.
+[00:03:31] [gasps]
+[00:03:32] The department is not bound by the
+[00:03:33] formal evidence rules of evidence during
+[00:03:35] these proceedings. However, the hearing
+[00:03:37] officer may in his discretion exclude
+[00:03:41] evidence that is incompetent,
+[00:03:43] irrelevant, immaterial, or unduly
+[00:03:45] repetitious.
+[00:03:47] The hearing officer may take notice of
+[00:03:49] judicially cognizable technical or
+[00:03:52] scientific facts within the department's
+[00:03:54] specialized knowledge as well.
+[00:03:57] This public hearing is intended to
+[00:03:59] provide the public with an opportunity
+[00:04:01] to voice opinions on the proposed rule
+[00:04:03] and amendments to the rules.
+[00:04:07] At this point, I think we're ready for
+[00:04:08] Dr. Zarello to introduce the rule to the
+[00:04:12] hearing and we'll move on from there.
+[00:04:18] >> Thank you. And thank you everybody both
+[00:04:20] here in person and online for attending.
+[00:04:24] We appreciate all the work and the
+[00:04:25] effort that has gone into the creation
+[00:04:27] of these rules and we really do
+[00:04:30] appreciate everything that has happened
+[00:04:33] for the last year and some.
+[00:04:36] We have had over 75 public meetings
+[00:04:40] between committees and board meetings in
+[00:04:43] order to go through the different
+[00:04:44] aspects of not only this rule but also
+[00:04:47] the previous rule and future rules that
+[00:04:49] are in the making at the moment,
+[00:04:51] specifically with regard to the
+[00:04:53] Treatment Equity Fund. This hearing is
+[00:04:55] not with regard to the Treatment Equity
+[00:04:57] Fund.
+[00:04:59] This rule is with regard to the proposed
+[00:05:02] this hearing is with regard to the
+[00:05:04] proposed rule for the patients,
+[00:05:06] certifying clinicians, practitioners,
+[00:05:09] facilitators, healing centers, other
+[00:05:11] approved locations, and educational
+[00:05:13] programs with Title 7 Chapter 35 Part 3.
+[00:05:19] So
+[00:05:21] Part 8 of this includes the patient
+[00:05:23] enrollment application process, which is
+[00:05:26] a section that defines and outlines what
+[00:05:29] patients will need to do to be
+[00:05:31] registered for the program.
+[00:05:33] As a note, this is a registration. The
+[00:05:36] department is not actually going to be
+[00:05:39] approving
+[00:05:41] the the medical qualifications of the
+[00:05:43] patient. It is simply to register the
+[00:05:46] patient to ensure that they have met the
+[00:05:48] requirements for the program.
+[00:05:52] Part 9 is certifying clinician,
+[00:05:54] practitioner, and facilitator
+[00:05:56] application. This section outlines the
+[00:05:59] requirements for those different
+[00:06:01] positions and what they will need to do
+[00:06:04] to become certified.
+[00:06:07] The application [clears throat]
+[00:06:08] process for certification as a
+[00:06:10] certifying clinician, practitioner or
+[00:06:13] facilitator based on educational
+[00:06:15] programs from other jurisdiction. This
+[00:06:18] section outlines the different ways that
+[00:06:21] people who have been trained and
+[00:06:23] educated in other jurisdictions such as
+[00:06:26] Colorado, Oregon, Australia, Canada in
+[00:06:30] their approved programs and other
+[00:06:32] programs that are deemed to match the
+[00:06:35] requirements in New Mexico can actually
+[00:06:37] obtain
+[00:06:39] certification in New Mexico. This will
+[00:06:41] allow for providers to not have to
+[00:06:45] duplicate those requirements in New
+[00:06:47] Mexico in order to be able to practice
+[00:06:49] and be a part of the program.
+[00:06:52] Application process for healing centers
+[00:06:55] and other approved locations. This is
+[00:06:57] section 11. This portion goes through
+[00:07:01] what the process is for the application
+[00:07:03] for the healing centers where
+[00:07:05] individuals will be able to receive
+[00:07:07] treatment for psilocybin. It also
+[00:07:09] includes for other locations to allow
+[00:07:12] for if there is not a healing center or
+[00:07:15] a defined healing center in an area for
+[00:07:18] other locations to be utilized for
+[00:07:20] patients to be able to receive
+[00:07:22] treatment.
+[00:07:26] Section 12 is the application process
+[00:07:29] for the psilocybin educational programs
+[00:07:32] that develop in New Mexico.
+[00:07:34] This section outlines what those
+[00:07:36] requirements are including the
+[00:07:40] what their requirements are for their
+[00:07:41] instructors, outlining what those
+[00:07:44] those programs will need to do in order
+[00:07:47] to enroll students, the records that
+[00:07:49] they need to maintain and it also allows
+[00:07:53] for the approval, the time period that
+[00:07:56] they will be approved.
+[00:07:58] The requirements and prohibitions for
+[00:08:00] certifying clinicians, practitioners and
+[00:08:03] facilitators.
+[00:08:05] This is section 13 and it through the
+[00:08:08] requirements
+[00:08:09] for the scopes of work for those
+[00:08:11] certifying clinicians and to ensure that
+[00:08:14] there is a clinician-patient
+[00:08:16] relationship. It also goes through the
+[00:08:18] requirements for telemedicine.
+[00:08:22] Section 14 authorized possession,
+[00:08:25] purchase or sale of medical psilocybin
+[00:08:28] by practitioners, facilitators, healing
+[00:08:30] centers, oh, healing center owners and
+[00:08:33] employees, chain of custody. This
+[00:08:35] section outlines what needs to be
+[00:08:37] recorded in order to ensure that as
+[00:08:41] medical psilocybin is provided to the
+[00:08:43] patients through those practitioners and
+[00:08:46] the healing centers that they have the
+[00:08:47] legal ability to do so under in New
+[00:08:50] Mexico.
+[00:08:53] Section 15 psilocybin educational
+[00:08:56] programs required reporting and
+[00:08:58] curricula approval. This section goes
+[00:09:01] through what the educational programs
+[00:09:04] will need to submit for their approval
+[00:09:06] and certification and requiring their uh
+[00:09:10] any reports of updates to their
+[00:09:12] curriculum and their program.
+[00:09:15] Section 16 requirements for third-party
+[00:09:18] evaluators of educational programs.
+[00:09:22] This section outlines uh how educational
+[00:09:25] programs will need to evaluate their
+[00:09:27] curricula to determine the efficacy and
+[00:09:30] the veracity and the validity of how
+[00:09:33] their programs and the curricula are
+[00:09:35] implemented.
+[00:09:38] Educational programs mentoring
+[00:09:40] requirements and record keeping.
+[00:09:42] This section goes through uh the aspects
+[00:09:46] of what the educational program
+[00:09:48] requirements are to retain records and
+[00:09:52] the options that they need to offer with
+[00:09:54] regard to uh with regard to mentoring
+[00:09:57] and this would be after pay uh after the
+[00:10:00] uh educators and the providers have gone
+[00:10:03] through their programs, additional
+[00:10:05] mentoring that they provide to those
+[00:10:08] providers.
+[00:10:14] Section 18, educational requirements for
+[00:10:17] certifying clinicians, practitioners,
+[00:10:20] and facilitators. This section goes
+[00:10:22] through the requirements of what
+[00:10:24] training is necessary for the different
+[00:10:27] levels of certification of providers,
+[00:10:29] whether it be the certifying clinician,
+[00:10:32] provider, or facilitator, and goes
+[00:10:35] through in
+[00:10:36] uh the different categories and topics
+[00:10:38] that need to be presented in the
+[00:10:41] curriculum for the educational programs.
+[00:10:45] Section 19, practicum requirements for
+[00:10:48] practitioners and facilitators. This
+[00:10:50] section goes through the various
+[00:10:53] requirements for individuals who wish to
+[00:10:56] be certified as facilitators and uh
+[00:11:00] practitioners. Goes through what hours
+[00:11:03] they are required to have, what the
+[00:11:05] restrictions are regarding that, and
+[00:11:07] what the abilities are, including the
+[00:11:09] minimum number of of practicum hours,
+[00:11:12] the evaluation, supervision hours, and
+[00:11:16] uh what the standards should be.
+[00:11:20] Section 20, requirements for healing
+[00:11:22] centers and other approved locations.
+[00:11:25] This section goes through the
+[00:11:26] requirements for healing centers to be
+[00:11:29] approved, what they need to uh have in
+[00:11:32] their facilities, the cautions and
+[00:11:35] precautions that they need to take, and
+[00:11:37] the ability for them to respond to
+[00:11:40] emergencies that may occur.
+[00:11:44] Section 21, department evaluation and
+[00:11:47] assessment of psilocybin educational
+[00:11:49] programs, healing centers, and other
+[00:11:52] approved locations.
+[00:11:55] This allows for the department to
+[00:11:57] conduct site visits to review materials
+[00:12:00] that are submitted by these certified
+[00:12:02] locations and to ensure that those
+[00:12:04] locations are safe and are actually
+[00:12:07] being uh are are safe for the patients
+[00:12:10] and for those um
+[00:12:13] uh practitioners and facilitators who
+[00:12:15] are conducting
+[00:12:17] administration and or therapy in those
+[00:12:20] areas.
+[00:12:22] Section 22 prohibitions and limitations
+[00:12:25] for qualified patients.
+[00:12:27] This section and certificants. This
+[00:12:30] section goes over what patients and
+[00:12:32] certificants are able and allowed to do
+[00:12:35] under the law and under the Medical
+[00:12:37] Psilocybin Act.
+[00:12:39] Section 25 prohibition against dual
+[00:12:42] ownership in certificant and permittee.
+[00:12:45] This section outlines that a certificate
+[00:12:47] or person who holds an ownership
+[00:12:50] shall not also hold an ownership for a
+[00:12:52] permit.
+[00:12:55] Section 24 complaints to the department.
+[00:12:59] This section outlines the requirement
+[00:13:01] that complaints will may be submitted
+[00:13:05] to the department and the methodology
+[00:13:07] for those submissions.
+[00:13:10] Section 25 informal administrative
+[00:13:13] review or denied patient applications.
+[00:13:16] This section goes through the
+[00:13:17] possibility of if applications are
+[00:13:19] denied for any reason that the what the
+[00:13:22] procedures are for that administrative
+[00:13:25] review of the application and for final
+[00:13:29] determination.
+[00:13:31] Section 26 voluntary withdrawal from
+[00:13:34] enrollment or relinquishment of
+[00:13:36] certification. This section allows for
+[00:13:39] the ability for a certificate or a
+[00:13:41] patient to withdraw from the program at
+[00:13:43] any time in writing.
+[00:13:46] Section 27
+[00:13:48] disciplinary actions and appeal
+[00:13:50] processes for enrolled patients, patient
+[00:13:53] applicants, certificants, and applicants
+[00:13:55] for certification.
+[00:13:57] This section goes through what the
+[00:13:59] potential grounds for disciplinary
+[00:14:01] action may be and how that individual
+[00:14:04] could then request a hearing and the
+[00:14:06] timing and the logistics for that
+[00:14:09] hearing and
+[00:14:11] the procedure to ensure that that is
+[00:14:13] done through
+[00:14:14] a due process for those individuals.
+[00:14:19] And then section 28 is severability. And
+[00:14:22] what this is is this is simply states
+[00:14:24] the provision of this rule are separate
+[00:14:27] uh and severable. If any provision of
+[00:14:30] this rule is held to be invalid,
+[00:14:32] unconstitutional, or unenforceable, the
+[00:14:35] remaining
+[00:14:36] provisions shall remain in effect.
+[00:14:40] The next section is the amendments to
+[00:14:43] the previous rule um which is rule
+[00:14:47] 7.35.2.
+[00:14:50] And this really is the different um
+[00:14:53] definitions that needed to be added for
+[00:14:56] the new rule.
+[00:14:57] Uh and so the new proposed rule refers
+[00:14:59] back to this section. And so in it it
+[00:15:02] includes the items such as what are
+[00:15:04] adverse health events for reporting
+[00:15:06] purposes, what a certificate is, a
+[00:15:09] certifying clinician,
+[00:15:11] expiration date, uh and etc. Healing
+[00:15:14] centers, approved locations,
+[00:15:17] uh and goes through and outlines what
+[00:15:19] those definitions are.
+[00:15:22] The other section that has an amendment
+[00:15:26] is from rule 7.35.2
+[00:15:30] uh .24 is some clarification with regard
+[00:15:33] to the requirements for the
+[00:15:34] transportation of psilocybin to expand
+[00:15:37] that.
+[00:15:39] Uh and then at this time I turn it back
+[00:15:41] to our hearing officer. Thank you.
+[00:15:43] >> Thank you. At this time Mr. Wood will
+[00:15:46] introduce and move to place into
+[00:15:47] evidence the Department of Health
+[00:15:49] exhibits.
+[00:15:52] >> Thank you.
+[00:15:54] Uh so the department has a total of
+[00:15:55] eight exhibits that it will uh ask be
+[00:15:59] admitted into the record today.
+[00:16:01] Uh our first exhibit is the proposed new
+[00:16:04] rule 7.35.3.
+[00:16:07] Uh
+[00:16:09] and all of these exhibits are available
+[00:16:11] on the web. They're available on the
+[00:16:12] Department of Health's regulations web
+[00:16:14] page and also on the uh the state
+[00:16:17] sunshine portal. So for anybody out
+[00:16:19] there who wants to see these, these are
+[00:16:21] all up there.
+[00:16:22] So, first exhibit is the proposed new
+[00:16:24] rule 7.35.3
+[00:16:26] NMAC.
+[00:16:28] Second exhibit, exhibit two
+[00:16:31] is the proposed amendment to 7.35.2
+[00:16:37] at sections 7, 10, and 22.
+[00:16:40] As Dr. Zloba was just describing,
+[00:16:43] section seven is a definition section.
+[00:16:45] Section 10
+[00:16:48] find it. Section 10 is the general
+[00:16:50] producer requirements.
+[00:16:53] And section 24
+[00:16:55] contains requirements for transportation
+[00:16:56] of psilocybin. And so those are those
+[00:16:58] amendments are all in sort of
+[00:17:00] redline text so you can see exactly what
+[00:17:03] changed in those or what's proposed to
+[00:17:05] be changed.
+[00:17:06] Exhibit three consists of the notice of
+[00:17:09] public hearing for today's rule hearing
+[00:17:12] describing the content of the proposed
+[00:17:15] rule changes and proposed new rule
+[00:17:18] and how to submit public comment.
+[00:17:22] Exhibit four is an affidavit of
+[00:17:25] publication from the Albuquerque
+[00:17:28] Journal, a newspaper of general
+[00:17:30] circulation in the state of New Mexico.
+[00:17:32] And this is just attesting that
+[00:17:34] consistent with the State Rules Act, the
+[00:17:37] notice of hearing
+[00:17:39] was published in the Albuquerque Journal
+[00:17:41] on August 25th of this year.
+[00:17:46] Exhibit five starting at page two
+[00:17:53] is an affidavit of publication in the
+[00:17:54] New Mexico Register. The New Mexico
+[00:17:56] Register is published by the State
+[00:17:58] Records Center and Archives. It is the
+[00:18:00] official publication for all rule
+[00:18:03] notices and
+[00:18:05] rules in the state of New Mexico. And
+[00:18:07] this affidavit is just attesting
+[00:18:09] to the publication of the hearing notice
+[00:18:13] in the register.
+[00:18:15] And I believe it says, let's see, that's
+[00:18:18] issue number 16, uh, volume 37.
+[00:18:25] Exhibit six is the August 24th, 2026 uh,
+[00:18:29] letter of uh, from Secretary Gina
+[00:18:31] DeBlasi appointing uh, Craig Erickson as
+[00:18:34] the hearing officer in this matter.
+[00:18:38] Exhibit seven is an affidavit of notice
+[00:18:41] to the public, uh,
+[00:18:42] written by Jacob Clark, our paralegal,
+[00:18:45] uh, attesting to uh, the various uh, uh,
+[00:18:49] things that the Department of Health did
+[00:18:51] to provide notice of the hearing today.
+[00:18:53] Uh, the publication of the notice, uh,
+[00:18:56] the posting of the notice, and
+[00:18:58] circulation of the notice by email to
+[00:18:59] various parties.
+[00:19:01] And then exhibit eight um,
+[00:19:04] contains all of the written public
+[00:19:05] comment in this case or in this
+[00:19:08] proceeding. And as the hearing officer
+[00:19:10] just stated, um, the record will be left
+[00:19:12] open until the close of business today,
+[00:19:14] so 5:00 p.m. today. Uh, so if we receive
+[00:19:16] any additional written comments, those
+[00:19:18] will be included. I think at this point
+[00:19:20] we've received something like maybe 80
+[00:19:22] written comments, so those will all be
+[00:19:24] included within uh, that exhibit eight.
+[00:19:27] And so with that, that's all of the
+[00:19:29] department's proposed uh, exhibits, and
+[00:19:31] I would ask at this time that those
+[00:19:33] exhibits be admitted into the record.
+[00:19:37] >> Exhibit Department of Health exhibits
+[00:19:39] one through eight will be admitted into
+[00:19:42] the record and the motion is granted.
+[00:19:44] Uh, and as indicated
+[00:19:46] as indicated um, if if there are any
+[00:19:49] additional public comments that come in
+[00:19:50] today, they'll be added to the exhibit
+[00:19:53] binder as well.
+[00:19:55] Um,
+[00:19:56] at this point I think that we're ready
+[00:19:58] to begin uh,
+[00:20:00] calling for public comments. Um,
+[00:20:05] who's going to be the individual Do you
+[00:20:07] have the list of
+[00:20:09] Oh, you've got it.
+[00:20:10] >> Mhm.
+[00:20:17] >> All right. And we're going to do
+[00:20:19] everyone in person first, um,
+[00:20:21] then we will get to everyone who is
+[00:20:24] logged in online. On Teams, if you do
+[00:20:26] wish to make a public comment um on
+[00:20:29] Teams, you'll just want to raise your
+[00:20:31] hand. There is a hand icon in Teams that
+[00:20:34] says raise um and you can start getting
+[00:20:37] in the queue for that now if you'd like.
+[00:20:40] But we're going to do everyone in person
+[00:20:41] first.
+[00:20:43] Uh so it looks like first we have
+[00:20:45] let's see
+[00:20:47] uh Barack Wolf.
+[00:20:53] >> And just to remind everyone
+[00:20:55] when you approach the podium, if you
+[00:20:56] could give us your name and also if
+[00:20:59] you're representing some entity, let us
+[00:21:01] know who that is as well.
+[00:21:03] >> Certainly. How's this coming through
+[00:21:05] okay?
+[00:21:06] >> No, yeah. That one's been on the fritz,
+[00:21:07] so I will actually pass this to you.
+[00:21:09] >> Okay. Do you want to put that in there
+[00:21:11] or no? Just hold it.
+[00:21:13] How's that?
+[00:21:16] Well, somebody had to go first, so here
+[00:21:18] we go.
+[00:21:20] Um I want to thank you for the
+[00:21:21] opportunity to make a few comments and
+[00:21:24] read them into the record today. Um
+[00:21:26] Barack Wolf, w o l f f. I'm a founding
+[00:21:30] board member of End of Life Options New
+[00:21:32] Mexico. It's a nonprofit that was
+[00:21:35] created in 2021
+[00:21:38] with a mission to provide statewide
+[00:21:41] information and support about End of
+[00:21:43] Life Options, including medical aid in
+[00:21:45] dying.
+[00:21:47] I had almost 25 years of work in public
+[00:21:50] health.
+[00:21:51] That's been my major part of my career,
+[00:21:54] and I worked in rural health, EMS, and
+[00:21:56] trauma systems, and as the director of
+[00:21:58] the Public Health Division.
+[00:22:01] On retirement, I worked for 20 years as
+[00:22:03] a senior analyst at the Senate Health
+[00:22:05] and Public Affairs Committee during the
+[00:22:07] legislative sessions.
+[00:22:09] I've drafted many sets of regulations
+[00:22:11] over the years and helped implement the
+[00:22:14] programs involved with some assistance
+[00:22:16] from time to time.
+[00:22:18] Um this auditorium is familiar
+[00:22:20] territory.
+[00:22:22] EOLONew Mexico was involved in the
+[00:22:24] development of MA- MPA to a limited
+[00:22:27] extent, but we were early and strong
+[00:22:30] advocates for its passage.
+[00:22:33] Helping overcome end of life anxiety
+[00:22:35] through the use of psychedelic
+[00:22:37] medications is one of the areas of
+[00:22:39] proven efficacy, and the MPA holds a
+[00:22:43] great promise to those who we serve.
+[00:22:46] I've been involved with Dr. Lehmann's
+[00:22:48] advisory subcommittee over these past
+[00:22:50] many months and have been well impressed
+[00:22:52] with the active engagement of clinicians
+[00:22:54] and advocates working on behalf of those
+[00:22:57] who will benefit from the program.
+[00:22:59] The work of the advisory committee has
+[00:23:01] been both professional and client
+[00:23:03] focused to create a program that will
+[00:23:05] help ensure access to safe and high
+[00:23:07] quality program.
+[00:23:09] As evidenced in the numerous public
+[00:23:11] comments that we'll hear today and
+[00:23:13] online and in writing, there are several
+[00:23:16] key areas where the proposed regulations
+[00:23:19] fall short of expectations, and we're
+[00:23:21] hopeful that this hearing process will
+[00:23:23] lead to some significant changes.
+[00:23:25] The written comments from End of Life
+[00:23:27] Options New Mexico Board of Directors
+[00:23:29] have been submitted with our specific
+[00:23:31] concerns outlined and clear
+[00:23:33] recommendation for changes in the areas
+[00:23:35] of landlord notification/approval
+[00:23:39] including long-term care facilities,
+[00:23:41] which is particularly important for
+[00:23:43] people at the end of life.
+[00:23:45] Um provider certification um when these
+[00:23:48] clients have a prognosis of less than 9
+[00:23:50] months to live and are already deeply
+[00:23:52] engaged in medical care system
+[00:23:55] and participant registration um with
+[00:23:57] NMDOH.
+[00:23:59] Um I'm not going to go into detail about
+[00:24:01] those. They're in the comments. We feel
+[00:24:03] that these areas of the regs have
+[00:24:05] created some unnecessary and deleterious
+[00:24:07] burdens on people at the end of life.
+[00:24:10] And finally, I appreciate the
+[00:24:13] the dedicated uh work of the staff of
+[00:24:16] NMDOH um on this important new program
+[00:24:19] um and literally the hundreds of people
+[00:24:21] who have been actively working on
+[00:24:23] crafting this new and innovative program
+[00:24:26] which had so much potential.
+[00:24:28] My caution, based on years of
+[00:24:30] experience, is that when you request and
+[00:24:33] provide the opportunity for public
+[00:24:35] participation, you really need to be
+[00:24:38] responsive to the voices you're going to
+[00:24:40] hear.
+[00:24:41] We look forward to working with you to
+[00:24:42] move this program forward. Thanks so
+[00:24:45] much.
+[00:24:46] >> If I could ask you just one question.
+[00:24:48] >> Please.
+[00:24:49] >> Can you spell your first and last name?
+[00:24:50] I might I may be asking people to do
+[00:24:52] that.
+[00:24:53] I know we have a sign-in sheet, but I've
+[00:24:55] discovered over the years of doing this
+[00:24:57] that sometimes what people write on the
+[00:24:59] sign-in sheet is indecipherable.
+[00:25:02] So if I have any question, I'm going to
+[00:25:03] ask people to spell that out.
+[00:25:04] >> That's great. I appreciate that.
+[00:25:06] The lines are little and as we age, we
+[00:25:09] tend to scroll. So it's Barrack, b a r a
+[00:25:13] k. Wolf, w o l f f.
+[00:25:17] Thanks so much.
+[00:25:18] >> Thank you.
+[00:25:22] >> All right. And next we have Lance
+[00:25:25] Chilton.
+[00:25:29] If you If you want, I can spell their
+[00:25:31] name while I'm looking at it or ask them
+[00:25:33] to
+[00:25:34] be sure.
+[00:25:35] l a n c e
+[00:25:37] c h i l t o n.
+[00:25:41] >> Thank you.
+[00:25:42] >> Thank you. And thank you for taking my
+[00:25:44] brief comments.
+[00:25:46] [snorts] My name is Lance Chilton.
+[00:25:48] I practiced pediatrics in
+[00:25:51] New Mexico for 43 years, most of it in
+[00:25:55] Albuquerque, but also in Gallup, Taos,
+[00:25:57] and Santa Fe.
+[00:26:00] Um and um
+[00:26:01] I retired a few years ago.
+[00:26:04] Like Mr. Wolf, I am now a board member
+[00:26:07] at End of Life Options New Mexico
+[00:26:09] because I believe all of us should have
+[00:26:12] options at our lives' ends.
+[00:26:16] I'm impressed that medical evidence
+[00:26:18] suggests that psilocybin may be a good
+[00:26:21] option for some end-of-life New
+[00:26:24] Mexicans.
+[00:26:25] It may help to relieve the anxiety and
+[00:26:27] depression that people experience when
+[00:26:30] they know they are dying.
+[00:26:32] And so I was pleased to see the
+[00:26:34] legislature pass 2025 Senate Bill 219
+[00:26:39] which established this program.
+[00:26:42] Persons at the end of their lives
+[00:26:45] face daunting decisions and choices.
+[00:26:48] Psilocybin may be a partial answer to
+[00:26:51] some of these problems as long as it
+[00:26:54] isn't made unnecessarily difficult to
+[00:26:57] access this medication adding to the
+[00:27:00] problems that people face at the end of
+[00:27:02] their lives.
+[00:27:04] Unlike the use of cannabis, psilocybin
+[00:27:08] usage affects only the person to whom it
+[00:27:11] is administered. There is no vapor given
+[00:27:15] off and no residue is left on nearby
+[00:27:18] surfaces.
+[00:27:21] I urge you to ease some of the
+[00:27:23] restrictions on psilocybin's usage at
+[00:27:27] least at the end of life for patients
+[00:27:30] thought to be within their last 6 months
+[00:27:32] of life
+[00:27:33] when they have already been determined
+[00:27:35] to be eligible for hospice services.
+[00:27:38] Thank you.
+[00:27:39] >> Thank you, Dr. Truman.
+[00:27:45] And next we have Crystal C. Romero.
+[00:27:47] That's C R Y S T A L C
+[00:27:51] R O M E R O.
+[00:27:54] >> Can Chris Chris Kaskie go before me?
+[00:27:56] >> Yes. Um let's see. We'll go to Chris
+[00:27:59] Kaskie.
+[00:28:00] That is C H R I S P E S K U S
+[00:28:07] K I.
+[00:28:08] >> Thank you.
+[00:28:12] Good morning.
+[00:28:13] >> Good morning.
+[00:28:17] Would you like to stand?
+[00:28:19] No. Okay.
+[00:28:21] >> Good [snorts] morning. My name is Chris
+[00:28:22] Kaskie. I'm a Marine Corps veteran
+[00:28:24] living in Albuquerque and I'm here for
+[00:28:26] facilitator on UNM's
+[00:28:28] psilocybin study for PTSD.
+[00:28:31] About 25,000 people have now received
+[00:28:34] psychedelic care through state regulated
+[00:28:36] programs
+[00:28:38] with very few adverse events.
+[00:28:40] The Heroic Heart Project
+[00:28:43] has spent almost a decade helping
+[00:28:45] veterans prepare for and integrate
+[00:28:47] psychedelic experiences,
+[00:28:49] many of them carrying PTSD,
+[00:28:53] depression, and addiction at once.
+[00:28:56] These systems work.
+[00:28:58] Colorado built on what Oregon learned,
+[00:29:01] and both rely on what every field of
+[00:29:03] medicine already does.
+[00:29:05] The provider who knows the patient
+[00:29:07] screens them and refers out when
+[00:29:09] something exceeds their scope.
+[00:29:13] New Mexico goes further under our laws.
+[00:29:15] Licensed clinicians deliver every
+[00:29:17] treatment,
+[00:29:18] and these rules put a licensed
+[00:29:20] behavioral health provider in the room
+[00:29:22] for every dose. That's more clinical
+[00:29:24] oversight
+[00:29:25] than Oregon or Colorado required.
+[00:29:28] Yet at the front door, these rules turn
+[00:29:31] away
+[00:29:32] from all of that and toward our medical
+[00:29:34] cannabis program.
+[00:29:36] A law written nearly 20 years ago.
+[00:29:39] The laws aren't written the same.
+[00:29:42] Times have changed.
+[00:29:44] The medicine is different.
+[00:29:46] Why are we writing the same rules?
+[00:29:50] Under these rules, nobody gets in
+[00:29:52] without a prescriber signature,
+[00:29:54] a recent in-person exam, and up to 30
+[00:29:56] days waiting on state approval.
+[00:30:00] That gate doesn't add safety. Clinical
+[00:30:02] risk is dynamic. Tracking it takes an
+[00:30:05] ongoing relationship.
+[00:30:07] A one-time appointment, likely a
+[00:30:09] cash-paid video visit is a gateway, and
+[00:30:13] at a gateway, people disclose
+[00:30:15] selectively.
+[00:30:17] So I'm asking for five changes.
+[00:30:19] First, remove the controlled substance
+[00:30:21] number requirement so licensed
+[00:30:22] behavioral health providers with
+[00:30:24] diagnostic authority can certify
+[00:30:26] patients into the program.
+[00:30:28] Second, bring physicians in with
+[00:30:30] screening flags, real medical risk.
+[00:30:33] Third, strike the patient application
+[00:30:35] process The department should receive
+[00:30:38] patient information, not be the arbiters
+[00:30:41] of approval.
+[00:30:43] Fourth, allow individual sessions with
+[00:30:46] one licensed practitioner as Oregon and
+[00:30:48] Colorado do. Fifth, remove the landlord
+[00:30:51] signature requirement for treatment at
+[00:30:52] home.
+[00:30:53] I had to leave the country
+[00:30:55] to get help
+[00:30:57] and it worked.
+[00:30:58] Many don't have the capacity to do that.
+[00:31:01] This program was created so they
+[00:31:02] wouldn't have to. Dangling access just
+[00:31:05] out of reach is an insult to the
+[00:31:07] veterans and first responders who need
+[00:31:09] it.
+[00:31:10] It will leave them coping in unhealthy
+[00:31:12] ways.
+[00:31:13] They survived combat
+[00:31:15] and the calls nobody else would take,
+[00:31:17] some won't survive the wait.
+[00:31:19] Thank you.
+[00:31:20] >> Could you state your last name again?
+[00:31:23] >> Peskuski, p e s k u s k i.
+[00:31:27] >> Thank you.
+[00:31:30] And Crystal, did you want to go?
+[00:31:32] >> Perfect.
+[00:31:32] >> All right. And this is Crystal C.
+[00:31:34] Romero, c r y s t a l c r o n e r o.
+[00:31:44] >> Thank you.
+[00:31:46] Good morning.
+[00:31:47] >> Good morning.
+[00:31:48] >> My name is Crystal C. Romero. I'm an
+[00:31:51] Army National Guard
+[00:31:53] veteran
+[00:31:55] and a member of the UNM Group Psilocybin
+[00:31:57] Assisted Therapy Research Team.
+[00:32:01] I want to echo what my colleague Chris
+[00:32:04] just shared.
+[00:32:06] But I also want to ask us to think about
+[00:32:08] what is at stake beyond the regulations
+[00:32:11] themselves.
+[00:32:14] We have an extraordinary opportunity
+[00:32:17] in New Mexico to build something that
+[00:32:20] doesn't simply create access to
+[00:32:22] psilocybin
+[00:32:25] but creates safe,
+[00:32:27] ethical, equitable access to healing.
+[00:32:33] Many of the people who come through
+[00:32:34] these doors
+[00:32:36] will arrive after years,
+[00:32:39] sometimes decades,
+[00:32:41] of trauma, moral injury,
+[00:32:44] institutional betrayal,
+[00:32:47] and treatments that have not given them
+[00:32:48] the relief that they were searching for.
+[00:32:54] They are not simply consumers purchasing
+[00:32:56] a service.
+[00:32:58] They are people
+[00:33:00] placing themselves
+[00:33:01] in an incredibly vulnerable position and
+[00:33:03] trusting the system we create to protect
+[00:33:07] them.
+[00:33:09] That is why the people sitting
+[00:33:11] beside them matter.
+[00:33:13] Training matters.
+[00:33:15] Screening matters.
+[00:33:17] Preparation matters.
+[00:33:19] Integration matters.
+[00:33:22] And most of all, accountability matters.
+[00:33:26] But access matters, too.
+[00:33:29] If we build the safest program in the
+[00:33:31] country, but we make it inaccessible to
+[00:33:34] veterans like myself,
+[00:33:36] first responders,
+[00:33:39] survivors,
+[00:33:41] folks that live in the rural
+[00:33:43] areas of New Mexico, where I'm from,
+[00:33:47] and people without significant financial
+[00:33:49] resources,
+[00:33:51] then we truly haven't created
+[00:33:53] access.
+[00:33:56] So perhaps the question before us isn't
+[00:33:58] simply, how do we regulate psilocybin?
+[00:34:02] The bigger question is, what kind of
+[00:34:04] system
+[00:34:06] would we want someone to love to walk
+[00:34:08] into at the most vulnerable moment of
+[00:34:11] their life?
+[00:34:15] If we build from that question
+[00:34:18] with safety, compassion, competency, and
+[00:34:21] accessibility at the center,
+[00:34:23] I believe New Mexico has an opportunity
+[00:34:27] not merely to follow what other states
+[00:34:29] have done, but to lead.
+[00:34:32] Thank you.
+[00:34:33] >> Thank you.
+[00:34:37] >> Next we have Mary Curry,
+[00:34:40] m a r
+[00:34:41] >> c u r y.
+[00:34:56] >> Good morning, Ms. Curry.
+[00:34:57] >> Good morning.
+[00:35:05] My name is Dr. Mary Curry. Um, I've been
+[00:35:08] in New Mexico for 35 years, and I have
+[00:35:12] like a
+[00:35:14] Um,
+[00:35:15] been around the Department of Health for
+[00:35:17] a good portion of that. I was involved
+[00:35:19] in the early implementation of the HIV
+[00:35:23] AIDS program for the
+[00:35:26] um nine counties in northern New Mexico,
+[00:35:28] which was designed and rolled out as a
+[00:35:32] integrated model
+[00:35:34] that entered through behavioral health.
+[00:35:37] We called it mental health and substance
+[00:35:39] abuse services back then, but it's kind
+[00:35:41] of been collapsed to behavioral health.
+[00:35:44] And um
+[00:35:46] I also was involved in the
+[00:35:48] implementation and sustainability
+[00:35:51] of the substance abuse um
+[00:35:54] screening
+[00:35:56] S part screening
+[00:35:58] brief intervention and referral to
+[00:36:00] treatment program, which was implemented
+[00:36:03] in rural and frontier areas of New
+[00:36:05] Mexico.
+[00:36:07] Also creating an integrated model where
+[00:36:11] you could access behavioral services.
+[00:36:14] Um,
+[00:36:16] I do want to acknowledge how incredible
+[00:36:19] and amazing it is that this is happening
+[00:36:21] in New Mexico, but I've seen New Mexico
+[00:36:24] embrace
+[00:36:26] innovation and do things in a way that
+[00:36:29] has brought
+[00:36:30] national federal recognition to it, and
+[00:36:33] I think we have an opportunity for that
+[00:36:35] to happen again now.
+[00:36:38] Um, let's see.
+[00:36:42] So I know it took a lot of work, and for
+[00:36:44] all of you that are here listening that
+[00:36:46] have been part of getting this to this
+[00:36:49] point including the governor's uh
+[00:36:51] efforts.
+[00:36:52] Um I just want to say thank you.
+[00:36:56] So currently I um work
+[00:36:59] [clears throat]
+[00:36:59] I have a small software company in
+[00:37:02] integrated in behavioral health for um
+[00:37:05] child youth and family public behavioral
+[00:37:07] health services and I work as a private
+[00:37:10] practice clinician and I specialize in
+[00:37:12] the treatment of traumatic stress
+[00:37:14] and have served many veterans and active
+[00:37:17] duty
+[00:37:18] um
+[00:37:19] national guard um
+[00:37:21] primarily helicopter pilots.
+[00:37:24] Um
+[00:37:25] but my orientation in in my practice is
+[00:37:29] towards the treatment of traumatic
+[00:37:31] stress
+[00:37:32] and I think one of the things about
+[00:37:34] psilocybin treatment that is
+[00:37:37] truly mind-blowing is that it has the
+[00:37:41] potential to cure
+[00:37:43] and right now what we have is a system
+[00:37:45] that has
+[00:37:47] the potential to treat
+[00:37:50] a chronic
+[00:37:51] psychological physiological illness.
+[00:37:56] So the idea that that opportunity exists
+[00:37:59] is is really
+[00:38:03] amazing and wonderful.
+[00:38:05] Um
+[00:38:06] I'm very interested in sort of what's
+[00:38:09] going to happen in terms of
+[00:38:11] implementation through sustainability of
+[00:38:13] this model.
+[00:38:15] I'm interested in understanding what
+[00:38:17] kind of data is going to be collected,
+[00:38:19] what kind of data story
+[00:38:21] we're going to orient towards telling
+[00:38:23] here.
+[00:38:25] But I'm really here to talk about
+[00:38:28] changing a model where you enter through
+[00:38:32] uh
+[00:38:33] a client/patient
+[00:38:35] enters through uh certain screening
+[00:38:38] efforts through a certified clinician.
+[00:38:41] I'm currently on my own dime
+[00:38:44] paying $8,000 to become certified
+[00:38:48] as
+[00:38:49] um through the California Institute of
+[00:38:51] Integral Studies.
+[00:38:53] Um,
+[00:38:54] and so with the flowchart that basically
+[00:38:57] is a person is either, you know, in
+[00:38:59] treatment with somebody who's certified
+[00:39:01] or you have a collaborative role in
+[00:39:05] understanding with other clinicians
+[00:39:07] where they can be
+[00:39:09] um screened both for health issues and
+[00:39:12] psychological issues. If there's a
+[00:39:14] health issue,
+[00:39:16] the client/patient
+[00:39:19] can go to their doctor, be sure that
+[00:39:21] there's no concern about their
+[00:39:23] hypertension,
+[00:39:25] something like that.
+[00:39:27] If they're screened out medically,
+[00:39:29] they're screened out but that that isn't
+[00:39:31] a
+[00:39:32] a gateway point.
+[00:39:34] Um,
+[00:39:35] same issues with mental health
+[00:39:37] screenings, okay?
+[00:39:38] And um
+[00:39:41] so that's my main concern and it really
+[00:39:43] addresses It's been brought up here
+[00:39:45] before
+[00:39:46] um by the veterans that
+[00:39:49] um inequa- inequity to access
+[00:39:53] is really a high potential and it's
+[00:39:55] happening It happened in Oregon with the
+[00:39:58] data they have.
+[00:40:00] And the last thing I want to say is I
+[00:40:01] really hope that if it's not currently
+[00:40:04] on the table, it moves there quickly and
+[00:40:06] that's access to microdosing.
+[00:40:09] Um,
+[00:40:10] the data is very solid. So thank you for
+[00:40:13] hearing me and um
+[00:40:15] happy to contribute in any way moving
+[00:40:17] forward.
+[00:40:18] >> Just a quick question for you.
+[00:40:20] I saw this in the written materials as
+[00:40:22] well. What are
+[00:40:25] What does the phrase frontier in New
+[00:40:27] Mexico refer to?
+[00:40:28] >> Frontier is is based on population. It's
+[00:40:32] a based on population. So if you have a
+[00:40:35] certain level of population that's um
+[00:40:39] below rural, it then becomes frontier.
+[00:40:43] So if you've ever been to a reserve,
+[00:40:46] you're in the frontier.
+[00:40:48] >> I understand.
+[00:40:50] Thank you.
+[00:40:54] >> All right. And next we have Adele Getty.
+[00:40:57] I'll have you spell your name just in
+[00:40:59] case.
+[00:41:01] >> I'd like to pass it at this moment.
+[00:41:04] >> Sounds good. All right. Adele Getty
+[00:41:06] passes. Is it a b e
+[00:41:10] e l e
+[00:41:11] >> l e
+[00:41:13] >> Oh, okay.
+[00:41:14] Um and then g e t t 1 Okay, sounds good.
+[00:41:17] Um uh let's see. Next we've got Kate
+[00:41:20] O'Flaherty.
+[00:41:23] I might have said that wrong too.
+[00:41:24] >> O'Flaherty.
+[00:41:25] >> Okay, I'll have you spell it as well.
+[00:41:42] >> Good morning.
+[00:41:42] >> Good morning.
+[00:41:45] >> Do you want me to spell my name?
+[00:41:46] >> Yes.
+[00:41:47] >> My last name is O apostrophe F l a h e r
+[00:41:51] t y.
+[00:41:53] Um
+[00:41:54] >> You might want to hold the mic a little
+[00:41:56] closer to you.
+[00:41:56] >> Okay. Is that better?
+[00:41:58] >> Yeah.
+[00:41:59] >> All right. Good morning. Um
+[00:42:01] I am a resident of Oregon, the state of
+[00:42:04] Oregon.
+[00:42:05] And I'm just here visiting friends and
+[00:42:07] family. And um
+[00:42:09] I happened to be here during this
+[00:42:10] hearing, so
+[00:42:12] I decided to come. Um
+[00:42:15] I have participated in the state of
+[00:42:17] Oregon program on almost every level.
+[00:42:20] First as a cultivator,
+[00:42:22] and then as a licensed facilitator, and
+[00:42:25] then as a facilitator trainer.
+[00:42:27] Um
+[00:42:29] Excuse [clears throat] me. I hate public
+[00:42:30] speaking and I don't like talking into a
+[00:42:32] mic.
+[00:42:33] So anyway
+[00:42:35] um
+[00:42:37] after reviewing the rules
+[00:42:40] um I do appreciate that there it seems
+[00:42:42] that you value safety and access to
+[00:42:46] people who are in dire situations.
+[00:42:49] Um I do want to I guess I want echo what
+[00:42:53] a lot of people have already said and
+[00:42:56] it seems like there's a bit of
+[00:42:57] over-regulation
+[00:43:00] which might lead to some of the problems
+[00:43:04] [clears throat] that the state of Oregon
+[00:43:04] is experiencing.
+[00:43:07] Currently their department is in a
+[00:43:09] budgetary crisis and a lot of the
+[00:43:13] service centers are shutting down and a
+[00:43:15] lot of the the facilitators are dropping
+[00:43:17] out as well.
+[00:43:18] So I guess I want to urge New Mexico to
+[00:43:25] to really learn from Oregon's mistakes
+[00:43:28] and
+[00:43:30] [snorts]
+[00:43:31] I guess given that you've made it this
+[00:43:33] far with all of this the rules and
+[00:43:35] oversight
+[00:43:36] I think that it would be wise to
+[00:43:39] think about
+[00:43:40] dose dosage and
+[00:43:43] how with much lower dose
+[00:43:46] doses there's much lower risk
+[00:43:48] of adverse events. And so I think
+[00:43:51] these rules and the the safety
+[00:43:53] regulations will really only apply if
+[00:43:55] people are taking larger doses or
+[00:43:58] [clears throat] are already in a high
+[00:43:59] risk situation.
+[00:44:01] So I think that that could be a solution
+[00:44:04] to
+[00:44:06] allow more access to
+[00:44:08] folks who aren't
+[00:44:11] who generally would love the
+[00:44:14] beneficial effects of psilocybin and
+[00:44:16] could benefit from them
+[00:44:18] and also to not set the the program up
+[00:44:22] for failure.
+[00:44:27] I guess
+[00:44:28] specifically
+[00:44:31] [clears throat]
+[00:44:37] specifically
+[00:44:39] requiring
+[00:44:40] both
+[00:44:43] a facilitator and
+[00:44:46] what do you call it
+[00:44:48] a clinician but a
+[00:44:53] a practitioner
+[00:44:55] uh during sessions, I think is a little
+[00:44:57] bit
+[00:44:58] much. Um
+[00:45:00] some people don't require that much
+[00:45:01] oversight
+[00:45:04] um unless
+[00:45:07] uh they're in kind of like a higher risk
+[00:45:09] situation.
+[00:45:11] In the state of Oregon, they they
+[00:45:12] require someone to be at the on the
+[00:45:14] premises who's not in the session with
+[00:45:16] the person as as kind of a backup person
+[00:45:19] in case things
+[00:45:21] go sideways, but
+[00:45:23] um
+[00:45:23] to create
+[00:45:25] the need for more people to be in the
+[00:45:26] room at the same time is just going to
+[00:45:28] raise the costs for
+[00:45:29] both the
+[00:45:31] the um patient
+[00:45:33] as well as the whole program.
+[00:45:35] Um
+[00:45:38] secondly
+[00:45:41] [clears throat]
+[00:45:42] uh some of the requirements on
+[00:45:45] how many
+[00:45:46] uh
+[00:45:48] how many facilitators need to be present
+[00:45:50] as well as how many
+[00:45:51] of the um
+[00:45:53] practitioners need to be present during
+[00:45:55] group sessions
+[00:45:56] I think could be reduced a bit,
+[00:45:58] especially dependent on dose. Um
+[00:46:01] I really think that a lot of these rules
+[00:46:04] could all be modified
+[00:46:06] depending on dose. And I I am a huge
+[00:46:08] advocate of microdosing. I think
+[00:46:11] it's really effective. I don't think
+[00:46:12] that more psilocybin necessarily equates
+[00:46:15] to more healing.
+[00:46:17] Um it's really just dependent on the
+[00:46:19] person and their
+[00:46:21] their metabolism,
+[00:46:23] what they're going through. And it's
+[00:46:25] very specific to each person.
+[00:46:27] Uh
+[00:46:29] [clears throat]
+[00:46:30] I also was looking at the practicum
+[00:46:33] requirements and
+[00:46:35] >> You have 20 seconds.
+[00:46:36] >> Oh, okay.
+[00:46:37] Um I guess I have some notes that I
+[00:46:39] could submit online, but
+[00:46:41] overall um I guess I'll just leave it
+[00:46:43] with that. Dose dependency is is a huge
+[00:46:46] thing. And if you can create a
+[00:46:47] microdosing program, I think you'll have
+[00:46:48] a lot more success in New Mexico.
+[00:46:52] Thanks.
+[00:46:56] >> Um let's see. And uh Michael I can't
+[00:46:59] tell if you. Okay, no. Sounds good.
+[00:47:04] All right. Next we have Dr. Lida Fatemi.
+[00:47:10] L I D A F A T E M I.
+[00:47:14] >> Yes. Perfect.
+[00:47:17] Thank you so much for having me. Thank
+[00:47:18] you.
+[00:47:22] Before I begin, can we take a deep
+[00:47:25] breath together? A
+[00:47:26] deep breath full of gratitude
+[00:47:30] to be in this space together today.
+[00:47:34] Thank you.
+[00:47:35] While war, famine, natural disasters,
+[00:47:39] and the misuse of AI surveillance
+[00:47:42] touch so many corners of our world,
+[00:47:46] we get to gather here in safety
+[00:47:50] to talk about bringing medical
+[00:47:52] psilocybin and conscious healing to our
+[00:47:55] people.
+[00:47:56] Look around you. Feel your body in this
+[00:47:59] space.
+[00:48:01] This is a historic moment
+[00:48:06] for our state, for human history, and
+[00:48:09] for our planet.
+[00:48:11] I'm Dr. Lida Fatemi. I'm a
+[00:48:12] board-certified internal medicine
+[00:48:14] physician and hospice physician. I'm an
+[00:48:18] associate professor at the UNM School of
+[00:48:20] Medicine and the founder of Conscious
+[00:48:24] Physicians Psychedelics Academy.
+[00:48:27] I speak today only for myself.
+[00:48:30] As a child, I survived war in Iran and
+[00:48:34] lived under terrorism.
+[00:48:37] Psychedelics and deep personal work
+[00:48:40] helped me heal.
+[00:48:44] So I come to you as a physician and also
+[00:48:46] someone who knows firsthand what this
+[00:48:49] medicine can do. New Mexico carries deep
+[00:48:52] trauma, generational, historical, and
+[00:48:54] personal. I see this at my patients'
+[00:48:57] bedsides every day and in the of the
+[00:49:00] clinicians who care for them.
+[00:49:02] I know that same trauma in the people of
+[00:49:05] Iran, where I was born.
+[00:49:08] Our people are exhausted
+[00:49:12] and they're searching for hope.
+[00:49:15] The medical psilocybin act can be that
+[00:49:18] hope
+[00:49:19] if we let compassion write the rules
+[00:49:22] instead of control and fear.
+[00:49:26] So I ask each of us, myself included, to
+[00:49:31] test every rule with one question.
+[00:49:34] Does [snorts] this come from compassion
+[00:49:37] or from control and fear?
+[00:49:39] If it comes from fear, can we name where
+[00:49:42] that fear began
+[00:49:45] internally?
+[00:49:46] Let it go and choose differently today.
+[00:49:51] I recently brought a related message to
+[00:49:54] the FDA.
+[00:49:56] The federal government has built a fast
+[00:49:58] lane for psychedelic medicines. Review,
+[00:50:01] expanded access, and rescheduling have
+[00:50:04] all been accelerated, but no one has
+[00:50:07] built the workforce waiting at the other
+[00:50:10] end of that lane.
+[00:50:11] New Mexico will fill that gap first.
+[00:50:15] These are not medications you simply
+[00:50:17] prescribe and dispense. They touch
+[00:50:19] perception,
+[00:50:21] memory, and identity.
+[00:50:23] Yet most medical residents in this
+[00:50:26] country
+[00:50:27] have no formal training in this work.
+[00:50:30] So from a place of compassion and
+[00:50:33] safety, I urge for changes.
+[00:50:38] First, allow certifying clinician visits
+[00:50:40] by telehealth. Medicare already allows
+[00:50:43] hospice recertification visits by
+[00:50:45] telehealth. In-person requirements shut
+[00:50:48] out our rural, tribal, homebound, and
+[00:50:51] seriously ill patients, the very people
+[00:50:54] who need this most.
+[00:50:56] Second, remove the reporting step after
+[00:50:59] medical clearance. Make it a simple
+[00:51:01] referral like any other specialty and
+[00:51:04] publish a public list of certified
+[00:51:06] providers so clinicians and patients can
+[00:51:10] find care with ease.
+[00:51:13] Third, fund educational scholarships.
+[00:51:16] We did the math at our academy.
+[00:51:20] The new training requirements
+[00:51:22] cost about $20,000
+[00:51:27] per person who wants to be trained as a
+[00:51:30] facilitator in New Mexico.
+[00:51:33] Few New Mexicans can afford that.
+[00:51:36] Without scholarships or an educational
+[00:51:38] fund, we will not have a workforce
+[00:51:44] and care will never reach the
+[00:51:45] communities who need it most within the
+[00:51:48] New Mexico community. Can we have people
+[00:51:50] from other states come? Sure, but do
+[00:51:53] they understand our needs of New
+[00:51:56] Mexicans here? They won't.
+[00:51:59] Thank you.
+[00:52:01] Fourth, remove the landlord landlord
+[00:52:04] clause. No patient should have to choose
+[00:52:07] between their home and their medical
+[00:52:10] privacy.
+[00:52:11] Thank you so much and I have so much
+[00:52:14] gratitude for being here with you all.
+[00:52:18] >> Thank you.
+[00:52:18] >> Thank you.
+[00:52:22] >> And next we have Ellen Schimmels.
+[00:52:28] And e l l e n s c h i m m e l s.
+[00:52:34] >> That's right. Thank you.
+[00:52:40] Hi. Can everyone hear me okay?
+[00:52:43] All right. Hi. As he said, my name is
+[00:52:46] Ellen Schimmels and thank you for the
+[00:52:47] opportunity to speak. I'm a doctorally
+[00:52:50] prepared nurse practitioner and full
+[00:52:52] clinical professor with 30 years of
+[00:52:55] mental health experience
+[00:52:58] including 23 years on active duty in the
+[00:53:01] United States Army.
+[00:53:03] Like Dr. Mary, I'm a trained or she's
+[00:53:06] working on her training, but um I'm a
+[00:53:08] trained
+[00:53:10] psychedelic facilitator.
+[00:53:12] Also paid out of pocket for that.
+[00:53:14] Um and a therapist with the UNM group
+[00:53:17] psilocybin assisted therapy study.
+[00:53:21] I'm also a fellow in the University
+[00:53:22] Psychedelic Education Program
+[00:53:25] working with Usona and 1440 Multi
+[00:53:28] University or Multiverse I think it's
+[00:53:30] called.
+[00:53:32] So as an educator, I've taught more than
+[00:53:33] 70 courses and developed and implemented
+[00:53:36] more than 50 interdisciplinary
+[00:53:38] simulations
+[00:53:41] with a variety of clinical complexity
+[00:53:43] and decision making across graduate and
+[00:53:46] undergraduate education.
+[00:53:51] 5 months into my deployment to
+[00:53:54] Afghanistan,
+[00:53:56] I found a lump in my breast.
+[00:53:58] In 2011
+[00:54:00] I was diagnosed with breast cancer.
+[00:54:03] Almost immediately a plan of care took
+[00:54:05] shape.
+[00:54:07] My care involved primary care, surgery,
+[00:54:10] medical and radiation oncology, nursing,
+[00:54:12] pharmacy, case management, mental health
+[00:54:14] care, support groups, rehabilitation. I
+[00:54:17] had a lymphedema therapist to help me
+[00:54:20] drain lymph nodes and a genetic
+[00:54:22] counselor, a fertility specialist
+[00:54:24] because I was only 34 and still wanted
+[00:54:26] to have a child.
+[00:54:29] Homeopathy, art therapy. I was even
+[00:54:31] referred to Zumba.
+[00:54:33] And many others throughout my diagnosis,
+[00:54:35] treatment, survivorship, and recovery.
+[00:54:38] Each played a role in helping me
+[00:54:39] navigate not only my illness and
+[00:54:41] treatment, but the physical, emotional,
+[00:54:44] and practical realities of healing.
+[00:54:46] Unfortunately,
+[00:54:48] and as a mental health provider now for
+[00:54:50] almost 30 years, we don't approach
+[00:54:52] mental health care with the same
+[00:54:54] coordinated coordinated comprehensive
+[00:54:56] model that we use for conditions such as
+[00:54:59] cancer.
+[00:55:00] Mental health patients often navigate
+[00:55:03] fragmented care alone, moving between
+[00:55:06] providers, trying multiple treatments,
+[00:55:09] sometimes with limited response, and few
+[00:55:11] sustained options.
+[00:55:13] For the mental health or for the
+[00:55:16] For the New Mexico Medical Psilocybin
+[00:55:18] Model, we can do this differently. We
+[00:55:20] have the opportunity to make this a
+[00:55:21] community initiative from the beginning,
+[00:55:24] and this starts with how we approach
+[00:55:25] education.
+[00:55:27] We should not introduce another
+[00:55:28] treatment into an already fragmented
+[00:55:31] system without educational
+[00:55:32] infrastructure to support it.
+[00:55:34] I appreciate that the proposed rules
+[00:55:36] recognize education, simulation, and
+[00:55:39] supervised clinical experience for
+[00:55:41] certifying clinicians, practitioners,
+[00:55:43] and facilitators, but I encourage the
+[00:55:46] board to think more broadly about
+[00:55:48] education as an essential to a safe,
+[00:55:51] affordable, and sustainable system, one
+[00:55:53] that extends way beyond treatment
+[00:55:55] providers to the broader community.
+[00:55:59] I don't think an education fund is the
+[00:56:00] only answer.
+[00:56:02] New Mexico should establish a
+[00:56:04] centralized, statewide medical
+[00:56:06] psilocybin education framework through
+[00:56:08] its public higher education system,
+[00:56:11] leveraging existing expertise in
+[00:56:13] curriculum development, teaching,
+[00:56:15] simulation, and professional standards.
+[00:56:17] Education could be integrated into
+[00:56:19] healthcare programs at all levels. It
+[00:56:21] could also be offered as electives and
+[00:56:23] continuing education, as well as provide
+[00:56:26] pathways for community members and those
+[00:56:28] seeking facilitator roles.
+[00:56:31] I am most concerned about the path for
+[00:56:33] our non-clinical facilitators. If we
+[00:56:36] can't afford as clinicians to pay for
+[00:56:38] this training, how are they going to pay
+[00:56:40] for it? I think that having the
+[00:56:42] educational universities involved is
+[00:56:45] actually going to create an educational
+[00:56:46] path to obtaining a degree, to obtaining
+[00:56:50] a future in this work for non-clinical
+[00:56:52] facilitators, as well as many
+[00:56:55] opportunities for clinical facilitators.
+[00:56:58] I am proud to be a nurse. The one of the
+[00:57:01] most important things I think about
+[00:57:03] being a nurse
+[00:57:04] is that there's many pathways into being
+[00:57:06] a nurse. I'm now a doctorally prepared
+[00:57:08] nurse,
+[00:57:09] but there's so many ways that these
+[00:57:11] people come into nursing, and I just
+[00:57:13] want to have that opportunity for
+[00:57:15] clinical and non-clinical facilitators
+[00:57:17] in this space who want to help others.
+[00:57:20] I don't want education to be another
+[00:57:23] um really reason that we have an in
+[00:57:26] access, you know, that this makes this
+[00:57:27] inaccessible, another hoop for people to
+[00:57:29] jump through. I think a university-based
+[00:57:31] model could reduce fragmentation by
+[00:57:33] connecting the medical psilocybin to the
+[00:57:36] broader system where patients live and
+[00:57:38] heal. It would promote consistent
+[00:57:40] evidence-informed education, workforce
+[00:57:42] development quality, accountability, and
+[00:57:44] sustainability while preparing our
+[00:57:46] communities. Thank you.
+[00:57:47] >> Thank you.
+[00:57:52] >> Next uh we have Dave Landy.
+[00:57:57] Is that
+[00:57:58] d a v e l a n d e?
+[00:58:03] >> Hi. Morning.
+[00:58:05] So I didn't see a lot of outline for
+[00:58:08] microdosing. I've heard a couple people
+[00:58:10] talk about that, and from my own
+[00:58:11] experience, less is more.
+[00:58:14] >> hold that closer to your mouth.
+[00:58:16] >> Okay.
+[00:58:17] I found that less is more in my
+[00:58:19] experience with
+[00:58:21] microdosing as far as, you know, you
+[00:58:25] take somebody that's already
+[00:58:28] in a rough position and then you throw
+[00:58:30] them right into a fire, it's a lot. I
+[00:58:33] think having more access and more
+[00:58:36] options would be a good thing.
+[00:58:38] And also the rental clause I also think
+[00:58:41] is is uh
+[00:58:43] [snorts]
+[00:58:44] not fair. So yeah.
+[00:58:46] Thank you.
+[00:58:47] >> Thank you.
+[00:58:50] >> Thank you. Um
+[00:58:52] and I think
+[00:58:54] Okay, yeah. I think next is Larry
+[00:58:56] Lehman.
+[00:59:01] And l a r y Well, I mean, yeah.
+[00:59:04] >> l a r
+[00:59:05] l a r r y l e m a n
+[00:59:10] >> Well, it's amazing to be here at at day.
+[00:59:12] I remember three years ago when we
+[00:59:14] [clears throat] were talking about
+[00:59:15] models and legislators were consulting
+[00:59:18] and doing this. I just want to kind of
+[00:59:20] just acknowledge that we've come a whole
+[00:59:22] long way at this point in time.
+[00:59:24] Um
+[00:59:25] I'm um just introduced introduced
+[00:59:27] myself. Um I'm a professor at the UNM
+[00:59:30] School of Medicine, board certified
+[00:59:31] family and addiction medicine physician.
+[00:59:34] My relevant roles are co-directing a UNM
+[00:59:36] research program for psychedelic
+[00:59:38] assisted therapies, being a member of
+[00:59:40] the advisory board, and the chair of New
+[00:59:42] Mexico psilocybin end of life committee.
+[00:59:45] Um but I'm just speaking for myself
+[00:59:47] today, not for any of those other
+[00:59:49] organizations. Um
+[00:59:51] I have [clears throat] had the
+[00:59:52] opportunity um you know over the last
+[00:59:55] four years to actually work with people
+[00:59:58] with all of the conditions that are
+[01:00:00] included here, people with PTSD, people
+[01:00:03] with treatment resistant depression, uh
+[01:00:05] people with end of end of life and and
+[01:00:08] addiction. I see like an amazing amount
+[01:00:10] of potential
+[01:00:12] you know for this. And I also see it's
+[01:00:15] it's challenging. I mean we're trying to
+[01:00:17] balance off the issue of how do we do
+[01:00:19] have access and safety um and I
+[01:00:22] appreciate the the challenge of of doing
+[01:00:25] that.
+[01:00:26] Um I'll make some specific
+[01:00:28] recommendations about the rules, but I
+[01:00:30] do want to talk about some of the more
+[01:00:31] global systems that have started to come
+[01:00:33] up here cuz I think these are key um for
+[01:00:36] the education. Um I think to really
+[01:00:39] train facilitators actually has to be
+[01:00:40] the community college system. We is the
+[01:00:43] only system that I see is being
+[01:00:45] affordable to do this. We can't really
+[01:00:47] replicate $10,000 training as let alone
+[01:00:50] $15,000.
+[01:00:52] Um
+[01:00:53] thinking about like the idea of systems
+[01:00:55] of care and it really gets involved in
+[01:00:57] the like how many people need to be
+[01:00:59] there, who needs to be there. We need to
+[01:01:01] [snorts] actually think about systems.
+[01:01:02] Like we need to have access. There's
+[01:01:05] problems that are rare, but we want to
+[01:01:06] have somebody available. So if you're a
+[01:01:09] facilitator that's relatively new, you
+[01:01:11] have access to someone who's a
+[01:01:13] psychedelic therapist that has a lot of
+[01:01:15] training. We need to think about systems
+[01:01:17] and not individuals here.
+[01:01:23] When we're looking at
+[01:01:25] looking at how we're how we're doing
+[01:01:27] this here, I'm going to give some
+[01:01:29] suggestions to kind of make this as an
+[01:01:31] easier easier system and help with the
+[01:01:33] access.
+[01:01:35] Thankfully,
+[01:01:36] there's been about 10 people that have
+[01:01:37] gone before me, so almost everything
+[01:01:39] I've written down here you've heard, so
+[01:01:41] I'm going to try not to sit there and
+[01:01:42] repeat it, but I'm going to say a couple
+[01:01:44] of things.
+[01:01:46] End of life care, you know, I'm chairing
+[01:01:48] that committee. The committee felt
+[01:01:50] really strongly about the
+[01:01:53] provision needing to be struck.
+[01:01:55] You know, end of life is a delicate time
+[01:01:57] for people. We need to make it as easy
+[01:02:00] as possible. We can't have people having
+[01:02:02] to run around get certifying clinicians
+[01:02:05] and different things. For that group, I
+[01:02:07] mean for all of these groups in
+[01:02:08] particular, we need to we need to make
+[01:02:10] it easier. I don't think there's any
+[01:02:12] reason for this provision. There's no
+[01:02:14] other state that's actually encountered
+[01:02:17] you know legal problem with this yet. I
+[01:02:19] see legal problems with the provision.
+[01:02:21] It requires people to reveal their
+[01:02:23] healthcare conditions to their landlord,
+[01:02:25] so I'm hoping we can strike the landlord
+[01:02:28] provision.
+[01:02:32] For educational requirements, it is such
+[01:02:35] a balance, I think, in there because
+[01:02:36] these can really the more requirements,
+[01:02:38] the more expense you have there.
+[01:02:41] But I also think that we have to be
+[01:02:43] careful about having had enough
+[01:02:44] training.
+[01:02:46] Oregon has done 130 hours. Colorado has
+[01:02:49] done 150 hours. We have more like about
+[01:02:51] 75 hours.
+[01:02:53] I think that's good. I support that. I
+[01:02:54] mean as far as access, we've increased
+[01:02:57] the amount of practicum.
+[01:02:59] But I'm concerned and I've expressed
+[01:03:01] this and actually the two committees I
+[01:03:02] participated both
+[01:03:04] recommended more specific requirements
+[01:03:06] so that people actually when they go
+[01:03:09] through have to have certain trainings.
+[01:03:11] I'm going to give some of the examples
+[01:03:13] of that. The end of life committee felt
+[01:03:15] everybody should have 8 to 10 hours of
+[01:03:17] training. It's not it's not specified
+[01:03:20] here how much you need to have. And I
+[01:03:22] have you know, we've had discussions
+[01:03:23] where people were like, well, it's up to
+[01:03:25] the training programs that will have to
+[01:03:27] happen. I've talked to people at pretty
+[01:03:29] much all the programs in Colorado. None
+[01:03:31] of them have more than two to three
+[01:03:32] hours of training in end of life care.
+[01:03:35] It's not enough.
+[01:03:37] Our program is is looking at taking care
+[01:03:39] of the sickest people um here. Um we're
+[01:03:42] talking about
+[01:03:43] talking about people with treatment
+[01:03:44] resistant depression, PTSD and such. I
+[01:03:47] think that we only need to mandate
+[01:03:49] specific requirements there. We
+[01:03:52] recommended seven hours of trauma
+[01:03:54] training, four hours in screening
+[01:03:56] suicidality and crisis response and um
+[01:03:59] specific training in challenging
+[01:04:01] experiences. I echo what people say
+[01:04:03] psilocybin is an extremely safe
+[01:04:05] medicine,
+[01:04:07] but there are experiences that people
+[01:04:08] come out. Some estimate it's an hour
+[01:04:10] about 3% of people. [snorts]
+[01:04:13] That's it?
+[01:04:14] Five minutes just goes so quickly.
+[01:04:17] You pretty much heard everything else
+[01:04:18] here, so it doesn't matter, but I I'm
+[01:04:20] basically echoing the sentiments to try
+[01:04:22] to make this easier, get rid of the 30
+[01:04:24] days and um I'm really excited for all
+[01:04:26] we have got to do to move forward with
+[01:04:28] things. Thank you.
+[01:04:33] >> All right. Uh let's see. Uh Patricio
+[01:04:36] Dominguez.
+[01:04:39] And uh let's see p a t r i c i o d o m i
+[01:04:43] n g u e z?
+[01:04:45] >> Correct.
+[01:04:47] >> Good morning.
+[01:04:47] >> Good morning.
+[01:04:51] >> What I have to say is kind of
+[01:04:52] >> Oh.
+[01:04:53] >> delicate and
+[01:04:54] >> Would you like the mic stand?
+[01:04:55] >> Uh that would be so sweet.
+[01:04:58] And because it's uh I'm going to I'm
+[01:05:00] going to include some statistics and
+[01:05:01] numbers and all that sort of stuff. I
+[01:05:03] didn't want to have to memorize all that
+[01:05:05] stuff, so I wrote it down. So I'm pretty
+[01:05:06] much going to be reading it rather than
+[01:05:08] than speaking it. I probably will break
+[01:05:10] out into some uh extemporaneous, but uh
+[01:05:15] okay.
+[01:05:16] My name is Patricio Dominguez. I
+[01:05:18] represent Plant Medicine University,
+[01:05:20] which is a
+[01:05:22] program in process for this specific
+[01:05:25] purpose.
+[01:05:26] My first statement will be regarding the
+[01:05:28] trap of the out-of-state corporations.
+[01:05:32] Members of the committee, thank you for
+[01:05:33] the opportunity to speak. As you
+[01:05:35] finalize the rules and review
+[01:05:37] providers' bids for our state's emerging
+[01:05:39] medical psilocybin program, I urge you
+[01:05:42] to confront a persistent damaging
+[01:05:45] pattern in New Mexico's regulatory
+[01:05:47] history, the knee-jerk tendency to award
+[01:05:50] critical state contracts to flashy
+[01:05:52] out-of-state corporate bidders at the
+[01:05:54] expense of qualified local experts.
+[01:05:58] We are building the nation's first
+[01:06:00] strictly medically integrated
+[01:06:03] psychedelic framework. Because the
+[01:06:05] stakes are incredibly high, there will
+[01:06:07] be tremendous pressure to outsource
+[01:06:10] facilitator training to massive
+[01:06:12] out-of-state educational entities
+[01:06:14] claiming to have turn-key curricula.
+[01:06:18] But history proves that when New Mexico
+[01:06:20] exports public infrastructure to outside
+[01:06:23] firms, the state pays millions for
+[01:06:26] programs that fundamentally fail
+[01:06:29] our communities.
+[01:06:31] The high cost of bypassing local
+[01:06:33] contexts. We do not have to guess what
+[01:06:36] happened when state education training
+[01:06:38] initiatives outsource the data
+[01:06:41] is already in our history books. Please
+[01:06:43] try to learn from our sister
+[01:06:45] departments.
+[01:06:46] The mid 2010s passed through
+[01:06:49] controversy. The state bypassed local
+[01:06:51] education capacity to funnel over $31
+[01:06:54] million
+[01:06:55] in no-bid contracts to out-of-state
+[01:06:57] consultants. The result was New Mexico
+[01:06:59] Teach, a punitive evaluation system
+[01:07:02] completely decoupled from New Mexico's
+[01:07:04] demographic reality. It resulted in
+[01:07:06] massive union lawsuits, local protests,
+[01:07:09] and a state auditor probe that blasted
+[01:07:11] the department for the total lack of
+[01:07:13] internal control.
+[01:07:15] 2020 graduation alliance failure. The
+[01:07:18] state bypassed our local district to
+[01:07:20] hand $4.6 million emergency
+[01:07:23] to private equity backed call centers,
+[01:07:27] knocking on the door and building
+[01:07:31] real community trust. This outside
+[01:07:33] vendor sent out automatic robo calls
+[01:07:35] that families blocked as spam. A review
+[01:07:37] of public records later reveals zero
+[01:07:40] verifiable evidence that this out of
+[01:07:42] state contract improved a single student
+[01:07:44] outcome. If we let out of state
+[01:07:47] corporate entities swoop in, colonize to
+[01:07:50] train our psilocybin facilitators, we
+[01:07:53] are setting this breakthrough program up
+[01:07:55] for the exact same failure.
+[01:07:58] Outside firms do not understand the
+[01:08:00] regulatory landscape of New Mexico
+[01:08:02] Department of Health. They do not
+[01:08:04] understand our local behavioral health
+[01:08:06] networks, and they do not have
+[01:08:08] relationships with our communities.
+[01:08:12] The local mandate in clinical safety.
+[01:08:14] Your draft requirements explicitly
+[01:08:16] emphasize the need for cultural
+[01:08:18] competency, equity, and access.
+[01:08:21] You cannot buy true
+[01:08:24] New Mexican cultural competency from
+[01:08:27] corporate offices in Oregon,
+[01:08:29] Colorado, or New York. New Mexico's
+[01:08:32] program requires a deep localized
+[01:08:34] knowledge of our traditional healing,
+[01:08:38] indigenous
+[01:08:41] history, small community power dynamics,
+[01:08:44] local training organizations like mine
+[01:08:47] already possess the the requisite
+[01:08:49] clinical qualifications, the state
+[01:08:52] infrastructure, and the trusted
+[01:08:53] community relationships to deliver to
+[01:08:56] deliver this safety. Furthermore,
+[01:08:58] keeping these training contracts local
+[01:09:00] keeps New Mexico tax dollars within our
+[01:09:02] borders. It builds our state economic
+[01:09:04] capacity, creates sustainable local
+[01:09:07] jobs, and ensures that the wealth
+[01:09:09] generated by this new industry stays
+[01:09:11] right here to support New Mexican
+[01:09:13] families.
+[01:09:14] I challenge this community this
+[01:09:16] committee to align your procurement
+[01:09:19] choices with our stated with your stated
+[01:09:22] goals and of equity and community
+[01:09:24] health. Do not hide behind the rigid
+[01:09:27] bias scoring framework that favors
+[01:09:29] out-of-state corporate scale. Trust New
+[01:09:31] Mexico talent, prioritize local bidders,
+[01:09:34] and let those who actually live and love
+[01:09:37] this state build the safe ethical
+[01:09:39] program our citizens deserve. Now I'm
+[01:09:42] going to go off the record.
+[01:09:45] >> We have nine seconds.
+[01:09:47] >> Traditional practitioners,
+[01:09:49] your health department has already
+[01:09:51] approved traditional practitioners such
+[01:09:52] as curanderismo, and there is a
+[01:09:55] licensing procedure for them. Something
+[01:09:57] like that
+[01:09:58] with this.
+[01:10:01] >> Thank you.
+[01:10:08] >> And
+[01:10:09] next, and I think is the last in-person
+[01:10:12] sign up to speak is Dezba.
+[01:10:16] That's a d e z b a a apostrophe.
+[01:10:28] >> Hi, welcome all.
+[01:10:31] Um
+[01:10:32] just want to really essentially echo
+[01:10:34] everything that has been said here,
+[01:10:37] especially our last speaker Dr. Fatemi,
+[01:10:41] Larry Lehman.
+[01:10:44] There
+[01:10:45] is a wealth of experience that was
+[01:10:48] asked. Oh, sorry. My organization, I am
+[01:10:51] chairing the equity access and cultural
+[01:10:53] considerations committee, but I am
+[01:10:55] speaking as a concerned citizen
+[01:10:58] and still a advocate and on my own
+[01:11:00] behalf.
+[01:11:01] Um but there is a wealth of experience
+[01:11:04] that was asked of us to draw in to that
+[01:11:07] can meet the government where it's at.
+[01:11:10] This is a confluence
+[01:11:12] area of
+[01:11:14] expert knowledge.
+[01:11:16] Expert knowledge that has not only been
+[01:11:18] passed down through generations as we
+[01:11:20] see with our
+[01:11:22] our healers, our traditional medicine
+[01:11:24] people,
+[01:11:26] but also people who have worked with the
+[01:11:28] people that are here. And not to dismiss
+[01:11:31] the fact that government is government,
+[01:11:33] and government will always be
+[01:11:35] government, but we're hoping for change.
+[01:11:37] We're hoping to be able to be met here
+[01:11:39] in New Mexico.
+[01:11:41] And as much as we are in the national
+[01:11:43] stage, it is very very local.
+[01:11:46] And it is so local that it is within
+[01:11:48] ourselves
+[01:11:50] that local.
+[01:11:51] Sometimes we feel like we cannot change
+[01:11:53] the world and all the effects of the
+[01:11:56] trauma worldwide.
+[01:11:58] But if we look within side to see the
+[01:12:00] effects of us individually as people, we
+[01:12:03] can change our own world within
+[01:12:05] ourselves.
+[01:12:06] What we are asking essentially is to be
+[01:12:08] able to have that agency, to be able to
+[01:12:11] have that within our own homes, to be
+[01:12:13] able to allow our elders to be able to
+[01:12:16] peacefully transition without the
+[01:12:18] bureaucracy,
+[01:12:20] to be able to heal within our own
+[01:12:24] capacity.
+[01:12:26] And to be able to take back not only our
+[01:12:29] land that was taken away from us by the
+[01:12:32] government,
+[01:12:33] but also to take back that medicine that
+[01:12:35] is truly a legacy of our all our whole
+[01:12:39] humanity.
+[01:12:41] But we're meeting that with the
+[01:12:42] government, and we're asking for that
+[01:12:44] change here, here and now. So my plea
+[01:12:48] mostly
+[01:12:49] is just to follow through
+[01:12:52] with that responsibility that was
+[01:12:54] bestowed upon us, to bring to your
+[01:12:57] attention
+[01:12:58] the vast amount of expertise,
+[01:13:01] the knowledge
+[01:13:03] from the rest of the community that is
+[01:13:06] asking for you to consider what we have
+[01:13:09] written,
+[01:13:10] and to meet us where we're at,
+[01:13:13] and to be responsible for that change to
+[01:13:16] your community. Thank you.
+[01:13:18] >> Thank you.
+[01:13:23] That was the last in-person comment
+[01:13:24] today?
+[01:13:25] >> Yes, that was the last in-person
+[01:13:26] comment.
+[01:13:26] >> Are there any online comments?
+[01:13:28] >> um we have seven people in the queue
+[01:13:32] online right now um to get public
+[01:13:34] comment.
+[01:13:35] Um so I am going to start with that.
+[01:13:38] Um in just a moment here let me get a
+[01:13:40] couple things set up.
+[01:13:52] [clears throat]
+[01:13:57] All right uh let's see the first hand up
+[01:14:00] currently um is Jim Dotson.
+[01:14:04] Um and again Jim uh we have uh and
+[01:14:06] everybody else online we have uh five
+[01:14:08] minutes for public comment and I will
+[01:14:11] let you know when there's 30 seconds
+[01:14:13] left
+[01:14:14] um and and time at the end. So
+[01:14:17] let's see here into I'm going to
+[01:14:22] uh Jim Dotson so uh j i m d o d s o n.
+[01:14:27] Um and I'm going to allow your mic.
+[01:14:30] Um Jim uh now if you are able to select
+[01:14:34] the mic icon
+[01:14:35] um in Teams you should be able to unmute
+[01:14:37] yourself.
+[01:14:47] All right I see
+[01:14:49] some muted one moment.
+[01:14:53] I'm not getting
+[01:14:56] audio for some reason. Let's see.
+[01:15:26] Okay apologies Jim I'm seeing that
+[01:15:28] you're unmuted but
+[01:15:31] um we are not getting audio here. Um I'm
+[01:15:34] going to try the next person and we'll
+[01:15:36] come right back to you.
+[01:15:39] Um, you might want to check with your
+[01:15:42] mic
+[01:15:43] um that the correct mic is selected on
+[01:15:45] your computer, but we will come right
+[01:15:47] back to you.
+[01:15:51] Okay, next we have Paul Walton.
+[01:15:54] Um,
+[01:15:57] and let me enable your mic.
+[01:16:01] All right, Paul. Um, you should be able
+[01:16:04] to enable your mic.
+[01:16:06] >> Yeah, can you hear me?
+[01:16:08] >> Yes. Oh, we just spooked everybody in
+[01:16:10] the audience. [laughter]
+[01:16:12] Perfect.
+[01:16:13] No, you're good.
+[01:16:14] >> All right, cool. Um, my name's Paul
+[01:16:16] Walton and I represent I'm the executive
+[01:16:20] director and founder of Firefighters for
+[01:16:22] Plant Medicine.
+[01:16:23] And we have been or I have been a lot
+[01:16:26] doing a lot of advocacy, education,
+[01:16:28] cultural awareness for psychedelics and
+[01:16:32] medical cannabis as well. Um, but here
+[01:16:35] obviously we're talking about
+[01:16:36] psychedelics here, psilocybin in
+[01:16:37] particular. Um, first I I want to thank
+[01:16:40] everybody and recognize all the people
+[01:16:42] that worked on this project before it
+[01:16:44] became a bill. Um, thank you all for all
+[01:16:47] the work that you've done and thank you
+[01:16:49] everyone for all the continued work and
+[01:16:51] support for this historic bill that's
+[01:16:54] being done to help a lot of people.
+[01:16:57] Obviously I am
+[01:17:00] I'm a first responder. I'm a firefighter
+[01:17:01] with Bernalillo County over 18 years.
+[01:17:04] I've gone through the medicine myself
+[01:17:06] and it's changed my life. It's also
+[01:17:08] changed a lot of other firefighters'
+[01:17:10] life and first responders.
+[01:17:12] Um,
+[01:17:13] as I think about all the um previous
+[01:17:17] comments and everything,
+[01:17:18] Chris, Crystal, Ellen, Larry, there's
+[01:17:21] been so many good comments and so much
+[01:17:24] of this has already been brought up of
+[01:17:26] what I wanted to talk about, but I want
+[01:17:28] I want to bring up some other things
+[01:17:29] here.
+[01:17:30] Um, the barriers
+[01:17:33] do create a problem. Um,
+[01:17:35] firefighters in
+[01:17:37] the number one line of duty death is
+[01:17:39] cancer. So that's a end of life. Uh,
+[01:17:42] first responders in general um resort to
+[01:17:45] uh coping mechanisms such as alcohol
+[01:17:47] addiction and abuse. Um, so that's
+[01:17:50] pretty much covered. We have a lot of
+[01:17:51] veterans in first responders.
+[01:17:54] Um, the number one cause of death is
+[01:17:55] suicide. And when you look at PTSD,
+[01:17:59] complex PTS, moral injury, uh severe
+[01:18:02] depression, um and all these other uh
+[01:18:05] things that can kind of go along with
+[01:18:07] PTSD and a uh depression, ADHD,
+[01:18:10] we we run into an instance where a lot
+[01:18:13] of people are struggling daily to do
+[01:18:16] daily functions. Um, when we insert um
+[01:18:20] extra barriers uh that can uh inhibit
+[01:18:24] someone's ability to reach treatment,
+[01:18:28] that causes unnecessary stress. And
+[01:18:31] those stressors um can basically detour
+[01:18:35] someone in general from going through
+[01:18:38] the process.
+[01:18:39] Um, when something gets very stressful,
+[01:18:42] uh when you have PTSD, depression, chaos
+[01:18:45] can assume in your head. And therefore
+[01:18:48] you basically shut down or disassociate
+[01:18:52] and you remove yourself uh from even
+[01:18:55] getting treatment. We're the first to
+[01:18:57] help others, but we're also the last to
+[01:18:59] help ourselves.
+[01:19:00] So removing some of these barriers and
+[01:19:03] lightening up some of these guard rails
+[01:19:05] um can help our first responders gain
+[01:19:08] access.
+[01:19:10] Um,
+[01:19:11] and I understand that their safety
+[01:19:13] should be a concern. Ethics should be
+[01:19:15] built off of everything should be built
+[01:19:17] off of ethics. Uh, safety comes from
+[01:19:19] that, harm reduction comes from that.
+[01:19:22] Um, so if we can reduce some of these
+[01:19:23] barriers a little bit, I do feel like
+[01:19:26] the only people that really should be
+[01:19:27] seeing a medical physician to uh further
+[01:19:30] for the application or the permit for
+[01:19:32] this is anybody that does have a medical
+[01:19:34] condition that does raise red flags. Um,
+[01:19:37] otherwise you do have qualified
+[01:19:39] clinicians that are diagnosing and that
+[01:19:41] should be um well enough. And if the
+[01:19:44] Department of Health is receiving these
+[01:19:45] applications, they should also be
+[01:19:47] screening for additional flags that
+[01:19:49] might have been missed.
+[01:19:51] Um, so I'm not going to
+[01:19:52] uh continue on about all the other
+[01:19:54] things. Um, but I just want to make sure
+[01:19:56] that we are taking care of the people
+[01:19:58] that take care of us and that actually
+[01:20:01] need this. Uh
+[01:20:03] this is saving lives, it's changing
+[01:20:05] lives of our first responders. So with
+[01:20:07] the affordability, um access, all these
+[01:20:10] things can be huge barriers, not alone
+[01:20:13] the barriers that we present for
+[01:20:14] ourselves in getting treatment. Uh
+[01:20:16] there's the stigmas of looking weak, um
+[01:20:19] even not only in the eyes of your fellow
+[01:20:22] workers, but then in the eyes of the
+[01:20:25] public as well. So I I encourage you to
+[01:20:28] listen to all everybody said and try to
+[01:20:31] relax these barriers a little bit. I
+[01:20:33] understand that safety should be a
+[01:20:35] concern and and absolutely.
+[01:20:37] Um, and then I want I do want to add on
+[01:20:39] to the the microdosing and I've talked
+[01:20:42] about this at the very beginning of all
+[01:20:43] this and so I hope that we can um work
+[01:20:46] on this down the road and maybe next
+[01:20:48] year.
+[01:20:49] But there Okay, um microdosing is a
+[01:20:53] viable solution for therapy. I really do
+[01:20:55] think that it's probably one of the next
+[01:20:57] things that's really going to happen
+[01:20:58] with people uh to open them up and
+[01:21:01] barriers for first responders, it can
+[01:21:02] actually help loosen and open up and
+[01:21:05] make them a little more more vulnerable
+[01:21:07] for a better treatment. Um, and that's
+[01:21:09] all I have to say. So thank everyone for
+[01:21:11] all your work.
+[01:21:14] >> Awesome. Thank you, Paul.
+[01:21:15] Um, and we are going to try to go back
+[01:21:18] to uh Jim Dotson here.
+[01:21:22] Um,
+[01:21:22] right.
+[01:21:24] Okay, let's try this again. Jim, I have
+[01:21:27] allowed your mic. Um, let's see if we
+[01:21:30] can hear you when you unmute.
+[01:21:33] Um, so you'll just want to select that
+[01:21:34] mic icon up at the top.
+[01:21:48] >> Okay, and I'm we're not hearing anything
+[01:21:50] and still not seeing um that uh it is
+[01:21:54] unmuting. Um so Jim, if you want to try
+[01:21:57] hopping off the call and hopping back
+[01:21:59] on, sometimes that can um
+[01:22:02] uh fix the issues for people.
+[01:22:03] >> Hello? Hello?
+[01:22:05] >> Yes, we can hear you. Yeah, now we can
+[01:22:07] hear you. Thank you.
+[01:22:09] >> Thank you.
+[01:22:17] I am Jim Dotson,
+[01:22:19] representing myself
+[01:22:21] as a patient advocate
+[01:22:23] and citizen researcher.
+[01:22:26] I would use an immersive reader
+[01:22:29] to present my 3-minute comment.
+[01:22:31] A more complete comment is presented
+[01:22:34] online.
+[01:22:39] >> Clearly, this was a performance
+[01:22:41] enhancing medicine. I could see better
+[01:22:43] than
+[01:22:49] On this day 13 years ago, I suffered an
+[01:22:52] accidental blow to my prefrontal cortex
+[01:22:55] that 2 years later led to a Social
+[01:22:57] Security judge declaring me fully and
+[01:23:00] permanently disabled with MDD and PTSD.
+[01:23:24] >> Jim, if the recording is still playing,
+[01:23:25] we can't hear it.
+[01:23:27] >> All right. I'll try to read it. What
+[01:23:29] medicine did not know at the time, I
+[01:23:31] learned 10 years later as a citizen
+[01:23:33] researcher.
+[01:23:38] My brain, for efficiency, print back all
+[01:23:41] the neural networks associated with the
+[01:23:42] impact injury, leaving a limited loop
+[01:23:45] feedback network that made
+[01:23:47] self-regulation impossible and my
+[01:23:50] liability to any employer and to my
+[01:23:53] family members.
+[01:23:55] As life collapsed around me, I was
+[01:23:57] directed to a psychiatrist by my PCP
+[01:24:01] after completing a mood assessment form
+[01:24:03] during an annual physical exam.
+[01:24:06] After months of trying multiple options,
+[01:24:08] my psychiatrist told me I was treatment
+[01:24:10] resistant
+[01:24:12] as most PTP PSD patients are to
+[01:24:16] traditional methods. It was difficult to
+[01:24:18] hear I was hopelessly trapped in my own
+[01:24:20] mind. My research led me to ask what
+[01:24:24] what I was hearing about psychedelic
+[01:24:26] therapy was true, that it was 80%
+[01:24:29] effective for the most severe patients.
+[01:24:32] Yes, she said it was true, but while
+[01:24:34] promising, it remained illegal here in
+[01:24:37] and she could not prescribe it.
+[01:24:40] So I did what I had to do to save myself
+[01:24:43] and procured my own medicine
+[01:24:45] with a simple text request. This is life
+[01:24:48] in New Mexico.
+[01:24:50] I tested it first with a minimal dose by
+[01:24:52] playing the best round of golf in my
+[01:24:54] life.
+[01:24:55] Clearly, this was a
+[01:24:57] performance-enhancing medicine.
+[01:24:59] I could see better than any human on
+[01:25:01] that course in that moment. I felt
+[01:25:03] surprisingly energized.
+[01:25:06] The heroic dose that followed happened
+[01:25:08] safely and quietly in the comfort of my
+[01:25:12] own surroundings where I feel at peace,
+[01:25:16] my own space, meeting the mushroom
+[01:25:19] one-on-one transforming. I returned to
+[01:25:22] my psychiatrist two weeks later to
+[01:25:24] discuss the miracle I experienced. Now I
+[01:25:28] was treatment responsive and ready to
+[01:25:30] discover how to be me, the me I was
+[01:25:33] intended to be.
+[01:25:35] My integration sessions then opened my
+[01:25:38] mind to Carl Jung and the journey to
+[01:25:41] individuation,
+[01:25:42] an ideal pairing with psychedelic
+[01:25:45] journey,
+[01:25:46] Didactical behavioral therapy put me on
+[01:25:50] the path with heart.
+[01:25:53] All of this treatment process,
+[01:25:56] it is important to point out, exists
+[01:25:58] today
+[01:26:00] paid for by the existing healthcare
+[01:26:03] industry standards.
+[01:26:05] If only the medicine were simply
+[01:26:08] prescribed like any other protected drug
+[01:26:11] and used as instructed.
+[01:26:14] This is the KISS option for treatment
+[01:26:17] that is affordable and free of all the
+[01:26:19] scare tactics to force traumatized
+[01:26:21] patients into retreat settings with
+[01:26:24] predatory strangers for a free for a fee
+[01:26:28] far beyond the reach of most citizens in
+[01:26:30] our state.
+[01:26:32] Home settings must be permitted just as
+[01:26:34] retreat settings are permitted. There is
+[01:26:37] no moral nor medical reason to exclude
+[01:26:41] the sojourner pathway.
+[01:26:44] Patient voices often go unheard in
+[01:26:47] healthcare.
+[01:26:48] I'm sorry I'm yelling.
+[01:26:50] Grounded out by the data-driven
+[01:26:52] professionals that see them as an
+[01:26:54] annoyance, making them vulnerable to
+[01:26:56] predatory abuses.
+[01:26:58] To prevent such snake oil practices, the
+[01:27:01] advisory board must amend the rules to
+[01:27:04] permit patients the right to choose
+[01:27:07] their own preferred modality.
+[01:27:10] Thank you.
+[01:27:14] >> Thank you. Thank you, Jim.
+[01:27:17] Um
+[01:27:18] and let's see. Next we have uh Brett
+[01:27:21] Phelps.
+[01:27:23] Let me just get your mic here.
+[01:27:27] All right. And Brett, I have enabled
+[01:27:28] your mic. You should be able to unmute.
+[01:27:32] >> Yes. Can you hear me okay?
+[01:27:34] >> Yes.
+[01:27:36] >> Great. Good Good morning and thank you
+[01:27:38] for the opportunity to comment on the
+[01:27:40] proposed regulations for New Mexico's
+[01:27:42] medical psilocybin program. My name is
+[01:27:45] Brett Phelps and I'm here today speaking
+[01:27:47] on behalf of the Psychedelic Bar
+[01:27:49] Association New Mexico working group.
+[01:27:52] I want to focus specifically on the
+[01:27:54] requirement that a patient obtain
+[01:27:56] written permission from a landlord
+[01:27:58] before the patient's home may be
+[01:28:00] approved as an other approved location
+[01:28:03] under the rules.
+[01:28:05] We strongly recommend that the
+[01:28:06] department exempt a patient's own
+[01:28:09] residence from this requirement.
+[01:28:11] The Medical Psilocybin Act establishes a
+[01:28:14] lawful state-regulated system for the
+[01:28:16] medical use of psilocybin.
+[01:28:18] Yet the proposed rule would effectively
+[01:28:20] require some patients, simply because
+[01:28:23] they rent rather than own their homes,
+[01:28:26] to disclose their participation in that
+[01:28:28] medical program to their landlord and
+[01:28:30] obtain the landlord's affirmative
+[01:28:32] written consent.
+[01:28:34] This this creates several significant
+[01:28:37] legal problems.
+[01:28:39] First, federal law continues to classify
+[01:28:42] psilocybin as a schedule one controlled
+[01:28:44] substance. Even a landlord who fully
+[01:28:47] supports a tenant's participation in New
+[01:28:50] Mexico's program may understandably
+[01:28:52] refuse to sign a document expressly
+[01:28:55] authorizing possession and
+[01:28:57] administration of psilocybin on the
+[01:28:59] landlord's property.
+[01:29:01] Requiring written authorization
+[01:29:03] therefore creates a substantial
+[01:29:05] practical barrier to access without
+[01:29:07] necessarily providing any corresponding
+[01:29:10] safety benefit.
+[01:29:13] Second, the requirement creates serious
+[01:29:15] privacy and discrimination concerns. A
+[01:29:18] request for landlord approval
+[01:29:20] necessarily reveals sensitive
+[01:29:22] information about a tenant's medical
+[01:29:24] treatment.
+[01:29:25] In many circumstances, the very fact
+[01:29:27] that a patient qualifies for treatment
+[01:29:29] may reveal
+[01:29:31] or at the very least invite questions
+[01:29:33] about a disability or medical condition.
+[01:29:36] Federal and state fair housing and civil
+[01:29:39] rights laws significantly restrict
+[01:29:41] discrimination based on disability and
+[01:29:44] regulate how housing providers may seek
+[01:29:46] and use disability-related information.
+[01:29:50] The regulation would therefore place
+[01:29:52] landlords in an extraordinarily
+[01:29:54] difficult position.
+[01:29:55] Approve conduct involving a federally
+[01:29:58] prohibited substance
+[01:30:00] or deny permission to a tenant seeking
+[01:30:03] medical treatment authorized by state
+[01:30:05] law.
+[01:30:06] That brings me to the state's potential
+[01:30:08] liability and litigation risk.
+[01:30:12] By affirmatively requiring landlord
+[01:30:14] approval as a condition of access to
+[01:30:16] state authorized medical treatment,
+[01:30:19] the department itself creates the
+[01:30:21] mechanism requiring disclosure and
+[01:30:23] landlord involvement.
+[01:30:25] If a patient is denied access, subjected
+[01:30:28] to different lease terms, charged
+[01:30:30] additional rent, threatened with
+[01:30:32] eviction, or otherwise experiences
+[01:30:35] adverse housing consequences because of
+[01:30:37] that required disclosure,
+[01:30:39] litigation may not be limited to the
+[01:30:42] landlord.
+[01:30:43] Plaintiffs may challenge the regulation
+[01:30:44] itself and the state's role in creating
+[01:30:47] or enforcing that requirement.
+[01:30:50] Even when governmental immunity
+[01:30:51] ultimately protects the state from
+[01:30:53] particular damages claims, that does not
+[01:30:56] eliminate the risk of constitutional,
+[01:30:59] statutory, administrative, or injunctive
+[01:31:01] litigation challenging the rule.
+[01:31:04] And most importantly, this risk appears
+[01:31:07] unnecessary.
+[01:31:09] The department can regulate the safety
+[01:31:11] of an administration location without
+[01:31:14] requiring a tenant to obtain permission
+[01:31:17] concerning the tenant's personal medical
+[01:31:19] care from a third-party landlord.
+[01:31:22] For those reasons, we respectfully
+[01:31:23] recommend that the department revise the
+[01:31:26] other approved location provisions
+[01:31:29] to expressly exempt a qualified
+[01:31:31] patient's own residence from any
+[01:31:33] landlord approval requirement.
+[01:31:36] That approach better protects patient
+[01:31:38] privacy, avoids unnecessary housing and
+[01:31:41] discrimination disputes,
+[01:31:43] reduces legal risk to both landlords and
+[01:31:46] the state,
+[01:31:47] and preserves the act's goal of
+[01:31:49] providing meaningful access to medical
+[01:31:51] psilocybin for New
+[01:31:53] Thank you.
+[01:31:57] >> Thank you, Brent.
+[01:32:00] That's some with the mics here. Okay.
+[01:32:03] And next we have Jeff Steinborn.
+[01:32:07] And
+[01:32:09] Jeff, I have allowed your mic. You
+[01:32:11] should be able to unmute.
+[01:32:21] >> Okay. Thank you all very much. It is an
+[01:32:23] honor to be here with you.
+[01:32:25] I am State Senator Jeff Steinborn and I
+[01:32:29] was the primary author of the New Mexico
+[01:32:32] Medical Psilocybin Act.
+[01:32:34] And I echo the sentiment that it is it's
+[01:32:37] we're fortunate to be able to have this
+[01:32:39] conversation today because I know that
+[01:32:40] there's
+[01:32:42] 40 47 other states that wish they were
+[01:32:44] having this conversation today. So
+[01:32:47] so I I think that's great. I I want to
+[01:32:49] thank the Department of Health for all
+[01:32:51] of your good work.
+[01:32:53] You know, standing up this program,
+[01:32:55] moving these rules forward. I think
+[01:32:56] there's a lot of good in this rule.
+[01:32:59] But I am very concerned about several
+[01:33:01] provisions
+[01:33:02] that I would like to address that I
+[01:33:04] believe would inappropriately limit
+[01:33:06] people's access to care and
+[01:33:09] potentially slow down their receiving of
+[01:33:11] that care.
+[01:33:12] The specific issues that I would
+[01:33:15] um request the department amend
+[01:33:18] is number one, I am totally opposed to
+[01:33:20] the landlord sign off for homebound
+[01:33:25] patients.
+[01:33:27] By virtue of our law,
+[01:33:29] the Medical Psilocybin Act, we have
+[01:33:30] given people the legal right to access
+[01:33:32] this plant medicine.
+[01:33:34] And I believe it's totally inappropriate
+[01:33:36] to subordinate
+[01:33:37] that right, that individual right that
+[01:33:39] we have given people to a landlord.
+[01:33:42] It forces someone to violate their right
+[01:33:45] to their medical privacy
+[01:33:47] in order to receive that care. And if
+[01:33:49] the landlord doesn't support it, it
+[01:33:51] actually jeopardizes their ability to
+[01:33:53] obtain this care.
+[01:33:56] Does the state require require do we
+[01:34:00] request written permission from the
+[01:34:01] federal government for even having this
+[01:34:03] program?
+[01:34:04] Of course we don't. So we shouldn't use
+[01:34:06] that standard or inconsistency with
+[01:34:09] federal law to deny any individual in
+[01:34:12] the state that very right.
+[01:34:15] Um, and I feel that goes against the the
+[01:34:18] spirit of the Medical Psilocybin Act.
+[01:34:21] I will also add that I'm concerned about
+[01:34:22] the same requirement in the rule for
+[01:34:24] landlords to have to give approval for
+[01:34:26] siting a healing center in 7.35.3.11.
+[01:34:32] Um, do we require landlord approval for
+[01:34:34] other medical offices in a building?
+[01:34:38] That in my opinion should be the
+[01:34:40] standard that we apply to a medical
+[01:34:42] psilocybin
+[01:34:43] practice, a healing center
+[01:34:45] um, and not create a new separate
+[01:34:48] standard for them
+[01:34:50] which I think again draws from maybe old
+[01:34:54] stigmas about this treatment, about the
+[01:34:56] risks, about the patients.
+[01:34:59] Um, I think that um the requiring this
+[01:35:03] landlord approval could jeopardize
+[01:35:05] access to care in available spaces and
+[01:35:09] um affect also
+[01:35:11] the discretion involved of patients
+[01:35:14] and essentially potentially limit
+[01:35:16] people's access to health care. So
+[01:35:19] so in the same spirit I'm concerned
+[01:35:20] about that. Number two, I agree that um
+[01:35:23] we should be adding specific training in
+[01:35:26] adverse experiences
+[01:35:29] um and protocols
+[01:35:31] to the didactic training, specifically
+[01:35:33] adding required minimum required hours
+[01:35:34] of training for the following four
+[01:35:36] areas, end of life and palliative care
+[01:35:38] considerations at eight hours,
+[01:35:41] trauma and trauma informed care at seven
+[01:35:43] hours,
+[01:35:44] screening, suicidality and crisis
+[01:35:46] response at four hours, and managing of
+[01:35:49] challenging experiences during and after
+[01:35:51] psilocybin assisted therapy.
+[01:35:54] This is so important. This is an
+[01:35:55] emerging area as we bring these programs
+[01:35:58] to scale that we know there is a subset
+[01:36:00] of people that do have challenging
+[01:36:02] long-term experiences and it's essential
+[01:36:04] with a medical program dealing with a
+[01:36:06] more vulnerable population you could
+[01:36:08] argue that we are that our training is
+[01:36:11] strong in these areas
+[01:36:14] and that is consistent with our program
+[01:36:16] and we even see in other states they've
+[01:36:19] they're standing up clinics to deal with
+[01:36:21] just adverse situations so I think this
+[01:36:23] is an area that we
+[01:36:25] need to continue to do work and the
+[01:36:27] training is is the appropriate place to
+[01:36:29] start so that everybody involved in
+[01:36:31] providing this care has
+[01:36:33] the best information to do that.
+[01:36:36] Finally I am concerned about the 30-day
+[01:36:39] state approval for applications to
+[01:36:42] request treatment for patients and
+[01:36:45] and
+[01:36:47] Dominic I heard you say at the beginning
+[01:36:49] I think you're referring to this that
+[01:36:50] that it is not
+[01:36:52] whether or not the state being put in a
+[01:36:54] position to decide if someone can
+[01:36:56] receive treatment or not I don't know if
+[01:36:57] you were referring to this
+[01:36:59] >> Yes
+[01:37:00] >> that would be a
+[01:37:01] that would be a huge concern but I am
+[01:37:03] concerned that this paperwork
+[01:37:05] requirement is a potential duplication
+[01:37:07] of other work requirements being
+[01:37:08] promulgated on providers in this very
+[01:37:10] rule and I would strongly encourage the
+[01:37:12] department to review this streamline it
+[01:37:15] only require paperwork for things that
+[01:37:16] need their approval and also require a
+[01:37:19] change to rule that it be done within a
+[01:37:20] lot sooner than 30 days maybe a week or
+[01:37:23] two weeks latest so we're not delaying
+[01:37:25] care.
+[01:37:26] Thank you all so much for this
+[01:37:27] opportunity.
+[01:37:30] >> Thank you Senator.
+[01:37:36] Okay next we have
+[01:37:39] Mary Crow
+[01:37:42] let me just get to your mic here.
+[01:37:46] All right I've allowed your mic you
+[01:37:48] should be able to unmute.
+[01:37:55] >> Good morning my name is Mary Crow I live
+[01:37:57] in Grant County New Mexico in Silver
+[01:37:59] City I currently work in the frontier
+[01:38:04] [clears throat]
+[01:38:05] area of New Mexico. I have worked within
+[01:38:09] the system
+[01:38:11] um for over 30 years.
+[01:38:14] I'm a family nurse practitioner, a
+[01:38:17] psychiatric nurse practitioner, and I'm
+[01:38:19] currently enrolled in New Mexico's
+[01:38:23] psilocybin certification program.
+[01:38:25] My biggest concerns are
+[01:38:29] penalties regarding [clears throat]
+[01:38:33] um
+[01:38:34] the fact that psilocybin is not been
+[01:38:37] decriminalized
+[01:38:39] um as far as how it would affect my
+[01:38:41] clients,
+[01:38:43] how it affect services, and how it would
+[01:38:46] personally affect me. Thank you.
+[01:38:52] >> Thank you, Mary.
+[01:38:54] Let's see here.
+[01:38:58] Okay. And next we have Lisa Ginsberg.
+[01:39:04] Lisa, I have enabled your mic. You
+[01:39:06] should be able to unmute.
+[01:39:09] >> Good morning. My name is Lisa Ginsberg,
+[01:39:12] and I'm the founder and CEO of Changa
+[01:39:14] Institute, the nation's first government
+[01:39:16] accredited psilocybin facilitated
+[01:39:18] training program across Oregon,
+[01:39:20] Colorado, and hopefully soon New Mexico.
+[01:39:23] Um first of all, thank you so much,
+[01:39:26] Senator, for important comments on
+[01:39:28] education
+[01:39:29] and Department of Health for your
+[01:39:31] service and time that you put in in
+[01:39:33] making this possible and bringing to the
+[01:39:36] people of New Mexico and paving the way
+[01:39:37] for the future states that want to bring
+[01:39:40] medical access to psilocybin services on
+[01:39:43] the state and hopefully federal level
+[01:39:45] soon. Um it's been an honor to
+[01:39:49] participate in the rulemaking process
+[01:39:51] for over the past year
+[01:39:53] at Changa Institute. Equity and
+[01:39:55] evidence-based practice and patient
+[01:39:56] safety are the foundation of training
+[01:39:58] approach.
+[01:39:59] And I am grateful to this committee for
+[01:40:01] recognizing the need of qualified
+[01:40:03] practitioners and prioritizing mental
+[01:40:05] health and needs of New Mexicans and for
+[01:40:08] creating a reciprocity pathway that
+[01:40:10] allows established educational programs
+[01:40:13] to support the rollout of the medical
+[01:40:15] psilocybin program.
+[01:40:17] Uh we are proud to bring our expertise
+[01:40:19] and practitioner training to New Mexico
+[01:40:21] and to help to train
+[01:40:23] uh the state's first psilocybin
+[01:40:24] providers.
+[01:40:26] Uh so thank you so much for everyone on
+[01:40:27] this committee for being so involved
+[01:40:30] and doing an outstanding job and really
+[01:40:33] thinking and prioritizing New Mexicans'
+[01:40:37] safety and needs. Um and
+[01:40:41] I I applaud you all. Thank you for
+[01:40:43] bringing this
+[01:40:44] to the people.
+[01:40:50] >> Thank you, Lisa.
+[01:40:56] Okay, next we have Denali Wilson.
+[01:40:59] Denali, I have enabled your mic and you
+[01:41:02] can unmute when you're ready.
+[01:41:06] >> Hi everyone. Um
+[01:41:09] Good morning. My name is Denali Wilson
+[01:41:11] and I serve as the director of strategic
+[01:41:14] support for Healing Advocacy.
+[01:41:16] As an organization, we are committed to
+[01:41:19] the program's success and are offering
+[01:41:21] public comment in that spirit.
+[01:41:23] There are several provisions uh in the
+[01:41:26] draft rules that we believe will limit
+[01:41:28] patient access, complicate insurance
+[01:41:31] coverage,
+[01:41:32] and overall increase costs to patients
+[01:41:34] and to the department. And those have
+[01:41:36] been detailed in length in our written
+[01:41:38] public comment, but there are a few that
+[01:41:41] I want to highlight this morning.
+[01:41:43] First [snorts] is the certifying
+[01:41:45] clinician requirement which goes beyond
+[01:41:47] what was anticipated in the statute.
+[01:41:50] Uh we urge a model that preserves safety
+[01:41:53] without a prescriber gateway.
+[01:41:56] The Medical Psilocybin Act requires only
+[01:41:58] that a patient have a qualifying
+[01:41:59] condition which any licensed provider um
+[01:42:02] authorized [clears throat] to diagnose
+[01:42:03] can confirm.
+[01:42:05] Uh we continue to recommend that the
+[01:42:07] department instead uh regulate around
+[01:42:11] specific contraindications such as
+[01:42:14] medication interactions, uncontrolled
+[01:42:16] hypertension, history of psychosis,
+[01:42:19] um whatever is supported by evidence.
+[01:42:22] And that heightened clinical review and
+[01:42:24] attestation should only be required when
+[01:42:26] a risk factor is present um and be
+[01:42:29] conducted by a clinician whose scope
+[01:42:31] fits that particular risk.
+[01:42:34] The proposed certifying clinician design
+[01:42:36] also creates an important insurance
+[01:42:38] problem to pay attention to
+[01:42:40] uh a medical encounter whose only
+[01:42:43] purpose
+[01:42:44] um is program entry
+[01:42:46] lacks independent medical necessity,
+[01:42:49] which is the requirement for billing
+[01:42:50] insurance.
+[01:42:52] Um and that is going to invite claims
+[01:42:54] denials and clawbacks over time, which
+[01:42:57] is a serious long lonely liability
+[01:42:59] problem.
+[01:43:02] Um if the department does keep this
+[01:43:03] role, we want to see targeted
+[01:43:06] recruitment not just of um medical
+[01:43:08] doctors, nurse practitioners,
+[01:43:10] psychiatric nurse practitioners who will
+[01:43:11] be important providers in this role, but
+[01:43:13] also naturopathic doctors and doctors of
+[01:43:16] oriental medicine who have prescriptive
+[01:43:18] authority in New Mexico and who can help
+[01:43:21] fill the provider gap that the design is
+[01:43:24] likely to create.
+[01:43:26] Um second, we really want to urge the
+[01:43:29] department to reconsider the supervisory
+[01:43:31] relationship that's created in rule
+[01:43:33] between the practitioner and
+[01:43:35] facilitator. The supervision structure
+[01:43:37] imposed can pull the facilitator
+[01:43:41] um their conduct under the medical
+[01:43:43] malpractice law of the state, but those
+[01:43:45] facilitators are not eligible as covered
+[01:43:48] providers. Um so that leaves them
+[01:43:50] potentially personally liable for any
+[01:43:52] claims that arise from medical harm.
+[01:43:55] Um the design also invites payers to
+[01:43:58] deny insurance claims as services
+[01:44:01] delivered by someone not authorized to
+[01:44:03] bill. And so we recommend that you treat
+[01:44:06] these roles as independent with
+[01:44:08] coordination a coordination model
+[01:44:10] instead of a supervisory model.
+[01:44:14] Third and um as you've heard from many
+[01:44:16] parties is the landlord attestation
+[01:44:18] issue.
+[01:44:20] Um this should not apply to patients
+[01:44:22] receiving care in their own home or in
+[01:44:24] long-term care and we endorse the
+[01:44:26] end-of-life options New Mexico proposed
+[01:44:29] exemption which is written in their
+[01:44:30] public comment and copied in ours as
+[01:44:32] well.
+[01:44:34] Um without it the department is likely
+[01:44:35] to seek costly litigation on this issue
+[01:44:38] and the disparate impact that it will
+[01:44:40] have on dying and disabled low income
+[01:44:42] patients in our state.
+[01:44:44] Similar litigation in Oregon has already
+[01:44:46] cost the state hundreds of thousands of
+[01:44:48] dollars.
+[01:44:49] Um Disability Rights New Mexico had to
+[01:44:52] jump off of the call before providing
+[01:44:54] public comment but they have submitted
+[01:44:56] written public comment
+[01:44:58] um in advisory board discussions about
+[01:45:00] this provision. There was a request from
+[01:45:02] the department for legal expertise in
+[01:45:05] support of community opposition to this
+[01:45:07] provision and that has been provided
+[01:45:10] both by the Psychedelic Bar Association
+[01:45:12] who you just heard from and from
+[01:45:14] Disability Rights New Mexico who
+[01:45:16] provided written public comment and
+[01:45:18] legal analysis of the provision. So I'd
+[01:45:20] like to specifically
+[01:45:22] request um special attention on this
+[01:45:25] issue from Mr. Erikson presiding over
+[01:45:28] this hearing and from Mr. Woodward for
+[01:45:30] the General Counsel for the department.
+[01:45:33] Um and finally an an issue related to
+[01:45:35] training suicidality suicidality sorry
+[01:45:39] and challenging experiences appear
+[01:45:41] missing from the didactic requirements
+[01:45:43] in draft rules um but with depression
+[01:45:46] and PTSD as qualifying conditions those
+[01:45:48] are important safety touch points so we
+[01:45:50] recommend a minimum hours for those
+[01:45:52] topics and others. Uh there are no
+[01:45:54] minimum hour present hours present in
+[01:45:56] the draft so thank you. Um we look
+[01:45:59] forward to working to support a strong
+[01:46:01] and accessible program.
+[01:46:06] >> Thank you Denali.
+[01:46:08] Next we have Ian Dunn.
+[01:46:12] Ian I
+[01:46:14] have enabled your mic and you can
+[01:46:16] unmute.
+[01:46:19] >> Hello and good morning everyone. My name
+[01:46:21] is Ian Dunn. I wanted to echo the
+[01:46:23] sentiments
+[01:46:25] spoken by Denali,
+[01:46:27] Senator Steinborn, and others. I'm sorry
+[01:46:30] if I have forgotten your name at this
+[01:46:32] time.
+[01:46:33] I am a patient living with PTSD and I am
+[01:46:35] deeply concerned about the proposed
+[01:46:37] rules, specifically the requirement that
+[01:46:39] treatment
+[01:46:40] in other approved locations receive the
+[01:46:43] property owner's approval rather than
+[01:46:45] approval of the lawful resident.
+[01:46:47] I want to emphasize what this means in
+[01:46:49] practice. For a homeowner, the decision
+[01:46:51] is simple. If their healthcare team
+[01:46:52] determines that their home is an
+[01:46:54] appropriate setting for treatment, they
+[01:46:55] can consent to treatment in their home.
+[01:46:58] For a renter, that same healthcare
+[01:46:59] decision suddenly requires the
+[01:47:01] permission of a third party, their
+[01:47:03] landlord. Nowhere else in medicine do we
+[01:47:05] routinely tell a competent adult who
+[01:47:07] lawfully occupies a home that they must
+[01:47:09] ask their landlord for permission to
+[01:47:11] receive medical treatment there. We do
+[01:47:13] not ask landlords to evaluate diagnoses.
+[01:47:15] We do not ask them to determine whether
+[01:47:17] a treatment is clinically appropriate,
+[01:47:18] and we should not and we should be very
+[01:47:20] cautious about creating a system in
+[01:47:22] which access to healthcare depends upon
+[01:47:24] disclosing private medical information
+[01:47:27] to someone who has no role in the
+[01:47:28] patient's care.
+[01:47:30] I also stand here as an advocate of Gen
+[01:47:32] Z. To my knowledge, I am the only member
+[01:47:34] of Gen Z who has been intimately
+[01:47:35] involved in the development of this
+[01:47:37] program, and I have had the
+[01:47:38] extraordinary opportunity to work
+[01:47:40] alongside clinicians, regulators,
+[01:47:41] advocates, and patients as New Mexico
+[01:47:43] builds something that has never existed
+[01:47:45] here before. But that also means I feel
+[01:47:47] a particular responsibility to point out
+[01:47:49] when a rule may affect my generation
+[01:47:51] differently than generations designing
+[01:47:53] it. My generation has grown up during a
+[01:47:55] profound mental health crisis, but we
+[01:47:57] have shown a remarkable willingness to
+[01:47:59] seek professional mental health
+[01:48:00] services. At the same time, young adults
+[01:48:03] face a housing market in which home
+[01:48:05] ownership is increasingly out of reach.
+[01:48:07] For many people my age, renting is not a
+[01:48:08] temporary inconvenience before buying a
+[01:48:10] house. It is simply the reality of how
+[01:48:13] we live.
+[01:48:14] Those realities collide this rule. A
+[01:48:16] patient who owns a home retains control
+[01:48:18] over whether where they receive
+[01:48:20] treatment, a patient who rents may have
+[01:48:22] to approach their landlord, disclose
+[01:48:23] enough information to explain why
+[01:48:25] permission is being requested in the
+[01:48:27] first place and hope that the landlord
+[01:48:29] is understandable and approves of
+[01:48:31] psilocybin treatment.
+[01:48:32] Consider what we are asking the patient
+[01:48:35] to do. They may have to tell the person
+[01:48:37] who controls whether their lease is
+[01:48:39] renewed that they have a serious mental
+[01:48:41] health condition. They may have to
+[01:48:43] explain that they are seeking a
+[01:48:44] treatment that despite being lawful
+[01:48:46] within New Mexico's medical program
+[01:48:48] remains federally controlled and may
+[01:48:49] still carry significant stigma. And
+[01:48:51] after making those disclosures, the
+[01:48:53] landlord can simply say no.
+[01:48:56] That creates two classes of patients,
+[01:48:58] those who own property and those who do
+[01:49:00] not. Those who own property can make
+[01:49:02] decisions for themselves, those who do
+[01:49:04] not must ask someone else.
+[01:49:07] And this extends beyond Gen Z. The
+[01:49:08] people most affected by this may be
+[01:49:11] young adults, people with limited
+[01:49:12] incomes, rural New Mexicans, people with
+[01:49:14] disabilities, people living on social
+[01:49:16] security income, or anyone for whom home
+[01:49:18] ownership is financially inaccessible.
+[01:49:21] If the if there is a legitimate safety
+[01:49:23] concern about whether a residence is in
+[01:49:25] an appropriate treatment setting, then
+[01:49:28] regulate the safety of the setting,
+[01:49:29] require the appropriate clinician or
+[01:49:31] program, or determine what the location
+[01:49:33] satisfies applicable health and safety
+[01:49:35] standards,
+[01:49:36] require emergency planning, require
+[01:49:38] appropriate staffing and patient
+[01:49:39] protections, but ownership is not a
+[01:49:41] clinical qualification.
+[01:49:44] A landlord is not part of the patient's
+[01:49:45] treatment team. A patient uh property
+[01:49:47] ownership does not make someone better
+[01:49:49] qualified to determine a particular
+[01:49:51] setting is medically appropriate. The
+[01:49:53] question should be, does the patient
+[01:49:56] lawfully reside there? Does the patient
+[01:49:58] consent? And has the location been
+[01:50:00] determined to be clinically and
+[01:50:01] operationally appropriate for treatment?
+[01:50:04] If the answer to those questions is yes,
+[01:50:07] then I struggle to understand what a
+[01:50:09] legitimate patient safety purpose is
+[01:50:11] served by giving a landlord an
+[01:50:13] additional veto power.
+[01:50:15] We we spent an enormous amount of time
+[01:50:16] building safeguards into this program.
+[01:50:18] Those safeguards should protect patients
+[01:50:21] from harm, not protect patients from
+[01:50:23] making healthcare decisions simply
+[01:50:25] because they do not own real estate.
+[01:50:28] New Mexico has an opportunity to build a
+[01:50:30] medical psilocybin program around
+[01:50:32] patient dignity, around privacy, safety,
+[01:50:34] and equitable access. But as someone
+[01:50:37] from the generation that will live with
+[01:50:39] these
+[01:50:40] regulations for decades to come, I am
+[01:50:43] asking you to consider not only how this
+[01:50:45] rule operates on paper, but who will
+[01:50:46] actually bear its burden. Thank you so
+[01:50:48] much for this time. I appreciate your
+[01:50:50] listening to my comment.
+[01:50:58] >> Thank you, Ian. Um
+[01:51:01] and next we have Janice Phelps.
+[01:51:05] And Janice, I have enabled your mic and
+[01:51:08] you can unmute when you're ready.
+[01:51:15] And again, to unmute, there should be a
+[01:51:17] mic icon up at the top of the screen and
+[01:51:21] uh you can select that
+[01:51:23] to unmute.
+[01:51:26] >> There we are. Thank you very much.
+[01:51:29] So my name is Janice Phelps. Um thank
+[01:51:32] you for the opportunity to speak on
+[01:51:33] behalf of the New Mexico Medical
+[01:51:35] Psilocybin Program.
+[01:51:38] My name again, Dr. Janice Phelps. I'm a
+[01:51:41] clinical psychologist, founder of the
+[01:51:43] CIIS, that's the California Institute of
+[01:51:46] Integral Studies certification program
+[01:51:49] in psychedelic therapies and research.
+[01:51:52] We were the first in the country to be
+[01:51:54] an academically based certification
+[01:51:56] program.
+[01:51:58] And we're we've been conducting
+[01:51:59] [clears throat] that education for 10
+[01:52:01] years as well as in Oregon for the past
+[01:52:03] 4 years.
+[01:52:05] I applaud the authoritative and
+[01:52:07] grassroots work by hundreds of New
+[01:52:09] Mexicans on this program.
+[01:52:12] New Mexicans, you have a smaller
+[01:52:15] population, but you have a fierce
+[01:52:17] commitment in service of multiple
+[01:52:20] communities and stakeholders in this
+[01:52:22] project.
+[01:52:24] I have a strong suggestion for another
+[01:52:26] framework on how to assume
+[01:52:28] you will provide safety balanced with
+[01:52:31] access. I second the suggestions of many
+[01:52:35] many others both here and in the 80
+[01:52:37] letters that have been provided for this
+[01:52:39] hearing.
+[01:52:41] I suggest reconsideration of the needs
+[01:52:44] and um reconsider of reviewing further
+[01:52:48] taking the time before settling on this
+[01:52:52] rule
+[01:52:54] to really reassess this landlord
+[01:52:56] approval process. No more needs to be
+[01:52:58] said than was said before. Streamline
+[01:53:01] your access processes and allow relevant
+[01:53:04] telehealth to occur. Provide public
+[01:53:06] education and reduce the training costs.
+[01:53:10] Institute specific trainings as
+[01:53:12] suggested by Dr. Lehman and others.
+[01:53:15] Key importance of modules on cultural
+[01:53:18] humility and teaching being provided by
+[01:53:21] traditional medicine people will make
+[01:53:24] your trainings relevant for the
+[01:53:26] population of New Mexico.
+[01:53:29] I highly recommend these because of my
+[01:53:32] 10-year experience in running and
+[01:53:34] founding the program I just shared with
+[01:53:36] you at CIS. So what happens if some of
+[01:53:39] these provisions increase access and
+[01:53:42] appear to lower safety or appear to
+[01:53:45] lower standards?
+[01:53:47] Please consider the value of your
+[01:53:49] training standards as an assurance of
+[01:53:53] safety thereby allowing you to open
+[01:53:56] access.
+[01:53:58] It's an act of faith to rely on the
+[01:54:00] competencies of your approved service
+[01:54:03] centers and your practitioners. They are
+[01:54:05] willing to provide services with
+[01:54:07] psilocybin that still carry stigma. They
+[01:54:10] will give you feedback perhaps more than
+[01:54:12] you want but particularly at the
+[01:54:14] beginning of the rollout to help you
+[01:54:17] fine-tune the access processes,
+[01:54:20] training processes, eligibility
+[01:54:22] processes, ex and how to evaluate
+[01:54:25] outcomes.
+[01:54:26] Instead, I suggest you envision
+[01:54:28] standards of training as a key way to
+[01:54:31] assure safety and thereby allow you to
+[01:54:34] loosen these provisions that have been
+[01:54:36] spoken about that limit access.
+[01:54:39] Do not underestimate what your core
+[01:54:41] medical and mental health practitioners
+[01:54:43] will do to assure safety.
+[01:54:47] Four of our graduates are working on
+[01:54:49] your rollout, some in very key
+[01:54:50] positions, and we have great faith in
+[01:54:52] them as well as other members of your
+[01:54:55] community that have been working on this
+[01:54:58] uh entire program from the very
+[01:55:00] beginning.
+[01:55:02] I witnessed two large in-person meetings
+[01:55:04] in New Mexico of stakeholders and
+[01:55:07] volunteers and was very impressed with
+[01:55:09] the caliber, commitment, and current
+[01:55:12] expertise in this group.
+[01:55:15] I would suggest you ask training
+[01:55:17] programs in Oregon and Colorado to share
+[01:55:19] their curricular materials with you,
+[01:55:22] thereby lowering costs for training.
+[01:55:25] We in particular have 100 more than 100
+[01:55:28] hours of excellent training by experts
+[01:55:31] which we can provide for your training
+[01:55:33] programs, saving thousands of dollars
+[01:55:36] per person.
+[01:55:38] New Mexico will likely be in an
+[01:55:39] excellent place to receive early
+[01:55:42] HHS and NIH funds and other agent
+[01:55:46] federal agency funds when the federal
+[01:55:48] psilocybin rollout happens, which may be
+[01:55:50] within a year.
+[01:55:52] New Mexico will be in an excellent
+[01:55:54] position
+[01:55:55] to vie for those funds. Those monies
+[01:55:58] will help you shore up suggestion and
+[01:56:02] will help you institute the request.
+[01:56:05] Thank you for your time here. I
+[01:56:07] appreciate all the work that you've done
+[01:56:08] and I wish you the greatest success.
+[01:56:14] >> Janice?
+[01:56:16] >> Yes.
+[01:56:19] >> All right. And next we've got uh
+[01:56:22] Dr. Courtney Hale
+[01:56:24] and
+[01:56:26] uh Courtney, I have allowed your mic you
+[01:56:29] can unmute when you're ready.
+[01:56:38] And again to unmute um there should be a
+[01:56:40] mic icon up on the top banner and you
+[01:56:42] should just select that.
+[01:56:45] >> Thank you very much.
+[01:56:47] I'm Dr. Courtney Hale PhD in
+[01:56:49] transpersonal psychology and a
+[01:56:51] generational practitioner.
+[01:56:54] As someone whose life was saved by
+[01:56:55] Native American
+[01:56:58] and spiritual traditions
+[01:57:00] I'm excited to be here now and um I'm
+[01:57:02] excited to see what's opening up uh for
+[01:57:05] many other people in need.
+[01:57:07] For more than 25 years I've studied and
+[01:57:09] worked alongside Tata Patricio Dominguez
+[01:57:12] who spoke earlier uh in traditional
+[01:57:14] ceremonial settings and his knowledge
+[01:57:17] and lineage helped me to recover from a
+[01:57:19] nearly fatal disease.
+[01:57:21] Um
+[01:57:22] Together we built traditional temazcal
+[01:57:24] uh
+[01:57:24] we built all kinds of projects for
+[01:57:27] at-risk youth for veterans with PTSD.
+[01:57:30] Um my own work includes plant medicine
+[01:57:32] sweat lodge and many other things.
+[01:57:35] Um
+[01:57:35] I pursued a master's degree and a PhD
+[01:57:37] because I wanted to understand why these
+[01:57:39] systems he taught me work
+[01:57:41] and how to teach them responsibly.
+[01:57:43] Uh my master's is on the medicine wheel
+[01:57:46] and how balance orientation and beauty
+[01:57:48] can unlock healing.
+[01:57:50] I'm a PhD in transpersonal psychology
+[01:57:52] developed a structured system using
+[01:57:54] sound and nervous system regulation.
+[01:57:57] So I want to say that my my research and
+[01:57:59] experience over 25 years shows that set
+[01:58:02] setting and the cultural container the
+[01:58:04] preparation and the relationship matter
+[01:58:06] profoundly especially in work with
+[01:58:09] complex PTSD stress anxiety trauma and
+[01:58:12] recovery.
+[01:58:13] I've been working with veterans for 20
+[01:58:15] years um people in recovery.
+[01:58:17] Uh my concern is that the proposed
+[01:58:19] framework may create too much control in
+[01:58:22] some places and not enough meaningful
+[01:58:24] standards in others especially around
+[01:58:27] you know culturally relevant materials.
+[01:58:30] Uh my concern is that facilitators also
+[01:58:32] need to have a direct experience with
+[01:58:34] plant medicine. I went to the FDA
+[01:58:36] hearings in Silver Spring a few weeks
+[01:58:38] back and saw many many people who had
+[01:58:40] zero native understanding, zero personal
+[01:58:43] experience with healing. And and I was
+[01:58:46] shocked that these people are training
+[01:58:48] facilitators.
+[01:58:49] Um I believe that New Mexico must
+[01:58:52] require culturally appropriate training
+[01:58:54] that honors New Mexican traditions
+[01:58:56] rather than sterilizing, controlling or
+[01:58:58] bleaching out the many colors of our
+[01:59:00] traditions.
+[01:59:01] So safety matters, regulation matters,
+[01:59:04] but cultural knowledge, our lived
+[01:59:06] experience in in vastly different
+[01:59:09] places, the Navajo Nation, Apache,
+[01:59:11] Pueblo, Hispanic traditions, these are
+[01:59:14] all very different settings and they all
+[01:59:16] deserve to have an appropriate cultural
+[01:59:18] container. They deserve to have access.
+[01:59:21] People who live outside of the
+[01:59:22] capitalist economy simply don't have the
+[01:59:24] money, but that doesn't mean that they
+[01:59:26] don't have the right or the cultural
+[01:59:27] experience.
+[01:59:29] Um and I just want to make sure that
+[01:59:30] everyone is is represented as
+[01:59:32] appropriately as possible.
+[01:59:34] Um thank you so much for all of your
+[01:59:36] work and thank you for allowing me to
+[01:59:37] speak.
+[01:59:42] >> Thank you Courtney.
+[01:59:44] See next we have Jennifer Johnson.
+[01:59:48] And Jennifer, I have allowed your mic.
+[01:59:51] You can unmute when you're ready.
+[01:59:59] >> Good morning.
+[02:00:01] Um
+[02:00:02] thanks so much for letting me speak and
+[02:00:04] I've really really enjoyed all of the
+[02:00:06] comments. Um
+[02:00:09] this has been great. So my name is
+[02:00:11] Jennifer Johnson.
+[02:00:12] Um I am a hospice RN in Taos.
+[02:00:16] Um [snorts] I'm helping build an end of
+[02:00:17] life psychedelic care program for my
+[02:00:19] hospice and I'm also a trained
+[02:00:20] psychedelic facilitator in private
+[02:00:22] practice. I've been working with this
+[02:00:24] medicine for approximately nine years
+[02:00:26] personally and it's been pivotal in my
+[02:00:28] healing.
+[02:00:30] Um I support this program and I really
+[02:00:31] want it to succeed, but as written,
+[02:00:34] these rules will keep most of my dying
+[02:00:35] patients and many rural New Mexicans
+[02:00:37] from ever receiving care.
+[02:00:39] I'm asking for five changes. First, um,
+[02:00:42] delete the property owner statement.
+[02:00:44] I'm a landlord myself. Um, a signed
+[02:00:47] acknowledgement gives an owner nothing
+[02:00:48] to gain and something to lose, so many
+[02:00:50] won't sign it.
+[02:00:52] And, um, hospice patients who rent will
+[02:00:54] lose care in their own homes. This
+[02:00:57] provision was borrowed from medical
+[02:00:58] cannabis where the landlord's concern
+[02:01:00] was smoke on the property. That concern
+[02:01:02] doesn't exist in a supervised psilocybin
+[02:01:05] session. New Mexico doesn't require a
+[02:01:07] landlord's permission for a patient to
+[02:01:09] use medical aid in dying at home or for
+[02:01:12] hospice to bring opioids into a rented
+[02:01:14] home. A supervised psilocybin session
+[02:01:17] shouldn't be the one end-of-life choice
+[02:01:19] that needs a landlord's signature.
+[02:01:21] The department has pointed to federal
+[02:01:23] law, but New Mexico already chose to
+[02:01:25] depart from federal law when it passed
+[02:01:27] this act.
+[02:01:29] Federal illegality alone can't justify
+[02:01:31] giving landlords a veto over patient
+[02:01:33] care.
+[02:01:35] If the department wants documentation,
+[02:01:37] let the patient show their right to live
+[02:01:38] in the home and require the provider to
+[02:01:41] bring only the session dose and remove
+[02:01:42] anything unused the same day.
+[02:01:44] At a minimum, exempt end-of-life care
+[02:01:47] and in-home patients. Second, remove the
+[02:01:49] certifying clinician requirement. The
+[02:01:51] act defines a clinician as a licensed
+[02:01:53] provider with a department permit, and
+[02:01:55] it makes a qualifying diagnosis the
+[02:01:57] threshold for entry. Nothing in the act
+[02:01:59] requires a controlled substance
+[02:02:01] registration. The real risks in
+[02:02:03] psilocybin therapy are psychological or
+[02:02:05] are medical risks that must be screened
+[02:02:07] on the day of the session like
+[02:02:09] intoxication.
+[02:02:10] A one-time prescriber visit misses both.
+[02:02:13] Instead, regulate around the specific
+[02:02:15] contraindications, medications, and
+[02:02:17] histories that need clinical review and
+[02:02:20] require sign-off from a clinician whose
+[02:02:22] scope fits that risk. There's also a
+[02:02:24] financial problem. An appointment whose
+[02:02:27] only purpose in this program is entry
+[02:02:29] invites insurance denials and clawbacks
+[02:02:32] and more cost.
+[02:02:34] Third, um, the patient application. No
+[02:02:36] patient ever possesses psilocybin
+[02:02:38] outside a supervised session, so there's
+[02:02:40] nothing for an application or card to
+[02:02:42] authorize. It adds burden for the
+[02:02:44] department, creates another store of
+[02:02:46] sensitive patient data, and adds stigma.
+[02:02:48] For hospice patients, every added week
+[02:02:50] of waiting time is time they don't have.
+[02:02:53] Fourth, let registered nurses be
+[02:02:54] certified as practitioners, at least for
+[02:02:56] end-of-life care. Right now, the
+[02:02:58] practitioner permit is limited to
+[02:02:59] therapy, counseling, and behavioral
+[02:03:01] health licenses.
+[02:03:03] Hospice nurses already assess and
+[02:03:05] monitor patients, manage symptoms and
+[02:03:07] medications, coordinate with physicians,
+[02:03:09] and support dying patients and their
+[02:03:11] families through emotional and
+[02:03:13] existential distress.
+[02:03:15] Excludia shrinks the workforce best
+[02:03:17] prepared to do this work.
+[02:03:19] Fifth, drop the requirement for a
+[02:03:21] practitioner in the room at every
+[02:03:22] session. Require medical clearance from
+[02:03:24] a qualified provider before the
+[02:03:26] treatment and let the certified
+[02:03:27] facilitators work within their training
+[02:03:29] and license they hold, referring out
+[02:03:32] when a patient's need exceed that scope.
+[02:03:34] Two certified people at every bedside
+[02:03:36] doubles the cost of every session. In
+[02:03:39] rural and frontier counties and in
+[02:03:40] patients' home, it often won't be
+[02:03:42] possible before a patient dies. The rule
+[02:03:44] already lets the department waive the
+[02:03:46] ratio when it's a barrier to safety
+[02:03:49] and is
+[02:03:50] and is otherwise addressed.
+[02:03:52] End-of-life care is exactly that case.
+[02:03:54] Please write that exemption into the
+[02:03:56] rule rather than making dying patients
+[02:03:58] wait on case-by-case waivers.
+[02:04:00] Finally, I'm worried about what happens
+[02:04:03] if the legal program is costly is this
+[02:04:05] costly and cumbersome.
+[02:04:07] Many experienced practitioners will
+[02:04:09] simply stay underground. The people left
+[02:04:11] behind will be the ones least able to
+[02:04:13] pay the higher fees of all these added
+[02:04:15] layers.
+[02:04:17] Rule low income and dying New Mexicans.
+[02:04:20] A program this hard to join won't make
+[02:04:22] anyone safer safer. It will only make
+[02:04:24] safe care harder to reach.
+[02:04:26] Thank you so much for your time.
+[02:04:31] >> Thank you, Jennifer.
+[02:04:33] And next we have Maria Feeney.
+[02:04:38] Maria, I have allowed your mic and you
+[02:04:41] can unmute.
+[02:04:43] >> [clears throat]
+[02:04:43] >> Hi, can you hear me?
+[02:04:46] >> Yes.
+[02:04:47] >> Okay, great.
+[02:04:48] Uh hi, my name is Maria Feeney, Dr.
+[02:04:49] Maria Feeney. Uh I have a PhD in
+[02:04:51] biomedical engineering. I'm an expert in
+[02:04:53] brain stimulation and I've actually
+[02:04:54] decided to leave that field to
+[02:04:56] transition into psychedelic medicine.
+[02:04:58] I'm getting a degree in counseling right
+[02:05:00] now because
+[02:05:01] um as a sexual trauma survivor, this is
+[02:05:04] the only thing that has helped me heal
+[02:05:06] and I feel so incredibly passionate
+[02:05:08] about this medicine that I have
+[02:05:10] completely pivoted my entire academic
+[02:05:12] career.
+[02:05:13] Um I want to say I'm super excited to be
+[02:05:16] here. I'm super excited this is
+[02:05:17] happening in New Mexico
+[02:05:20] and I do have several concerns
+[02:05:22] uh some of which are echoing what other
+[02:05:24] people have shared and there's a few
+[02:05:26] that I don't think have been highlighted
+[02:05:27] yet.
+[02:05:29] And I really have three uh main things
+[02:05:31] that I want to discuss and you know, I
+[02:05:33] think that the whole point of we need to
+[02:05:36] learn from the mistakes that have
+[02:05:37] happened in other states, especially
+[02:05:39] Oregon. Uh this program is just not
+[02:05:42] being rolled out to as many people as it
+[02:05:43] could be in Oregon and a lot of that
+[02:05:45] comes down to access and affordability.
+[02:05:49] And so I think the three things we need
+[02:05:51] to consider in New Mexico are access,
+[02:05:53] practicality, and affordability.
+[02:05:56] Um
+[02:05:57] so I just want to go ahead and echo
+[02:05:59] others have said about I don't I don't
+[02:06:01] think it's appropriate for the landlord
+[02:06:03] approval uh clause. I think that it
+[02:06:06] creates a lot of additional legal issues
+[02:06:09] and frankly, landlords are never um
+[02:06:12] consulted for any other medical
+[02:06:14] procedure that's done on a patient in
+[02:06:16] the home and I I just don't think this
+[02:06:18] is appropriate.
+[02:06:20] I also completely disagree with um
+[02:06:23] uh 7.35.3.11a8
+[02:06:27] um indicating that a landlord needs to
+[02:06:30] approve that the healing center does
+[02:06:32] medical psilocybin in a
+[02:06:34] in the in the context of a rental
+[02:06:36] property um for for a business. I think
+[02:06:39] that again, this is just an added
+[02:06:42] barrier where a landlord is likely to
+[02:06:44] say no because of all the litigation
+[02:06:47] issues that we might have in this state
+[02:06:49] and any kind of mental fear they might
+[02:06:51] have about that when
+[02:06:52] um
+[02:06:54] really what that's going to end up doing
+[02:06:55] is limiting access for small businesses
+[02:06:58] and ultimately limiting access in poor
+[02:07:00] communities where people may not even
+[02:07:02] understand what this medicine is and so
+[02:07:04] landlords might be, you know, have a
+[02:07:06] knee jerk reaction of fear. So I really
+[02:07:08] don't think that's necessary for the
+[02:07:11] ultimate success of this to which is
+[02:07:13] really we want to get good care out to
+[02:07:15] patients to protect them and to have
+[02:07:17] properly educated facilitators and I
+[02:07:19] think if you have that there's no reason
+[02:07:22] to involve a landlord whether it's in
+[02:07:24] um a client's rented uh personal
+[02:07:27] property or whether we're looking at
+[02:07:30] um facilities where businesses are
+[02:07:32] operating.
+[02:07:33] So the other main concern I have which
+[02:07:35] again is coming back to cost is the
+[02:07:38] group ratios. So in the um I think
+[02:07:42] [clears throat] it's 7.35.3.28
+[02:07:45] H5
+[02:07:47] it discusses that uh
+[02:07:49] in
+[02:07:50] you know we'll have to have um so many
+[02:07:53] facilitators or practitioners per person
+[02:07:56] and I think that these ratios are a
+[02:07:58] little bit too high and generous. I
+[02:08:00] think having um one uh one person who's
+[02:08:05] facilitating whether that's a
+[02:08:06] facilitator or a practitioner
+[02:08:09] two three or four patients is more than
+[02:08:12] enough. So with the existing um
+[02:08:15] requirements if you have a group of
+[02:08:17] eight people
+[02:08:19] you would need one facilitator and four
+[02:08:21] um practitioners to be in the room. So
+[02:08:24] that's five people who are getting paid
+[02:08:26] to be there for eight people
+[02:08:28] experiencing psilocybin.
+[02:08:35] >> Marina, we just lost your audio.
+[02:08:45] >> Give you a second to see if you can
+[02:08:46] reconnect.
+[02:08:57] I see you turned off your mic. Uh let's
+[02:08:59] see if you're able to turn that back on.
+[02:09:02] >> Can you hear me now?
+[02:09:04] >> Yes. Yep.
+[02:09:05] >> Okay. Okay. Um
+[02:09:06] >> Okay. Yeah, and we stopped the clock, so
+[02:09:08] we will
+[02:09:09] >> Oh, thank you. I'm not sure if my
+[02:09:10] internet just got unstable there for a
+[02:09:12] second, but
+[02:09:13] um I'm not sure where I got cut off.
+[02:09:17] I was I was talking
+[02:09:19] to um client ratio. Did you hear what I
+[02:09:23] started discussing there?
+[02:09:26] >> Uh yeah, let me see what I can actually
+[02:09:28] see in the transcript what the last
+[02:09:29] thing you said. So the last thing you
+[02:09:30] said uh so that's five people who are
+[02:09:32] getting paid to be there for eight
+[02:09:33] people experiencing.
+[02:09:35] >> Yes. Okay, great. Yeah, um I just think
+[02:09:37] that that's going to You know, the whole
+[02:09:39] point of having groups is to reduce
+[02:09:41] cost, to make things more accessible. I
+[02:09:44] mean, there's also many other benefits.
+[02:09:46] It gives community support. It mirrors
+[02:09:49] an ancestral model of how these
+[02:09:51] medicines have been given, which have
+[02:09:52] always been given in community. And so
+[02:09:54] that the group therapy aspect,
+[02:09:56] interpersonal support is also there.
+[02:09:59] But I really don't think that um that
+[02:10:02] kind of ratio is necessary. I think it's
+[02:10:04] going to make this more expensive, and I
+[02:10:06] think ultimately it's going to block
+[02:10:08] block access for um lots of people in
+[02:10:12] our state. We are a poor state.
+[02:10:15] Okay, and then um yeah, also just saying
+[02:10:17] like if you have a group of 12, you
+[02:10:19] would need two facilitators plus six
+[02:10:21] practitioners, which is eight people in
+[02:10:24] the room for 12 people going through a
+[02:10:26] psilocybin, which I just think is too
+[02:10:27] much. I think that should be reduced to
+[02:10:29] something like
+[02:10:31] um maybe one facilitator per or
+[02:10:34] practitioner per four people, I think is
+[02:10:37] more than enough. Um so yeah, I think
+[02:10:40] that's all I had to say. Um oh, also
+[02:10:42] there's a require
+[02:10:44] Oh, okay. Thank you.
+[02:10:47] >> thank you Maria
+[02:10:49] um let's see and next uh we have Sage
+[02:10:53] and Sage I have allowed your mic and if
+[02:10:55] you could also um whoops oh no I didn't
+[02:11:01] okay there we go I have now allowed your
+[02:11:02] mic
+[02:11:03] um and you should be able to unmute when
+[02:11:05] ready and if you could also state your
+[02:11:07] uh last name as well
+[02:11:09] >> [clears throat]
+[02:11:10] >> yes hi good morning my name is Sage
+[02:11:13] Roman Nose
+[02:11:15] also uh the Cheyenne pronunciation is
+[02:11:20] and I am a recognized member
+[02:11:23] of a federally recognized tribe of the
+[02:11:26] Cheyenne Nation
+[02:11:28] I am also
+[02:11:30] a found founded Healing Gardens Church
+[02:11:34] and I'm speaking on behalf of myself as
+[02:11:37] a medicine woman and for all other
+[02:11:40] indigenous um tribal members and
+[02:11:43] medicine people whether it it's through
+[02:11:46] uh blood or through training
+[02:11:49] and um
+[02:11:50] I know that um
+[02:11:53] I don't
+[02:11:55] I'm I'm not used to sharing cuz it is
+[02:11:57] not it's not traditional to say like oh
+[02:11:59] I'm this and I'm that but I do have to
+[02:12:01] share this because this is credible
+[02:12:04] knowledge that I've received even though
+[02:12:06] it's not from schooling so I respect
+[02:12:09] licensing and I respect college
+[02:12:11] academics but I also ask that my
+[02:12:14] training not be discredited
+[02:12:17] so as I grew up in my tribe I have had
+[02:12:20] training
+[02:12:21] uh since I was very young sitting in
+[02:12:23] ceremony preparing plants and um holding
+[02:12:26] space
+[02:12:28] and um
+[02:12:30] I my my given name from the tribe was
+[02:12:33] Woman with Medicine and then later on
+[02:12:36] through Sundance ceremony was changed to
+[02:12:38] Sage Woman
+[02:12:39] so I so my lineage uh is a long line of
+[02:12:43] healers since time immemorial
+[02:12:47] and after holding over 300 ceremonies at
+[02:12:49] least, I don't keep track, but I could
+[02:12:52] somehow figure out the documents for
+[02:12:54] that. And
+[02:12:55] through my training, through hands-on
+[02:12:58] and through trials and tribulations and,
+[02:13:01] you know,
+[02:13:03] through initiation, through the plants,
+[02:13:06] working with the plants themselves, just
+[02:13:09] the amount of
+[02:13:10] what I have so gratefully been able to
+[02:13:14] learn and receive and and access, and
+[02:13:17] this is all to share. This is my life
+[02:13:21] long
+[02:13:22] soul's path. It's very deep to me. And I
+[02:13:25] would like to be accessible for people.
+[02:13:28] I don't want to be in a niche where, you
+[02:13:30] know, people have to go to Costa Rica or
+[02:13:32] Peru for me to hold the ceremonies for
+[02:13:34] them.
+[02:13:36] I want to be
+[02:13:38] not underground. I I want to be
+[02:13:42] a number that you can contact so that
+[02:13:44] way I can be there for people.
+[02:13:47] And also, you know, being more
+[02:13:50] accessible, speaking financially for
+[02:13:53] those that can afford it because there
+[02:13:55] is so much
+[02:13:57] community service that goes into this
+[02:13:59] work because people, a lot of people
+[02:14:01] cannot afford the expenses of these
+[02:14:04] plants.
+[02:14:05] And
+[02:14:07] so I lived in the jungle with the
+[02:14:08] Shipibo tribe. I was also adopted in in
+[02:14:12] order to receive the information that I
+[02:14:14] have. And then later on
+[02:14:17] practicing under a very powerful
+[02:14:18] medicine woman in Oaxaca for the
+[02:14:21] psilocybin specifically, doing a
+[02:14:24] year-long dieta with the mushroom
+[02:14:27] medicine.
+[02:14:28] And I again, I just want to share that
+[02:14:33] there's so much knowledge that
+[02:14:36] people do have without having a license.
+[02:14:39] And
+[02:14:40] I think it's just as credible and valid.
+[02:14:45] And
+[02:14:46] that's what I would like to share
+[02:14:48] is that to please consider the medicine
+[02:14:51] people of this lineage.
+[02:14:56] >> Thank you, Sage.
+[02:14:57] Um
+[02:15:00] All right. Next we have Robin Chavez.
+[02:15:05] And Robin, I have allowed your mic and
+[02:15:07] you should be able to unmute.
+[02:15:11] >> Good morning. My name is Robin Chavez.
+[02:15:13] I'm the founder and CEO of Red Willow
+[02:15:15] Hospice. I'm also a graduate of Dr.
+[02:15:18] Phatemy's Conscious Physician
+[02:15:19] Psychedelic Academy, which is a New
+[02:15:21] Mexico-based
+[02:15:22] nine-month facilitator training program.
+[02:15:25] And I am here on behalf of the patients
+[02:15:27] we serve,
+[02:15:29] individuals at end of life, those
+[02:15:31] receiving palliative care and their
+[02:15:32] families.
+[02:15:34] I also speak from personal experience as
+[02:15:36] I'm a generational New Mexican
+[02:15:39] with generational trauma.
+[02:15:41] I have experienced domestic violence. I
+[02:15:43] have lived with anxiety, depression,
+[02:15:45] postpartum depression,
+[02:15:47] and psilocybin changed my life and
+[02:15:48] brought me to healing and the inner work
+[02:15:50] that I needed to do.
+[02:15:52] I want every qualifying New Mexican to
+[02:15:54] have that same opportunity.
+[02:15:57] My central concern is equity.
+[02:15:59] As drafted, these rules would make
+[02:16:00] access depend on whether a patient owns
+[02:16:02] a home, lives near a specially permitted
+[02:16:04] clinician, and can afford to wait. And I
+[02:16:07] offer four alternatives.
+[02:16:09] First, the property owner statement.
+[02:16:12] Uh most hospice patients uh
+[02:16:15] receive care in their home, and many
+[02:16:17] many of our patients are renters.
+[02:16:19] Requiring landlord signature would put
+[02:16:21] this care out of reach for low lower
+[02:16:23] income families and older adults adults
+[02:16:25] on fixed incomes.
+[02:16:27] We ask that it not apply to end-of-life
+[02:16:29] patients, patients receiving home care
+[02:16:32] or long-term care residents.
+[02:16:34] Alternatively, the department may
+[02:16:35] consider Colorado's model
+[02:16:37] where the patient simply demonstrates a
+[02:16:39] right to reside there.
+[02:16:41] Second, the certifying clinician
+[02:16:43] requirement.
+[02:16:44] The act requires only a qualifying
+[02:16:46] condition confirmed by a state
+[02:16:49] licensed New Mexico provider
+[02:16:51] in a state as rural as ours, an extra
+[02:16:53] in-person visit can mean hours of
+[02:16:55] travel, which a seriously ill patient
+[02:16:58] cannot make.
+[02:16:59] We recommend regulating around specific
+[02:17:01] contraindications and medications with
+[02:17:04] an attestation from a qualified
+[02:17:06] clinician, including registered nurses
+[02:17:08] acting within their scope of practice
+[02:17:10] where risk is identified.
+[02:17:12] Third, the patient application.
+[02:17:15] No patient possesses psilocybin outside
+[02:17:17] a supervised session, so the application
+[02:17:19] serves no clear purpose. Many of our
+[02:17:21] patients do not have 30 days to wait. We
+[02:17:23] ask that it be struck.
+[02:17:25] [snorts] Fourth, the requirement for
+[02:17:27] both both a practitioner and a
+[02:17:29] facilitator.
+[02:17:30] Two professionals per session raises
+[02:17:32] costs and limits availability,
+[02:17:34] especially in rural areas.
+[02:17:36] We ask that this be struck.
+[02:17:38] That registered nurses be recognized as
+[02:17:40] qualified providers within their scope
+[02:17:42] of practice and that a trusted support
+[02:17:44] person be permitted alongside a single
+[02:17:46] qualified provider.
+[02:17:48] Finally,
+[02:17:50] hospice teams place opioids and other
+[02:17:52] controlled pharmaceuticals in patient
+[02:17:54] homes every day unsupervised without a
+[02:17:56] landlord signature,
+[02:17:58] application, or waiting period.
+[02:18:00] Psilocybin given under
+[02:18:02] direct supervision would face far
+[02:18:04] greater oversight.
+[02:18:06] It should not be regulated as the
+[02:18:07] alternative.
+[02:18:09] For many of our patients, it is the real
+[02:18:11] medicine, and every qualifying New
+[02:18:13] Mexican deserves fair access. Thank you.
+[02:18:20] >> Thank you, Robin.
+[02:18:21] Um and next we have Amy Wong Hope.
+[02:18:27] And Amy, I have enabled your mic and you
+[02:18:30] should be able to unmute.
+[02:18:33] >> Hey, can you hear me?
+[02:18:35] >> Yes.
+[02:18:36] >> Okay, great. Thank you. Thank you for
+[02:18:37] the opportunity to comment on the rules
+[02:18:40] and regulations, and thank you to the
+[02:18:42] advisory board who has been putting
+[02:18:43] these together and and making comments
+[02:18:45] throughout.
+[02:18:46] I'm really impressed with the comments
+[02:18:48] that I've heard today and am in
+[02:18:51] agreement with um the previous speaker
+[02:18:54] who has echoed many of the things that
+[02:18:56] we've been already talking about
+[02:18:57] regarding the certifying clinician who
+[02:18:59] is acting as a medical practitioner. I
+[02:19:01] will not repeat my concerns with that
+[02:19:03] because I already agree that uh it is
+[02:19:06] not increasing safety to have a medical
+[02:19:08] practitioner nor is it um it's it's a a
+[02:19:13] very very big barrier to accessibility.
+[02:19:16] When I think about hospice um uh
+[02:19:19] journeyers who um who really have um so
+[02:19:23] many limitations already you're it's
+[02:19:25] creating another limit limitation to
+[02:19:28] accessibility for them and they have
+[02:19:29] precious little time to wait. They have
+[02:19:32] a very very short window in which to
+[02:19:35] engage with the psychedelic experience
+[02:19:37] with uh psilocybin in order to actually
+[02:19:41] experience the benefits afterwards and
+[02:19:43] integrate those changes from the
+[02:19:45] psilocybin experience so that they can
+[02:19:47] actually have um qualified you know
+[02:19:50] meaningful uh meaningful change happen
+[02:19:53] in terms of how they feel about their
+[02:19:55] end of life care and their relationships
+[02:19:57] with others and the
+[02:19:58] existing time they have. I also am very
+[02:20:01] concerned about the certifying clinician
+[02:20:03] creating a false sense of a green light
+[02:20:06] for a possible journeyer thinking that
+[02:20:09] just because they have been certified by
+[02:20:11] a clinician for psilocybin that they
+[02:20:13] will then say to a practitioner
+[02:20:15] facilitator well I've been green lit for
+[02:20:17] this so why are you denying me?
+[02:20:19] Um
+[02:20:20] both um as mental health professionals
+[02:20:23] and I am a licensed social worker in New
+[02:20:26] Mexico and Colorado as well as a
+[02:20:28] licensed natural medicine clinical
+[02:20:29] facilitator.
+[02:20:31] I know that when I am vetting somebody
+[02:20:34] for whether to guide uh and sit for them
+[02:20:37] up in uh in with psilocybin in Colorado
+[02:20:40] that their readiness may may be
+[02:20:42] different. Um sometimes a uh a
+[02:20:45] co-occurring um mental health diagnosis
+[02:20:48] that would be contraindicated for
+[02:20:49] psilocybin shows up a month into
+[02:20:52] preparation and a single incident
+[02:20:55] prescription uh prescribing diagnostic
+[02:20:58] is not enough for a certifying clinician
+[02:21:00] to know if that contraindication is
+[02:21:02] there. The burden is always on me as a
+[02:21:05] natural medicine facilitator to talk
+[02:21:08] talk to the rest of the treatment team
+[02:21:10] for a person if there are
+[02:21:11] contraindications which are either
+[02:21:13] medical or mental health related. So I
+[02:21:16] really suggest that that medical
+[02:21:18] prescriber or certifying clinician be
+[02:21:20] removed. I also want to speak to the
+[02:21:22] educational requirements and uh the
+[02:21:24] concerns that have been brought up about
+[02:21:27] um uh indigenous teachers and
+[02:21:29] traditional medicine holders. I agree
+[02:21:31] with what has been shared. I have
+[02:21:33] started studying with a Oaxacan elder
+[02:21:35] and through experiencing that time with
+[02:21:37] that Oaxacan elder
+[02:21:39] can see that though I got trained
+[02:21:42] through Inner Track um psilocybin
+[02:21:44] certification in Oregon
+[02:21:47] um that the the understanding of how
+[02:21:50] those medicines work um and how to
+[02:21:53] really honor them as the facilitator in
+[02:21:56] the room
+[02:21:58] and to honor them that really that
+[02:22:00] myself as a
+[02:22:02] uh a trauma clinician and a licensed
+[02:22:05] facilitator I am just holding a safe
+[02:22:07] physical space, a safe emotional space
+[02:22:11] and offering uh an opportunity for the
+[02:22:14] person to prepare so that they can open
+[02:22:16] up to what the medicine can do for them
+[02:22:19] in the session.
+[02:22:20] So I just wanted to say that and I also
+[02:22:23] think that um the previous speaker and I
+[02:22:25] I'm sorry to forget her name what she
+[02:22:27] said she was licensed in Colorado in
+[02:22:29] Oregon about dosing that the
+[02:22:32] practitioner ratio in Oregon is set up
+[02:22:35] such that depending on the amount that
+[02:22:38] that the
+[02:22:39] depending on the amount of people in the
+[02:22:41] room there's a certain amount of dosage
+[02:22:43] that is allowed per journeyer and
+[02:22:46] usually the ratio is two practitioners
+[02:22:49] to
+[02:22:50] um two
+[02:22:51] two facilitators to about six or eight
+[02:22:54] people
+[02:22:55] and then there's a certain limitation on
+[02:22:57] how much uh psilocybin each person can
+[02:22:59] take in the room.
+[02:23:00] Um, I have submitted some public
+[02:23:02] comment. The public comments have been
+[02:23:03] really astounding. Um, I really urge the
+[02:23:07] DOH and the decision making to to really
+[02:23:11] consider the public comments and the
+[02:23:12] comments here today. And um, thank you
+[02:23:15] so much for the time to comment.
+[02:23:19] >> All right. Thank you, Amy. And it looks
+[02:23:21] like we have reached the last online
+[02:23:25] public
+[02:23:26] comment here.
+[02:23:28] And we have Roberto Flores.
+[02:23:30] And
+[02:23:32] Roberto, I have enabled your mic and you
+[02:23:34] should be able to unmute.
+[02:24:02] >> Hello. Good morning. Can you hear me?
+[02:24:06] >> Yes, we can hear you. Thanks.
+[02:24:08] >> Awesome. Sorry, I was trying to unmute.
+[02:24:11] We really quick. My name is Dr. Roberto
+[02:24:13] Flores. I'm a psychiatrist over in
+[02:24:16] Sunland Park,
+[02:24:18] New Mexico, and I treat a variety of
+[02:24:21] patients over the course of my career.
+[02:24:23] And just really quick, I just wanted to
+[02:24:25] point out, I think
+[02:24:27] just
+[02:24:29] about what has already been said, but
+[02:24:31] pointing out towards
+[02:24:33] an important point that I think should
+[02:24:35] be also considered for the board,
+[02:24:37] recognizing that regulatory restrictions
+[02:24:40] can also influence and ultimately
+[02:24:42] dictate patient behavior. We can use the
+[02:24:44] experience of the medical cannabis that
+[02:24:47] provides a useful example for when
+[02:24:50] access and qualifying conditions,
+[02:24:52] purchasing options and methods of that
+[02:24:55] particular product were overly
+[02:24:57] restricted. Some patients may have
+[02:24:59] sought cannabis outside of the
+[02:25:02] medical programs rather than abandoning
+[02:25:05] the treatment that they were ultimately
+[02:25:07] seeking, and I believe that a similar
+[02:25:09] dynamic could occur with psilocybin.
+[02:25:13] I respectfully ask the board to consider
+[02:25:15] a more flexible framework
+[02:25:18] that can maintain appropriate clinical
+[02:25:19] safeguards while giving qualified
+[02:25:21] patients reasonable autonomy in how and
+[02:25:24] where treatment can occur. I believe the
+[02:25:28] regulation should not only seek to
+[02:25:30] prevent diversion, but it should also
+[02:25:32] avoid creating restrictions
+[02:25:34] that unintentionally
+[02:25:37] encourage patients to leave the
+[02:25:38] regulated system, which I think I mean,
+[02:25:41] in all honesty, many people that I even
+[02:25:44] treat
+[02:25:45] might already be,
+[02:25:46] you know, trying this on their own, and
+[02:25:48] I just wanted to point that out. Thank
+[02:25:50] you so much for the opportunity, and I
+[02:25:52] wish everyone a safe and happy weekend.
+[02:26:00] >> All right. Thank you, Roberto. And
+[02:26:02] with that, I will hand it back to
+[02:26:05] Craig.
+[02:26:08] Um, it doesn't [clears throat] look like
+[02:26:11] anybody via telephone
+[02:26:13] had raised their hand. There was
+[02:26:14] instruction
+[02:26:15] to do that for the announcement,
+[02:26:17] [clears throat] and I didn't see any,
+[02:26:18] so.
+[02:26:18] >> Okay. Thank you.
+[02:26:22] All right. That will end the offering of
+[02:26:25] public comments in this hearing with the
+[02:26:27] Department of Health, and I would like
+[02:26:28] to thank the witnesses who participated
+[02:26:31] today and those who provided written
+[02:26:32] comments as well.
+[02:26:35] The audience is reminded that the new
+[02:26:37] rules will become effective 30 days
+[02:26:39] after they're filed with records and
+[02:26:40] archives by the Department of Health,
+[02:26:43] and with that, all adjourn the hearing.
+[02:26:45] Thank you.
+[02:26:53] >> Thank you.
+[02:26:53] >> Thank you.
