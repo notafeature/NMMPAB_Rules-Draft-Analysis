@@ -34,22 +34,27 @@ STATUS = [
                  "posted the <a href=\"/documents/rules-7.35.2-amendments-adopted-2026-12-08-approved.pdf\" "
                  "target=\"_blank\" rel=\"noopener\">adopted amendment</a> on its rules page; as of "
                  "November 30, 2026 it does not appear in the New Mexico Register, through Volume "
-                 "XXXVII, Issue 22. <a href=\"rule.html#s7\">The adopted rule</a> page still "
-                 "typesets the June 23 text with the August 25 proposals noted at each section. "
-                 "The record is on <a href=\"record.html#e-2026-11-19\">Meetings and filings</a>.",
+                 "XXXVII, Issue 22, and Issue 23 is scheduled for December 8, 2026. "
+                 "<a href=\"rule.html#s7\">The adopted rule</a> page typesets the rule as in "
+                 "force from December 8, Sections 7, 10, and 24 from the amendment. The record is on <a href=\"record.html#e-2026-11-19\">Meetings and filings</a>.",
     },
     {
         "id": "amendment-fund",
         "state": "open",
         "date": DATES["amend2"],
         "summary": "A further amendment to the definitions, adding eleven terms for the treatment "
-                   "equity fund, was proposed October 20 and goes to a rule hearing on November 20",
+                   "equity fund, was proposed October 20 and went to the November 20 rule hearing; "
+                   "it is not adopted",
         "stand": "On October 20, 2026 the department proposed a further amendment to 7.35.2.7, "
                  "carrying the terms of the August 25 amendment and adding eleven for the "
                  "proposed 7.35.4 NMAC, Treatment Equity Fund, which imports its definitions "
-                 "from this section. The notice fixes a rule hearing on both for November 20, "
-                 "2026, 9:00 AM, in Santa Fe and by video conference and telephone. The proposed "
-                 "fund rule and the hearing are on <a href=\"/7.35.4/index.html\">its pages</a>.",
+                 "from this section. The notice fixed the rule hearing on both for November 20, "
+                 "2026. The department's exhibit binder for that hearing, with the written public "
+                 "comments, is dated November 23, 2026 by its metadata. As of December 1, 2026 no "
+                 "hearing officer's report on it and no adoption is posted on the department's "
+                 "rules page. It was drawn on the August 25 text, which defined the certifying "
+                 "clinician; the amendment adopted November 19 does not. The proposed fund rule and "
+                 "the record are on <a href=\"/7.35.4/index.html\">its pages</a>.",
     },
     {
         "id": "text",

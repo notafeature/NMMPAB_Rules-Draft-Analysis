@@ -128,7 +128,12 @@ for _n, _note in [
            "appropriate candidate\" (amendment p. 4). This Part uses qualified patient for "
            f"eligibility throughout. The {_R} proposes that a practitioner certify the patient in "
            "place of a certifying clinician (Response, pp. 2 to 3) and does not address the "
-           "7.35.2.7 definitions.")),
+           "7.35.2.7 definitions. The amendment to 7.35.2.7 adopted effective December 8, 2026 "
+           "removed the certifying clinician definition and defines a qualified patient as a "
+           "patient \"whose clinician has judged the patient to be a medically appropriate "
+           "candidate\" (<a href='/documents/rules-7.35.2-amendments-adopted-2026-12-08-approved.pdf#page=4' "
+           "target='_blank' rel='noopener' data-cite='7.35.2 NMAC Approved Amendment, effective "
+           "December 8, 2026, page 4'>7.35.2.7 (C) and (Q)(1), adopted amendment pp. 1 and 4</a>).")),
     (8, _w("Enrollment, and two names for the date of approval",
            "Subsection A (1) requires current enrollment in the program, and Subsection D (1) ends "
            f"fund eligibility when enrollment ends. The {_R} proposes that 7.35.3 state that joining "

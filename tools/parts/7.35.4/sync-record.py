@@ -20,6 +20,27 @@ REC_0911 = "HYyUImvtYGQ"
 # document names its successor. `chain` marks the successive texts of the rule.
 DOCUMENTS = [
     {
+        "slug": "rules-7.35.4-exhibit-binder-2026-11-23",
+        "name": "The exhibit binder with public comments for the November 20 hearing",
+        "file": "documents/rules-7.35.4-exhibit-binder-2026-11-23.pdf",
+        "cite": "Department of Health exhibit binder with public comments, for the November 20, "
+                "2026 hearing on 7.35.4 NMAC and the proposed amendment to 7.35.2 NMAC, completed "
+                "November 23, 2026",
+        "date": "2026-11-23",
+        "event": "e-2026-11-20",
+        "what": "The department's exhibit binder for the hearing: the proposed rule, the proposed "
+                "amendment to 7.35.2 NMAC, the notice, the affidavits of publication and notice, the "
+                "letter appointing the hearing officer, and the written public comments",
+        "status": "record",
+        "notes": "47 pages. Posted on the department's rules page as "
+                 "\"NMAC-7.35.4-Exhibit-Binder-with-Public-Comments.pdf\" (publication id 9935) "
+                 "and held from it on December 1, 2026; the file's metadata dates it November 23, "
+                 "2026. Its list of exhibits runs 1 through 8; Exhibit 8, the public comments, is "
+                 "pp. 24 to 47, the latest dated November 20, 2026. The rules page also carries an "
+                 "earlier binder of 33 pages dated November 17 by its metadata (id 9933) and three "
+                 "single comments (ids 9925, 9930, 9932), which this site does not hold",
+    },
+    {
         "slug": "rules-7.35.4-proposed-2026-10-20-published",
         "name": "The proposed rule, 7.35.4 NMAC",
         "file": "documents/rules-7.35.4-proposed-2026-10-20-published.pdf",
@@ -110,6 +131,7 @@ EVENTS = [
                 "Drive, Santa Fe</b>, in person, by video conference, and by telephone. Fixed by "
                 "the <a href=\"#doc-hearing-notice-7.35.4-2026-10-20\">notice published October "
                 "20</a>. Written comment must be received by the close of the hearing.",
+        "attached": ["rules-7.35.4-exhibit-binder-2026-11-23"],
     },
     {
         "id": "e-2026-10-20",
