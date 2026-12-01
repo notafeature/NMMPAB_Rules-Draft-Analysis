@@ -3,9 +3,9 @@
 
 Four places on the site tell a reader where the rulemaking stands, and until
 this tool existed every one of them was hand-written HTML: the "Where things
-stand" block on index.html, the kicker line on hours.html, the two dated
+stand" block on index.html, the kicker line on history/hours.html, the two dated
 status definitions in the legend on eligibility.html, and the status strip on
-training-hours-record.html. Every hand-maintained status fact on this site has
+history/training-hours-record.html. Every hand-maintained status fact on this site has
 drifted and no tool-owned block ever has; the strip on the training-hours
 record said the committee recommendation was undelivered for a day after five
 other pages said it was submitted, which is the defect class this tool ends.
@@ -34,9 +34,9 @@ outside them is touched:
 
     index.html                   the "Where things stand" section, with the
                                  procession, and the "Scheduled" column
-    hours.html                   the kicker line under the page head
+    history/hours.html           the kicker line under the page head (Part 3)
     eligibility.html             the Settled and Open rows of the legend
-    training-hours-record.html   the status strip
+    history/training-hours-record.html   the status strip (Part 3)
 
 tools/check-site.py imports this module and calls stale() to fail the build
 if any of the four pages no longer matches the data here.
@@ -169,7 +169,9 @@ def render(name, src):
         if not m:
             raise SystemExit(f"tools/sync-status.py: {name} has no {open_mark} block")
         pad = m.group(1)
-        replacement = pad + open_mark + "\n" + build() + "\n" + pad + close_mark
+        # a page in history/ reaches the Part's other pages through ../
+        body = partlib.relink(build(), name.count("/"))
+        replacement = pad + open_mark + "\n" + body + "\n" + pad + close_mark
         src = pattern.sub(lambda _: replacement, src, count=1)
     return src
 
