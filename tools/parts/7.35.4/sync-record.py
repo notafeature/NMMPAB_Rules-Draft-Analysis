@@ -36,9 +36,72 @@ DOCUMENTS = [
                  "\"NMAC-7.35.4-Exhibit-Binder-with-Public-Comments.pdf\" (publication id 9935) "
                  "and held from it on December 1, 2026; the file's metadata dates it November 23, "
                  "2026. Its list of exhibits runs 1 through 8; Exhibit 8, the public comments, is "
-                 "pp. 24 to 47, the latest dated November 20, 2026. The rules page also carries an "
-                 "earlier binder of 33 pages dated November 17 by its metadata (id 9933) and three "
-                 "single comments (ids 9925, 9930, 9932), which this site does not hold",
+                 "pp. 24 to 47, the latest dated November 20, 2026. It supersedes the binder of "
+                 "November 17 as the hearing's record of written comment",
+    },
+    {
+        "slug": "rules-7.35.4-exhibit-binder-2026-11-17",
+        "name": "The exhibit binder of November 17 for the November 20 hearing",
+        "file": "documents/rules-7.35.4-exhibit-binder-2026-11-17.pdf",
+        "cite": "Department of Health exhibit binder for the November 20, 2026 hearing on 7.35.4 "
+                "NMAC and the proposed amendment to 7.35.2 NMAC, November 17, 2026",
+        "date": "2026-11-17",
+        "event": "e-2026-11-20",
+        "what": "The earlier state of the department's exhibit binder for the hearing, with the "
+                "same eight exhibits and the written public comments received by then",
+        "status": "superseded",
+        "superseded_by": "rules-7.35.4-exhibit-binder-2026-11-23",
+        "notes": "33 pages. Posted on the department's rules page as "
+                 "\"NMAC-7.35.4-ExhibitBinder.pdf\" (publication id 9933) and held from it on "
+                 "December 1, 2026; the file's metadata dates it November 17, 2026. Exhibit 8, the "
+                 "public comments, is pp. 23 to 33",
+    },
+    {
+        "slug": "rules-7.35.4-public-comment-haf-rlg-2026-11-13",
+        "name": "Public comment of Healing Advocacy and Rudick Law Group",
+        "file": "documents/rules-7.35.4-public-comment-haf-rlg-2026-11-13.pdf",
+        "cite": "Joint Public Comment on 7.35.4 NMAC Submitted by Healing Advocacy and Rudick Law "
+                "Group, November 13, 2026",
+        "date": "2026-11-13",
+        "event": "e-2026-11-20",
+        "what": "A joint written comment on the proposed 7.35.4 NMAC",
+        "status": "record",
+        "notes": "5 pages. Posted on the department's rules page as "
+                 "\"NMAC-7.35.4-PublicComment-HAF&amp;RLG.pdf\" (publication id 9932) and held from it "
+                 "on December 1, 2026; the file's metadata dates it November 13, 2026. Also in both "
+                 "exhibit binders",
+    },
+    {
+        "slug": "rules-7.35.4-public-comment-dunn-2026-11-10",
+        "name": "Public comment of Ian Dunn",
+        "file": "documents/rules-7.35.4-public-comment-dunn-2026-11-10.pdf",
+        "cite": "Ian Dunn, public comment on proposed 7.35.4 NMAC, email of November 10, 2026",
+        "date": "2026-11-10",
+        "event": "e-2026-11-20",
+        "what": "A written comment by Ian Dunn, who signs as Chair of the Medical Psilocybin "
+                "Advisory Board, supporting the proposed rule and recommending proof of residency "
+                "and mileage reimbursement provisions",
+        "status": "record",
+        "notes": "1 page. Posted on the department's rules page as "
+                 "\"NMAC-7.35.4-PublicComment-I. Dunn.pdf\" (publication id 9930) and held from it "
+                 "on December 1, 2026. Also in both exhibit binders",
+    },
+    {
+        "slug": "rules-7.35.4-public-comment-metz-2026-10-29",
+        "name": "Public comment of Anne L. Metz",
+        "file": "documents/rules-7.35.4-public-comment-metz-2026-10-29.pdf",
+        "cite": "Anne L. Metz, public comment on proposed 7.35.4 NMAC and amendments to 7.35.2.7 "
+                "NMAC, Equity Fund Comment: Authorized Billing Agents, October 29, 2026",
+        "date": "2026-10-29",
+        "event": "e-2026-11-20",
+        "what": "A written comment asking that a claimant may submit applications and claims "
+                "through an authorized billing agent, with payment only to the claimant",
+        "status": "record",
+        "notes": "3 pages. Posted on the department's rules page as "
+                 "\"NMAC-7.35.4-PublicComment-A.Metz.pdf\" (publication id 9925) and held from it "
+                 "on December 1, 2026; the file's metadata dates it October 29, 2026. It states the "
+                 "author's interest in a billing and credentialing business. Also in both exhibit "
+                 "binders",
     },
     {
         "slug": "rules-7.35.4-proposed-2026-10-20-published",
@@ -125,13 +188,20 @@ EVENTS = [
     {
         "id": "e-2026-11-20",
         "date": "2026-11-20",
-        "kind": "scheduled",
+        "kind": "meeting",
         "what": "<b>The rule hearing on the proposed 7.35.4 NMAC and the proposed amendment to "
                 "7.35.2.7 NMAC, 9:00 AM, Harold Runnels Building auditorium, 1190 St. Francis "
                 "Drive, Santa Fe</b>, in person, by video conference, and by telephone. Fixed by "
                 "the <a href=\"#doc-hearing-notice-7.35.4-2026-10-20\">notice published October "
-                "20</a>. Written comment must be received by the close of the hearing.",
-        "attached": ["rules-7.35.4-exhibit-binder-2026-11-23"],
+                "20</a>; written comment was due by the close of the hearing. The department's "
+                "exhibit binder with the written public comments is dated November 23, 2026 by "
+                "its metadata. As of December 1, 2026 no hearing officer's report and no adoption "
+                "is posted; 7.35.4 NMAC is proposed and not adopted.",
+        "attached": ["rules-7.35.4-exhibit-binder-2026-11-23",
+                     "rules-7.35.4-exhibit-binder-2026-11-17",
+                     "rules-7.35.4-public-comment-haf-rlg-2026-11-13",
+                     "rules-7.35.4-public-comment-dunn-2026-11-10",
+                     "rules-7.35.4-public-comment-metz-2026-10-29"],
     },
     {
         "id": "e-2026-10-20",
