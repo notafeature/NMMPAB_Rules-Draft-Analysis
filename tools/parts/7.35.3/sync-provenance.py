@@ -2,6 +2,20 @@
 tools/partlib.py; the tool holds the code, this file holds what is true of the Part."""
 
 CHANGED = {
+    "rules-7.35.3-adopted-2026-12-08-approved":
+        "The adopted rule, effective December 8, 2026, adopted by the Secretary of Health on "
+        "November 19 on the revisions the department proposed in its November 9 response to "
+        "comments and the hearing officer recommended on November 13. Removed the certifying "
+        "clinician, its controlled substance number, and the in-person examination: the "
+        "patient's practitioner certifies after a department screening tool listing 17 "
+        "conditions, with referral to a medical provider. Replaced the landlord statement with "
+        "an attestation of awareness of legal risk, set staffing at one practitioner for every "
+        "nine patients and one more practitioner, facilitator, or qualified student for every "
+        "three, cut enrollment processing to 10 business days, split the burden of proof on "
+        "appeal, and required five-year record retention for healing centers and educational "
+        "programs. Kept the 65 didactic hours and the 100 and 120 practicum hours. Not yet in "
+        "the New Mexico Register as of November 30, 2026; the pages of this site still state "
+        "the August 25 text.",
     "rules-draft-2026-08-25-published":
         "The revised proposed rule, published August 25 with the notice fixing the October 2 "
         "hearing, superseding the set-aside July 23 text. Raised the practitioner and "
@@ -33,6 +47,7 @@ REVISIONS = {
     # run from that date, seeded from the repository history. The revisions
     # of their pre-redesign predecessors remain in that history.
     "index": [
+        ("November 30, 2026", "The status surfaces state that 7.35.3 NMAC and the 7.35.2 amendment were adopted November 19, 2026, effective December 8, 2026; the procession reaches the adopted rule, and the Scheduled column carries the effective date. The rest of the page still states the August 25 text."),
         ("November 15, 2026", "The status surface states that the department's recording of the October 2 hearing is posted on the Sunshine Portal; no transcript or hearing officer's report is posted."),
         ("November 15, 2026", "The status surfaces carry the department's November 9 response to the public comments: the open item on the text names the revisions it proposes, and the controlled-substance item moves from settled to open because the response proposes to remove the certifying clinician and the registration. The rule is not adopted."),
         ("October 22, 2026", "The status surfaces and the comment portal state the October 2 hearing as held by date, with no record posted and the rule not adopted; the scheduled column carries the November 20 hearing on the further 7.35.2.7 amendment."),
@@ -60,6 +75,7 @@ REVISIONS = {
         ("July 27, 2026", "Created in the July 27 redesign, generated from the published extraction by tools/build-rule-page.py: all twenty-eight sections verbatim, with the state of each contested provision, the five defect notes, and the heading misprints noted at the provision they belong to. Citations open on hover, close on leave, and open the source in a new tab on click. The annotations moved into the generator the same day, so regeneration keeps them, and the submitted recommendation's figures entered the annotations with them."),
     ],
     "record": [
+        ("November 30, 2026", "The hearing officer's report of November 13, his transmittal letter, the Statement of Reasons of November 19, the adopted rule, and the adopted 7.35.2 amendment are registered with two events; the August 25 texts are restated as superseded, and the hearing gap is closed."),
         ("November 15, 2026", "The department's recording of the October 2 hearing, found posted on the Sunshine Portal, is registered and attached to the hearing; the hearing gap now counts only the missing transcript and hearing officer's report."),
         ("November 15, 2026", "The department's November 9 response to the public comments on 7.35.3 NMAC is registered with its own event, which states each revision it proposes against the section it would change; the October 2 gap no longer counts a missing response to comments for this Part."),
         ("October 22, 2026", "The October 1 exhibit binder is registered with its own event; the October 2 hearing is restated as past, with no recording, transcript, or hearing officer's report held, and named in the gaps register."),
@@ -76,6 +92,7 @@ REVISIONS = {
         ("July 27, 2026", "Created in the July 27 redesign: the dated chain and the document register on one page. Later the same day the gaps register returned beside the held documents, the chain recovered the substance the pre-redesign history page carried, with the July 17 morning and afternoon sessions as separate entries, and the July 27 filing of the committee recommendation entered the chain with its figures."),
     ],
     "hours": [
+        ("November 30, 2026", "The kicker states the adoption on November 19, effective December 8."),
         ("October 22, 2026", "The kicker reads the hearing as held October 2; the scratch-position note no longer speaks of the hearing as ahead."),
         ("October 1, 2026", "The note on the recommendation's figures no longer states that no recording of the August 21 meeting is held. The figures were checked against the automatic captions of the department's recording, and the note gives the time of each."),
         ("August 26, 2026", "The model re-based to the August 25 published position as the default: the module total 80, the practicum 100 or 120 with the case-presentation evaluation stated, mentoring 10, beside the recommendation's August 21 position; the role toggle reads Practitioner, and the source note quotes the revised text."),
@@ -103,6 +120,7 @@ REVISIONS = {
         ("July 27, 2026", "Created in the July 27 redesign, and brought to the submission the same day: the summary of the recommended rules reached the department on July 27, and this page states its figures beside the published text, 80 didactic hours, a staged practicum of 60 or 70 hours by role, and 20 hours of case presentation and consultation on two cases, with the July 17 presentation kept as the basis. The document itself is not published on this site; every figure is stated here and named to its source."),
     ],
     "training-hours-record": [
+        ("November 30, 2026", "The status strip states the adoption on November 19, effective December 8, with the hours unchanged."),
         ("October 22, 2026", "The community input register states that the site's input form was withdrawn on October 22, 2026, in the past tense."),
         ("October 22, 2026", "The status strip states the rule hearing as held October 2 and the rule as not adopted."),
         ("October 1, 2026", "The August 21 note no longer states that no recording of the meeting is held. The department's recording is in the register."),
@@ -136,6 +154,7 @@ REVISIONS = {
         ("July 25, 2026", "Reviewed and brought current to the July 23 published rule. All route steps re-cited: the citation helper and 25 step links pointed at the superseded July 9 draft and now point at the published rule with section numbers. The practitioner core module was corrected from 25 hours to 30. \"Administration and same-day therapy sessions\" corrected to \"administration day sessions\". The status legend said the committee \"meets 1 PM today\" and now states that the hours were published unchanged on July 23 with the committee recommendation in progress. The reciprocity waiver step read December 31, 2026; the published rule reads December 31, 2027. The note about the draft's internal inconsistency on certifying-clinician reciprocity was rechecked against the published text, where reciprocity now sits inside 7.35.3.10, and the inconsistency persists."),
     ],
     "eligibility": [
+        ("November 30, 2026", "The legend states that the tables have not yet been checked against the rule adopted November 19."),
         ("October 22, 2026", "Three passages and the legend state the October 2 hearing as past and the rule as not adopted."),
         ("August 26, 2026", "Both tables re-based to the August 25 text: the curriculum cells at 65 plus 5 didactic with 10 simulated, the entry credentials carrying the stated license scopes, the scope-test section recording that the text now writes the scopes into the application items, the what-if block reframed against the published figures, and the roles at their published names."),
         ("August 24, 2026", "An accuracy pass corrected the page: the didactic and mentoring pills read open and the controlled-substance pill settled, the alternative-route sentence states the three bases 7.35.3.10 accepts, the sources block frames the July 23 text as the last published text, set aside, and every speaker is named in full."),

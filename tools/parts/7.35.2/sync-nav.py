@@ -25,14 +25,14 @@ MENU_DOCUMENTS = [
         "sub": "7.35.2 NMAC as published in the New Mexico Register, in effect",
     },
     {
-        "href": "/documents/rules-7.35.2-amendments-2026-08-25-published.pdf",
-        "label": "Proposed amendments &middot; August 25",
-        "sub": "The definitions, producer sales, and transportation",
+        "href": "/documents/rules-7.35.2-amendments-adopted-2026-12-08-approved.pdf",
+        "label": "Adopted amendment &middot; effective December 8",
+        "sub": "Sections 7, 10, and 24, as adopted November 19",
     },
     {
-        "href": "/documents/rules-7.35.3-exhibit-binder-2026-10-05.pdf",
-        "label": "Hearing exhibits &middot; final, October 5",
-        "sub": "The texts as heard October 2, and all 75 written comments",
+        "href": "/documents/rules-7.35.3-statement-of-reasons-2026-11-19.pdf",
+        "label": "Statement of Reasons &middot; November 19",
+        "sub": "The Secretary's findings adopting the amendment",
     },
     {
         "href": "/documents/rules-7.35.2-amendments-2026-10-20-published.pdf",
@@ -45,7 +45,7 @@ MENU_DOCUMENTS = [
 GROUPS = [
     ("start", "Start here", [
         ("/", None, "Every Part of Chapter 35, and where each stands", "All parts of 7.35 NMAC"),
-        ("index.html", "index", "In effect since June 23; amendments heard October 2, not adopted"),
+        ("index.html", "index", "In effect since June 23; amendment adopted, effective December 8"),
         ("/about/", None, "Sources, method, and how to report an error", "How this site is built"),
     ]),
     ("who", "Who the rule reaches", [

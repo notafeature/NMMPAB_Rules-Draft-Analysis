@@ -11,10 +11,33 @@ DATES = {
     "hearing":  "2026-10-02",   # the rule hearing on the amendments, fixed by the notice
     "amend2":   "2026-10-20",   # a further proposed amendment to .7, with the proposed 7.35.4
     "hearing2": "2026-11-20",   # the rule hearing on it and on 7.35.4, fixed by the notice
+    "report":   "2026-11-13",   # the hearing officer's report on the October 2 hearing
+    "adopted2": "2026-11-19",   # the Statement of Reasons adopting the amendment to .7, .10, .24
+    "effective2": "2026-12-08", # the adopted amendment takes effect
 }
 
 # The status items. Newest date first. state: open, defect, or settled.
 STATUS = [
+    {
+        "id": "amendments",
+        "state": "settled",
+        "date": DATES["adopted2"],
+        "summary": "The amendment to the definitions, the general producer requirements, and the "
+                   "transportation of psilocybin was adopted November 19, 2026, effective December "
+                   "8, 2026, without the certifying clinician",
+        "stand": "The Secretary of Health adopted the amendment to 7.35.2.7, 7.35.2.10, and "
+                 "7.35.2.24 \"as revised in response to public comments\", by a Statement of "
+                 "Reasons dated November 19, 2026, effective December 8, 2026. The adopted text is "
+                 "the August 25 proposal except that certifying clinician is not defined and is "
+                 "struck from the definitions that named it, as the hearing officer recommended "
+                 "on November 13; 7.35.2.10 and 7.35.2.24 are adopted as proposed. The department "
+                 "posted the <a href=\"/documents/rules-7.35.2-amendments-adopted-2026-12-08-approved.pdf\" "
+                 "target=\"_blank\" rel=\"noopener\">adopted amendment</a> on its rules page; as of "
+                 "November 30, 2026 it does not appear in the New Mexico Register, through Volume "
+                 "XXXVII, Issue 22. <a href=\"rule.html#s7\">The adopted rule</a> page still "
+                 "typesets the June 23 text with the August 25 proposals noted at each section. "
+                 "The record is on <a href=\"record.html#e-2026-11-19\">Meetings and filings</a>.",
+    },
     {
         "id": "amendment-fund",
         "state": "open",
@@ -29,23 +52,6 @@ STATUS = [
                  "fund rule and the hearing are on <a href=\"/7.35.4/index.html\">its pages</a>.",
     },
     {
-        "id": "amendments",
-        "state": "open",
-        "date": DATES["amend"],
-        "summary": "Amendments to the definitions, the general producer requirements, and the "
-                   "transportation of psilocybin, proposed August 25, went to the October 2 rule "
-                   "hearing and are not adopted",
-        "stand": "The department published proposed amendments to 7.35.2.7, 7.35.2.10, and "
-                 "7.35.2.24 on August 25, with the notice fixing a rule hearing for October 2, "
-                 "2026, 9:00 AM, in Santa Fe, in person, by video conference, and by telephone; "
-                 "written comment was due by the close of the hearing. The department's exhibit "
-                 "binder for the hearing, posted October 1, carries the amendments in the words "
-                 "published August 25 and lists no anticipated revisions. The department's recording of the hearing is posted on the Sunshine Portal; no transcript or hearing officer's report has been posted, and no adopted text appears in the New Mexico Register through October 20. The adopted text "
-                 "stands unamended. Each amendment is noted at the section it would change on "
-                 "<a href=\"rule.html#s7\">The adopted rule</a>; the record is on "
-                 "<a href=\"record.html#e-2026-10-02\">Meetings and filings</a>.",
-    },
-    {
         "id": "text",
         "state": "settled",
         "date": DATES["adopted"],
@@ -54,7 +60,7 @@ STATUS = [
         "stand": "7.35.2 NMAC is the adopted rule for psilocybin producers and testing "
                  "laboratories, in effect since June 23, 2026, published that day in the New "
                  "Mexico Register, Volume XXXVII, Issue 12. Every section carries the history note "
-                 "N, 6/23/2026: nothing in it has been amended. What it requires of a producer is on "
+                 "N, 6/23/2026; the amendment to three sections takes effect December 8, 2026. What it requires of a producer is on "
                  "<a href=\"producers.html\">For producers</a>, and of a laboratory on "
                  "<a href=\"laboratories.html\">For testing laboratories</a>; the text is on "
                  "<a href=\"rule.html\">The adopted rule</a>.",
@@ -63,10 +69,8 @@ STATUS = [
 
 # The scheduled dates, oldest first, as the front page lists them.
 SCHEDULED = [
-    (DATES["hearing2"], "Rule hearing on the proposed amendment to 7.35.2.7 NMAC of October 20 and "
-                        "on the proposed 7.35.4 NMAC, 9:00 AM, Harold Runnels Building "
-                        "auditorium, Santa Fe, and by video conference and telephone; fixed by "
-                        "the notice published October 20."),
+    (DATES["effective2"], "The amendment to 7.35.2.7, .10, and .24 NMAC takes effect, as fixed by "
+                          "its cover line, with 7.35.3 NMAC."),
 ]
 
 ANTICIPATED = []
@@ -77,8 +81,8 @@ STAGES = [
     ("Rule hearing", "APR 24", ""),
     ("Adopted", "IN EFFECT JUN 23", ""),
     ("Amendments proposed", "PUBLISHED AUG 25", ""),
-    ("Hearing on amendments", "OCT 2", "here"),
-    ("Amendments adopted", "NOT YET", "todo"),
+    ("Hearing on amendments", "OCT 2", ""),
+    ("Amendments adopted", "NOV 19 · EFFECTIVE DEC 8", "here"),
 ]
 
 # No eligibility legend on this Part.
