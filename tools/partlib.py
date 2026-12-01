@@ -90,6 +90,59 @@ def load_data(part, name, namespace):
     exec(code, namespace)
 
 
+# The history section of a Part: the pages that document how the rule was made,
+# moved out of the Part's folder when the rule was adopted. They keep their
+# slugs, so a slug names one page across the Part, its folder and history/ alike.
+HISTORY = "history"
+
+
+def history_dir(part):
+    return os.path.join(docs_dir(part), HISTORY)
+
+
+def page_paths(part):
+    """Every page of a Part: its own folder, then its history section."""
+    import glob
+    return (sorted(glob.glob(os.path.join(docs_dir(part), "*.html")))
+            + sorted(glob.glob(os.path.join(history_dir(part), "*.html"))))
+
+
+def in_history(path):
+    return os.path.basename(os.path.dirname(path)) == HISTORY
+
+
+def page_key(path, part):
+    """A page's name relative to its Part's folder: rule.html, history/hours.html."""
+    return os.path.relpath(path, docs_dir(part))
+
+
+_RELATIVE_HREF = None
+
+
+def relink(html, depth):
+    """Prefix every relative href in a generated block with ../ once per level.
+
+    The generated blocks (the menu, the provenance block, the status surfaces)
+    are written for a page at the top of a Part's folder. A page in history/
+    sits one level down, so its copy of a block reaches the same targets
+    through ../. Root-absolute, external, and in-page links are unchanged.
+    """
+    import re
+    global _RELATIVE_HREF
+    if not depth:
+        return html
+    if _RELATIVE_HREF is None:
+        _RELATIVE_HREF = re.compile(r'href="(?!/|#|https?:|mailto:|\.\./)([^"]+)"')
+    return _RELATIVE_HREF.sub(lambda m: f'href="{"../" * depth}{m.group(1)}"', html)
+
+
+def unlink(html, depth):
+    """The inverse of relink, for comparing a history page's block with the top's."""
+    if not depth:
+        return html
+    return html.replace('href="' + "../" * depth, 'href="')
+
+
 def suffix(part):
     return PARTS[part]["suffix"]
 
@@ -109,7 +162,8 @@ def site_dirs():
 
 def all_html_dirs():
     """Every folder that holds pages: the root, the site-wide folders, then each Part."""
-    return [DOCS_ROOT] + site_dirs() + [docs_dir(p) for p in PARTS]
+    return ([DOCS_ROOT] + site_dirs() + [docs_dir(p) for p in PARTS]
+            + [history_dir(p) for p in PARTS if os.path.isdir(history_dir(p))])
 
 
 def resolve(href, page_dir):

@@ -1,11 +1,10 @@
 """Part 7.35.3 data for tools/sync-pathways.py. Executed into that tool's namespace by
 tools/partlib.py; the tool holds the code, this file holds what is true of the Part."""
 
-# The published rule, cited by page, and the July 9 meeting transcript. Every
-# step's citation is built from one of these two.
-J7 = "/documents/rules-draft-2026-08-25-published.pdf#page="
-J72 = "/documents/rules-7.35.2-amendments-2026-08-25-published.pdf#page=3"
-T7 = "/documents/NMMPAB-2026-07-09-transcript.pdf"
+# The adopted rule and the adopted amendment to 7.35.2 NMAC, cited by page.
+# Every step's citation is built from one of these.
+J7 = "/documents/rules-7.35.3-adopted-2026-12-08-approved.pdf#page="
+J72 = "/documents/rules-7.35.2-amendments-adopted-2026-12-08-approved.pdf#page="
 
 
 def L(text, href):
@@ -13,16 +12,21 @@ def L(text, href):
     return f'<a href="{href}" target="_blank">{text}</a>'
 
 
+def R(cite, page):
+    """A citation to the adopted 7.35.3 NMAC: subsection and PDF page."""
+    return L(f"7.35.3.{cite}, p. {page}", J7 + str(page))
+
+
 # ---------------------------------------------------------------------------
 # The four routes. A step's keys:
 #
 #   t      the requirement, as the reader meets it
-#   s      set | open | chal, which sets the step's status treatment
-#   flag   the word on the status pill, on open and contested steps only
-#   why    why the step is open or contested, or what the published text does
-#          and does not say
-#   src    the citation, built with L()
-#   metz   what the committee recommendation, at its August 21 position, would change
+#   s      set | open: set is what the adopted rule requires; open is a point
+#          the adopted rule leaves silent or unclear, with the question for the
+#          department stated in `why`
+#   flag   the word on the status pill, on open steps only
+#   why    what the adopted text does and does not say about the step
+#   src    the citation, built with R() or L(): subsection and adopted PDF page
 #   model  1 where the step states hours the working model on hours.html exists
 #          to move
 #
@@ -30,422 +34,382 @@ def L(text, href):
 # it is data the page carried, not because anything reads it.
 # ---------------------------------------------------------------------------
 
+# Steps the practitioner and facilitator routes share, word for word.
+TRAININGS = {"t": "Hold current <b>basic life support</b>, or <b>CPR and AED</b> certification, or "
+                  "New Mexico <b>emergency medical technician</b> licensure, and <b>HIPAA</b> "
+                  "certification completed within the preceding two years.",
+             "s": "set",
+             "src": R("18 (E)", 13)}
+ATTEST = {"t": "<b>Attest</b>, in the application, that you are not registered in any jurisdiction "
+               "as a sex offender and that you are aware of the legal status of psilocybin and the "
+               "potential consequences of utilizing it as part of your practice.",
+          "s": "set",
+          "src": R("9 (C)(5)(c) and (d)", 4)}
+NM_MODULE = {"t": "Complete the <b>New Mexico module</b>: the Medical Psilocybin Act, an overview of "
+                  "psilocybin in a medical and therapeutic model in New Mexico, and a competency "
+                  "evaluation. Every practitioner and facilitator completes it before applying, "
+                  "those certified by reciprocity included.",
+             "s": "set",
+             "why": "The rule sets no hours for this module. It is the one module a student cannot "
+                    "test out of: an educational program must offer an evaluation-only option for "
+                    "every other module, at no more than one fourth of its price.",
+             "src": R("18 (A)", 12) + " &middot; " + R("17 (B)", 11)}
+APPLY = {"t": "<b>Apply</b> through the department&rsquo;s electronic system. The department decides a "
+              "completed application within <b>30 calendar days</b>, and certification runs "
+              "<b>two years</b> from the date of notice.",
+         "s": "set",
+         "why": "A denied applicant may re-apply within six months; after a second denial, not for "
+                "six months. A denial may be appealed. The rule sets no application or "
+                "certification fee.",
+         "src": R("9 (A)", 3)}
+MENTOR = {"t": "Mentoring: <b>10 hours</b> from your educational program after graduation and after "
+               "the practicum, at no added charge, usable for 12 months.",
+          "s": "set",
+          "src": R("17 (A)", 11)}
+RENEW = {"t": "<b>Renew</b> every two years, filing no more than 60 and no less than 30 calendar days "
+              "before expiry. Continuing education: <b>20 hours every two years</b> specific to "
+              "psychedelic therapy and practice, and keep life support or EMT credentials current.",
+         "s": "set",
+         "src": R("9 (B)", 3) + " &middot; " + R("18 (F)", 13)}
+
 PERMITS = {
-    "dc": {
-        "name": "Certifying Clinician",
-        "dot": "#256E8C",
-        "steps": [
-            {"t": "Hold a current NM professional license that permits diagnosing the qualifying "
-                  "conditions (for example MD, NP).",
-             "s": "set",
-             "why": "New in the August 25 text: the license must permit diagnosis of the qualifying "
-                    "conditions. The July 23 text gave examples without describing a scope.",
-             "src": L("published rule 7.35.3.9, p.3", J7 + "3")},
-            {"t": "Approved <b>certifying clinician training</b>: an 8-hour module covering pharmacology, "
-                  "42 CFR Part 2, diagnosis of qualifying conditions, medical clearance, monitoring, and "
-                  "data-collection requirements.",
-             "s": "set",
-             "src": L("published rule 7.35.3.18 (B), p.12", J7 + "12")},
-            {"t": "Hold a <b>New Mexico Controlled Substance number</b> (state number, not the federal "
-                  "DEA number).",
-             "s": "set",
-             "why": "Contested through June and July, and kept by the department on July 17. It stands "
-                    "in the August 25 text, and the amended definition of certifying clinician in "
-                    "7.35.2.7 carries the number inside it.",
-             "src": L("published rule 7.35.3.9, p.3", J7 + "3") + " &middot; "
-                    + L("July 17 update", "cs-number.html#update")},
-            {"t": "<b>No practicum.</b>",
-             "s": "set",
-             "why": "The practicum section applies to practitioners and facilitators only; the "
-                    "certifying clinician's packet lists no practicum item.",
-             "src": L("published rule 7.35.3.19, p.13", J7 + "13") + " &middot; "
-                    + L("7.35.3.9, p.3", J7 + "3")},
-            {"t": "Apply to NMDOH. Certification is valid <b>2 years</b> from approval.",
-             "s": "set",
-             "src": L("published rule 7.35.3.9, p.2", J7 + "2")},
-            {"t": "Continuing education: <b>8 CME hours every 2 years</b>.",
-             "s": "set",
-             "src": L("published rule 7.35.3.18 (G), p.13", J7 + "13")},
-        ],
-    },
     "recip": {
         "name": "Reciprocity",
         "dot": "#5A4A88",
         "steps": [
-            {"t": "Trained and licensed outside New Mexico. Your program must be on <b>NMDOH's approved "
-                  "reciprocity list</b>, which names Oregon and Colorado programs, or you must show your "
-                  "program has other governmental approval and a curriculum substantially equivalent to "
-                  "New Mexico's.",
+            {"t": "Trained outside New Mexico. Your program qualifies if it is a government-approved "
+                  "psilocybin program from another jurisdiction, Oregon and Colorado programs "
+                  "approved as of December 31, 2027 included, a program developed with a higher "
+                  "education institution or a government-approved psychedelic research study, or a "
+                  "program already on the department&rsquo;s list. Show that the curriculum is "
+                  "equivalent to New Mexico&rsquo;s didactic requirements.",
              "s": "set",
-             "src": L("published rule 7.35.3.10, p.4", J7 + "4") + " &middot; "
-                    + L("7.35.3.19 (G), p.14", J7 + "14")},
-            {"t": "Complete the <b>New Mexico Module</b>.",
+             "why": "From January 1, 2028 the first two kinds also need a third-party evaluation of "
+                    "the curriculum demonstrating equivalency. A program enters the department list "
+                    "when an applicant is approved on it, and stays two years.",
+             "src": R("10 (A)", 4) + " &middot; " + R("10 (B)(2)", 5)},
+            {"t": "Submit everything a practitioner or facilitator submits under 7.35.3.9: for a "
+                  "practitioner, the professional license; for either, the trainings and the "
+                  "attestations.",
              "s": "set",
-             "src": L("published rule 7.35.3.18 (A), p.11", J7 + "11") + " &middot; "
-                    + L("7.35.3.10, p.4", J7 + "4")},
-            {"t": "Apply by the waiver deadline for a reduced practicum: at least <b>40 hours of contact "
-                  "time</b> instead of the full practicum.",
+             "src": R("10 (B)(1)", 5) + " &middot; " + R("9 (C) to (E)", 3)},
+            {"t": "Complete the <b>New Mexico module</b>.",
              "s": "set",
-             "why": "The published rule sets this deadline at December 31, 2027, unchanged since July "
-                    "23. The July 9 draft still read December 31, 2026; the board moved it without "
-                    "objection that day. Board chair Ian Dunn noted that date is a legislative "
-                    "backstop, not the target date.",
-             "src": L("published rule 7.35.3.10 (D), p.5", J7 + "5") + " &middot; "
-                    + L("July 9 meeting transcript", T7)},
-            {"t": "NMDOH may further reduce the practicum requirement at its discretion, to build the "
-                  "program's initial infrastructure.",
+             "src": R("10 (B)(3)", 5) + " &middot; " + R("18 (A)", 12)},
+            {"t": "If the department receives your application by <b>December 31, 2027</b>, show at "
+                  "least <b>40 hours of contact time</b>, with at least two separate individual "
+                  "sessions and one group session for preparation, administration, and integration, "
+                  "in place of the full practicum.",
              "s": "set",
-             "why": "The published rule sets no end date for this discretion, at 7.35.3.19 (G). The "
-                    "related waiver deadline is December 31, 2027. The August 25 text adds the same "
-                    "discretion for the didactic requirements, at 7.35.3.18 (H).",
-             "src": L("published rule 7.35.3.10 (D), p.5", J7 + "5") + " &middot; "
-                    + L("July 9 meeting transcript", T7)},
-            {"t": "Apply as practitioner or facilitator. The reciprocity application packet lists items "
-                  "for those two permits only.",
-             "s": "open", "flag": "Unresolved",
-             "why": "The published rule is inconsistent here, unchanged in the August 25 text. "
-                    "Reciprocity sits inside 7.35.3.10, which names certifying clinicians as eligible "
-                    "to apply on the basis of a program from another jurisdiction, while the "
-                    "application items listed there are for practitioners and facilitators.",
-             "src": L("published rule 7.35.3.10, p.4", J7 + "4") + " &middot; "
-                    + L("7.35.3.19, p.13", J7 + "13")},
+             "why": "After that date the full practicum applies unless the department waives, "
+                    "suspends, or reduces it, which it may do for applicants trained by other "
+                    "government-approved programs.",
+             "src": R("10 (D)", 5) + " &middot; " + R("19 (G)", 14)},
+            {"t": "The department decides the application; certification runs <b>two years</b>. "
+                  "A denial may be appealed.",
+             "s": "set",
+             "src": R("10 (C)", 5)},
         ],
     },
     "prac": {
         "name": "Practitioner",
         "dot": "#5A4A88",
         "steps": [
-            {"t": "Hold a current NM professional license <b>to practice therapy, counseling, or "
-                  "behavioral services</b> (for example PSY, LSW, LCSW).",
+            {"t": "Hold a current New Mexico license <b>to practice therapy, counseling, or "
+                  "behavioral services</b>. The rule names eleven: licensed therapist, licensed "
+                  "professional clinical counselor, licensed mental health counselor, licensed "
+                  "alcohol and drug abuse counselor, licensed independent social worker, licensed "
+                  "clinical social worker, licensed master social worker, licensed psychologist, "
+                  "psychiatrist, psychiatric nurse practitioner, and advanced practice nurse "
+                  "practitioner with certification to conduct psychotherapy.",
              "s": "set",
-             "why": "New in the August 25 text: the license type is stated. The July 23 text gave "
-                    "examples without describing a scope.",
-             "src": L("published rule 7.35.3.9, p.3", J7 + "3")},
-            {"t": "Certifications and attestation, same as Facilitator.",
+             "src": R("9 (D)(1)(a)", 4)},
+            {"t": "If your license is not on that list, submit a <b>letter from your licensing "
+                  "body</b> indicating that the utilization of medical psilocybin is within your "
+                  "professional scope of practice.",
+             "s": "open", "flag": "Ask the department",
+             "why": "The rule does not say whether a license offered with the letter must also "
+                    "authorize therapy, counseling, or behavioral services, as the opening words of "
+                    "Paragraph (1) require. The question for the department is whether the letter "
+                    "is enough on its own.",
+             "src": R("9 (D)(1)(b)", 4)},
+            TRAININGS,
+            NM_MODULE,
+            {"t": "The <b>therapy module</b>: at least 65 didactic hours, at least one third in "
+                  "person, and 10 hours of simulated patient experience, at least five in person; "
+                  "then a 5-hour module on psychedelic and psilocybin therapeutic approaches, "
+                  "including how to supervise and work as part of a care team.",
              "s": "set",
-             "src": L("published rule 7.35.3.18 (F), p.13", J7 + "13") + " &middot; " + L("pp.2-3", J7 + "2")},
-            {"t": "Approved <b>practitioner training</b>: the 65-hour therapy module, at least one "
-                  "third in person, with 10 hours of simulated patient experience, plus a 5-hour module "
-                  "on psychedelic and psilocybin therapeutic approaches.",
+             "why": "The department may waive, suspend, or reduce the didactic hours and topics.",
+             "src": R("18 (B)", 12) + " &middot; " + R("18 (D)", 13) + " &middot; "
+                    + R("18 (G)", 13),
+             "model": 1},
+            {"t": "The <b>practicum</b>: at least <b>120 hours</b> at a healing center or other "
+                  "approved location, begun after half the didactic hours and all the simulated "
+                  "patient hours, with at least 80 hours of administration day sessions and 20 of "
+                  "preparation and integration sessions, and two case presentations with a passing "
+                  "grade.",
              "s": "set",
-             "why": "The August 25 text doubled the module: the July 23 text set 30 didactic hours "
-                    "with 5 simulated patient hours.",
-             "src": L("published rule 7.35.3.18 (C), p.12", J7 + "12") + " &middot; "
-                    + L("7.35.3.18 (E), p.13", J7 + "13"),
-             "metz": "The recommendation, at its August 21 position, sets the same 80-hour total, with "
-                     "minimum hours in nine content areas and 2 simulated patient hours inside it; the "
-                     "published text sets no per-area minimums and 10 simulated hours. The "
-                     "recommendation also proposed renaming the roles, the practitioner to the "
-                     "licensed provider and the certifying clinician to the medical screener; the "
-                     "August 25 text keeps certifying clinician and practitioner."},
-            {"t": "Practicum at a healing center or other approved location. Published rule: "
-                  "<b>120 hours</b>.",
-             "s": "open", "flag": "Open",
-             "why": "Deferred to the Training and Education Committee by a 7-0 board vote July 17, "
-                    "published unchanged July 23, and published unchanged again August 25, now with a "
-                    "case-presentation evaluation, a low-risk requirement on the first 20 hours, and a "
-                    "qualifying-condition diversity requirement inside the total. Written comment "
-                    "was due by the close of the October 2 hearing.",
-             "src": L("published rule 7.35.3.19 (A), pp.13-14", J7 + "13"),
-             "model": 1,
-             "metz": "114 hours, staged: the facilitator sequence of 102 plus 12 provider supervisory "
-                     "hours, with an 18-hour case presentation and consultation group inside the "
-                     "total. The published text takes the two-case presentation, evaluated by the "
-                     "practicum supervisor at 7.35.3.19 (C), without the 18-hour consultation group."},
-            {"t": "Includes an additional <b>20 hours supervising facilitators</b> during administration "
-                  "day sessions.",
-             "s": "chal", "flag": "Contested",
-             "why": "Dr. Anne Metz asked to make this optional at the June 25 committee meeting. The "
-                    "department kept it in the July 23 text and again in the August 25 text. The 20 "
-                    "hours sit inside the 120 rather than adding to them.",
-             "src": L("published rule 7.35.3.19 (D), p.14", J7 + "14") + " &middot; "
-                    + L("committee meeting, 6/25", "changes.html"),
-             "metz": "Becomes 12 provider supervisory hours, a stage of the staged practicum."},
-            {"t": "Mentoring: <b>10 hours</b> after graduation and after the practicum.",
+             "why": "An applicant who applies and finishes the didactic requirements by December 31, "
+                    "2027, from a program certified or listed by then, shows at least 40 hours of "
+                    "contact time in its place.",
+             "src": R("19 (A) to (C)", 13) + " &middot; " + R("19 (E)", 14) + " &middot; "
+                    + R("19 (H)", 14),
+             "model": 1},
+            {"t": "At least <b>20 hours supervising facilitators</b> during in-person administration "
+                  "day sessions, with at least two patients in individual sessions and one group "
+                  "of four or more.",
              "s": "set",
-             "src": L("published rule 7.35.3.17 (A), p.11", J7 + "11"),
-             "metz": "Removed as a separate step: the recommendation closes the practicum with an "
-                     "18-hour case presentation and consultation group inside the practicum total, with "
-                     "sign-off requiring two presented cases the permittee personally provided. The "
-                     "August 25 text keeps the mentoring and adds its own two-case evaluation inside "
-                     "the practicum."},
-            {"t": "Apply to NMDOH. Certification is valid <b>2 years</b> from approval.",
+             "src": R("19 (D)", 14)},
+            ATTEST,
+            {"t": "Submit the practitioner items: the license, the trainings, and a completed W-9.",
              "s": "set",
-             "src": L("published rule 7.35.3.9, p.2", J7 + "2")},
-            {"t": "Continuing education: <b>20 hours every 2 years</b>. Keep BLS or CPR/AED current.",
+             "src": R("9 (D)", 4)},
+            APPLY,
+            MENTOR,
+            {"t": "Once certified, you certify your own patients. Before certifying, use the "
+                  "department&rsquo;s most current <b>screening tool</b>; refer a patient with any "
+                  "listed condition, treatment, device, or history to a medical provider with the "
+                  "appropriate scope of practice, and do not certify unless you determine, after "
+                  "consultation with that provider, that the patient is medically appropriate.",
              "s": "set",
-             "src": L("published rule 7.35.3.18 (G), p.13", J7 + "13")},
+             "why": "The tool lists seventeen items, among them cardiovascular disease, seizure "
+                    "disorder, hypertension, psychosis or risk of psychosis, medication "
+                    "contraindications, and history of suicide attempt. You also attest to a "
+                    "referral where the patient has not seen a medical provider within 12 months.",
+             "src": R("8 (B)(7)", 2) + " &middot; " + R("8 (F)", 2)},
+            RENEW,
         ],
     },
     "fac": {
         "name": "Facilitator",
         "dot": "#3E8E6E",
         "steps": [
-            {"t": "Apply for certification. <b>No professional license required.</b>",
+            {"t": "<b>No professional license required.</b> A facilitator works under the direct "
+                  "supervision of a practitioner, giving peer support to patients and logistical "
+                  "and administrative support, and performs no patient care beyond that unless "
+                  "another license the facilitator holds permits it.",
              "s": "set",
-             "src": L("published rule 7.35.3.9 (F), p.3", J7 + "3")},
-            {"t": "Certifications: <b>HIPAA, plus BLS, or (CPR and AED), or New Mexico EMT "
-                  "licensure</b>. Attestation you are not a registered sex offender.",
+             "src": R("9 (E)", 4) + " &middot; " + R("13 (A)", 8)},
+            TRAININGS,
+            NM_MODULE,
+            {"t": "The <b>therapy module</b>: at least 65 didactic hours, at least one third in "
+                  "person, and 10 hours of simulated patient experience, at least five in person; "
+                  "then a 5-hour facilitator module covering peer facilitation ethics, working as "
+                  "part of a care team, and being present with a patient.",
              "s": "set",
-             "src": L("published rule 7.35.3.18 (F), p.13", J7 + "13") + " &middot; "
-                    + L("7.35.3.9, p.3", J7 + "3")},
-            {"t": "Approved <b>facilitator training</b>: the 65-hour therapy module, at least one third "
-                  "in person, with 10 hours of simulated patient experience, plus a 5-hour "
-                  "facilitator-specific module. Begins with the New Mexico Module, the one "
-                  "module you cannot test out of.",
+             "why": "The department may waive, suspend, or reduce the didactic hours and topics.",
+             "src": R("18 (B)", 12) + " &middot; " + R("18 (C)", 13) + " &middot; "
+                    + R("18 (G)", 13),
+             "model": 1},
+            {"t": "The <b>practicum</b>: at least <b>100 hours</b> at a healing center or other "
+                  "approved location, begun after half the didactic hours and all the simulated "
+                  "patient hours, with at least 80 hours of administration day sessions and 20 of "
+                  "preparation and integration sessions, and two case presentations with a passing "
+                  "grade.",
              "s": "set",
-             "why": "The August 25 text doubled the module: the July 23 text set 30 didactic hours "
-                    "with 5 simulated patient hours.",
-             "src": L("published rule 7.35.3.18 (A), p.11", J7 + "11") + " &middot; "
-                    + L("7.35.3.18 (C), p.12", J7 + "12") + " &middot; "
-                    + L("7.35.3.17 (B), p.11", J7 + "11"),
-             "metz": "The recommendation, at its August 21 position, sets the same 80-hour total, with "
-                     "minimum hours in nine content areas and 2 simulated patient hours inside it; the "
-                     "published text sets no per-area minimums and 10 simulated hours. The New Mexico "
-                     "module stays required of every role, with no exemption by reciprocity."},
-            {"t": "Practicum at a healing center or other approved location. Published rule: "
-                  "<b>100 hours</b>.",
-             "s": "open", "flag": "Open",
-             "why": "Deferred to the Training and Education Committee by a 7-0 board vote July 17, "
-                    "published unchanged July 23, and published unchanged again August 25, now with a "
-                    "case-presentation evaluation, a low-risk requirement on the first 20 hours, and a "
-                    "qualifying-condition diversity requirement inside the total. Written comment "
-                    "was due by the close of the October 2 hearing.",
-             "src": L("published rule 7.35.3.19 (A), pp.13-14", J7 + "13"),
-             "model": 1,
-             "metz": "102 hours, staged: 24 with well participants, 24 co-facilitating with a "
-                     "department-permitted licensed provider, 12 of group work, and 42 of supervised "
-                     "practice on two cases, with an 18-hour case presentation and consultation group "
-                     "inside the total, and every stage spanning preparation, administration, and "
-                     "integration. The published text takes the two-case presentation without the "
-                     "consultation group, and the department stated on August 21 that the statute "
-                     "does not allow a well-participants stage."},
-            {"t": "Mentoring: <b>10 hours</b> after graduation and after the practicum.",
+             "why": "Past 50 practicum hours, a student registered with a certified educational "
+                    "program counts as a facilitator in staffing, billing included. An applicant who "
+                    "applies and finishes the didactic requirements by December 31, 2027, from a "
+                    "program certified or listed by then, shows at least 40 hours of contact time in "
+                    "place of the full practicum.",
+             "src": R("19 (A) to (C)", 13) + " &middot; " + R("20 (H)(5)", 15) + " &middot; "
+                    + R("19 (H)", 14),
+             "model": 1},
+            ATTEST,
+            {"t": "Submit the facilitator items: the trainings, and a W-9 as applicable.",
              "s": "set",
-             "src": L("published rule 7.35.3.17 (A), p.11", J7 + "11"),
-             "metz": "Removed as a separate step: the recommendation closes the practicum with an "
-                     "18-hour case presentation and consultation group inside the practicum total, with "
-                     "sign-off requiring two presented cases the permittee personally provided. The "
-                     "August 25 text keeps the mentoring and adds its own two-case evaluation inside "
-                     "the practicum."},
-            {"t": "Apply to NMDOH. Certification is valid <b>2 years</b> from approval.",
-             "s": "set",
-             "src": L("published rule 7.35.3.9, p.2", J7 + "2")},
-            {"t": "Continuing education: <b>20 hours every 2 years</b>. Keep BLS or CPR/AED current.",
-             "s": "set",
-             "src": L("published rule 7.35.3.18 (G), p.13", J7 + "13")},
+             "src": R("9 (E)", 4)},
+            APPLY,
+            MENTOR,
+            RENEW,
         ],
     },
     "hc": {
         "name": "Healing Center",
         "dot": "#1F7A5A",
         "steps": [
-            {"t": "<b>No license, training, or examination is required of the applicant.</b> The "
-                  "healing center is the one certification in this rule that any person may apply "
-                  "for. &ldquo;Person&rdquo; is defined to include a natural person as well as a "
+            {"t": "<b>No license, training, or examination is required of the applicant.</b> "
+                  "&ldquo;Person&rdquo; is defined to include a natural person as well as a "
                   "corporation, partnership, or limited liability company, so an individual may hold "
-                  "it. The center itself is certified; the people who work in it are certified "
-                  "separately.",
+                  "the certification. The center is certified; the people who work in it are "
+                  "certified separately.",
              "s": "set",
-             "why": "Compare the practitioner and facilitator applications at 7.35.3.9, which require "
-                    "a professional license, completed practicum, life support certification, and "
-                    "HIPAA training. None of that attaches here.",
-             "src": L("published rule 7.35.3.11 (A), p.5", J7 + "5") + " &middot; "
-                    + L("7.35.2.7 definition of person", J72)},
+             "src": R("11 (A)", 5) + " &middot; "
+                    + L("7.35.2.7 (P)(5), p. 3", J72 + "3")},
             {"t": "<b>Stand up the business.</b> Register with the New Mexico secretary of state and "
                   "with taxation and revenue, and obtain any business licenses your city or county "
                   "requires.",
              "s": "set",
-             "src": L("published rule 7.35.3.11 (A)(4) to (6), p.5", J7 + "5")},
-            {"t": "<b>Secure the premises.</b> A certificate of occupancy for each New Mexico location "
-                  "where you will operate, and either proof that you own the property or a signed "
-                  "written statement from the owner acknowledging that people will be participating "
-                  "in the medical psilocybin program there and what they are authorized to do.",
-             "s": "open", "flag": "Contested",
-             "why": "The same owner-statement instrument governs treatment at a patient's home under "
-                    "Subsection B, where it means a renting patient needs the landlord's signature "
-                    "before being treated at home. Landlord approval and patient privacy were raised "
-                    "at the August 21 committee meeting and the chair called it a subject to be "
-                    "discussed further. Written comment was due by the close of the October 2 hearing.",
-             "src": L("published rule 7.35.3.11 (A)(7) and (8), p.5", J7 + "5")},
+             "src": R("11 (A)(4) to (6)", 6)},
+            {"t": "<b>Secure the premises.</b> A certificate of occupancy for each New Mexico "
+                  "location, and an attestation that you are aware of the legal risks concerning the "
+                  "property.",
+             "s": "set",
+             "why": "The application asks for no proof of ownership and no statement from the "
+                    "property owner.",
+             "src": R("11 (A)(7)", 6) + " &middot; " + R("11 (A)(22)(b)", 6)},
             {"t": "<b>Make the location safe and reachable.</b> Proof of compliance with disability "
-                  "access law, proof of a working communication device that reliably reaches emergency "
-                  "medical services, a plan for secured storage of the psilocybin, and a plan for "
-                  "wastage of what is not used.",
+                  "access law, proof of a working communication device that reliably reaches "
+                  "emergency medical services, a plan for secured storage of the psilocybin, and a "
+                  "plan for wastage of what is not used.",
              "s": "set",
-             "src": L("published rule 7.35.3.11 (A)(9), (16), (17), (20), pp.5-6", J7 + "5")},
-            {"t": "<b>Write the operating plans.</b> Record retention; patient confidentiality, which "
-                  "the list asks for twice at items (13) and (18); a safety and emergency response plan "
-                  "covering adverse health event response and reporting; written complaint and "
-                  "grievance procedures available to patients; and a plan for transparency and "
-                  "disclosure of fees to patients.",
+             "src": R("11 (A)(8), (15), (16), (19)", 6)},
+            {"t": "<b>Write the operating plans.</b> Record retention keeping patient and treatment "
+                  "records <b>at least five years</b>; patient confidentiality, which the list asks "
+                  "for twice, at items (12) and (17); a safety and emergency response plan covering "
+                  "adverse health event response and reporting; complaint and grievance procedures "
+                  "available to patients; and transparency and disclosure of fees to patients.",
              "s": "set",
-             "src": L("published rule 7.35.3.11 (A)(12) to (15), (18), (19), pp.5-6", J7 + "5")},
+             "src": R("11 (A)(11) to (14), (17), (18)", 6)},
             {"t": "<b>If sessions will happen outdoors</b>, add a detailed description of the outdoor "
                   "area identifying safe entrances and exits and verifying it is free of hazards, an "
                   "emergency safety and response plan, and proof that emergency medical services can "
                   "be contacted from the location and can respond to it.",
              "s": "set",
-             "why": "A separate operating duty applies once you are running: a natural-environment "
-                    "setting 15 minutes or more from emergency services needs a first aid kit, an AED, "
-                    "and two people present holding wilderness first aid, wilderness first responder, "
+             "why": "Once running, a natural-environment setting 15 minutes or more from emergency "
+                    "services needs a first aid kit, an AED, and two people present who are not "
+                    "receiving treatment and hold wilderness first aid, wilderness first responder, "
                     "or New Mexico emergency medical technician credentials.",
-             "src": L("published rule 7.35.3.11 (A)(21), p.6", J7 + "6") + " &middot; "
-                    + L("7.35.3.20 (K), p.16", J7 + "16")},
+             "src": R("11 (A)(20)", 6) + " &middot; " + R("20 (K)", 15)},
             {"t": "<b>Name everyone.</b> An organizational chart of governance and operations, a list "
                   "of all owners or board members with contact information, the primary program "
-                  "contact, a list of all employees by legal name, and the contact details of any "
-                  "affiliated practitioners or facilitators.",
+                  "contact, a list of all other employees by legal name, and the contact details of "
+                  "any affiliated practitioners or facilitators.",
              "s": "set",
-             "why": "The employee list matters twice over: 7.35.3.14 (C) grants medicine-handling "
-                    "authority to owners and employees &ldquo;who are registered with the "
-                    "department,&rdquo; and no section of the rule creates that registration. The "
-                    "application list is the nearest thing the rule has to one.",
-             "src": L("published rule 7.35.3.11 (A)(2), (3), (10), (11), (22), pp.5-6", J7 + "5")},
-            {"t": "<b>Sign the affirmations.</b> Consent to publication of the center's contact "
-                  "information if certified, an affirmation that everything submitted is true and "
-                  "accurate, an attestation that no person associated with the applicant is registered "
-                  "as a sex offender in any jurisdiction, and the authorized representative's signature "
-                  "and date.",
+             "src": R("11 (A)(2), (3), (9), (10), (21)", 6)},
+            {"t": "<b>Sign the affirmations.</b> Consent to publication of the center&rsquo;s contact "
+                  "information if certified, the property attestation, an affirmation that everything "
+                  "submitted is true and accurate, an attestation that no person associated with the "
+                  "applicant is registered as a sex offender in any jurisdiction, and the authorized "
+                  "representative&rsquo;s signature and date.",
              "s": "set",
-             "src": L("published rule 7.35.3.11 (A)(23), (24), p.6", J7 + "6")},
-            {"t": "<b>Submit and wait.</b> The whole application goes through the department's "
-                  "electronic system. <b>The rule sets no application or certification fee</b>, here or for "
-                  "any other certification; the only fees it names are the ones a center discloses to "
-                  "patients and the ones an educational program charges students. Certification takes "
-                  "effect the day the department issues it "
-                  "and runs <b>two years</b>.",
+             "src": R("11 (A)(22), (23)", 6)},
+            {"t": "<b>Submit and wait.</b> The application goes through the department&rsquo;s "
+                  "electronic system. The rule sets no application or certification fee. "
+                  "Certification takes effect the day the department issues it and runs "
+                  "<b>two years</b>.",
              "s": "set",
-             "why": "If the application is denied the department gives notice within 30 calendar days, "
-                    "and you may re-apply after six months. A second denial means another six months. "
-                    "A denial may be appealed.",
-             "src": L("published rule 7.35.3.11 (D), pp.6-7", J7 + "6")},
-            {"t": "<b>You cannot run a session alone.</b> The center holds the certification, but an "
-                  "administration session needs certified people in the room: at least one practitioner "
-                  "and one facilitator for an individual session, and for a group session one "
-                  "practitioner for every eight patients and one facilitator or qualified student for "
-                  "every two.",
-             "s": "open", "flag": "Open",
-             "why": "Read literally the individual-session rule requires exactly one of each, so two "
-                    "practitioners would not satisfy it. The department may waive or decrease the ratio "
-                    "if it finds the ratio is a barrier for patients and safety concerns are otherwise "
-                    "alleviated.",
-             "src": L("published rule 7.35.3.20 (H)(5), p.16", J7 + "16")},
-            {"t": "<b>Then the operating duties begin</b>, and they are in a different section from "
-                  "the application. Fourteen of them: keep a list of qualified patients and a daily log, "
-                  "no firearms on the premises, consumption only on the premises, limit who may be "
-                  "present, display the certification publicly, give patients specified information, "
-                  "maintain the safety plan and provide it to everyone who uses the location, storage "
-                  "rules, adverse health event reporting, and record access for the department.",
+             "why": "If the application is denied the department gives notice within 30 calendar "
+                    "days; the applicant may re-apply within six months, and after a second denial "
+                    "not for six months. A denial may be appealed.",
+             "src": R("11 (D)", 7)},
+            {"t": "<b>Staff every session.</b> An individual session needs at least one practitioner "
+                  "and one more practitioner or facilitator. A group session needs at least one "
+                  "practitioner for every nine patients and one more practitioner, facilitator, or "
+                  "qualified student for every three.",
              "s": "set",
-             "why": "An applicant reading only 7.35.3.11 would not meet most of this. The obligations "
-                    "that decide how the center actually runs live at 7.35.3.20.",
-             "src": L("published rule 7.35.3.20, pp.15-17", J7 + "15")},
-            {"t": "<b>Renew every two years</b>, filing the renewal packet no more than 60 and no less "
-                  "than 30 calendar days before the certification expires.",
+             "why": "Being present means at least one certified individual stays in proximity to the "
+                    "patients and the others are in the building, where they can be called into the "
+                    "room. The department may waive or adjust the ratio where it presents a barrier "
+                    "for patients and safety concerns are otherwise alleviated.",
+             "src": R("20 (H)(5)", 15)},
+            {"t": "<b>Then the operating duties</b>, in 7.35.3.20 rather than the application section: "
+                  "a list of qualified patients and a daily log, no firearms or other weapons on the "
+                  "premises by anyone who enters, consumption only on the premises, limits on who may "
+                  "be present, the certification displayed publicly, specified information given to "
+                  "patients, the safety plan maintained and given to everyone who uses the location, "
+                  "locked storage, adverse health event reports within two calendar days, and record "
+                  "access for the department.",
              "s": "set",
-             "src": L("published rule 7.35.3.11 (C), p.6", J7 + "6")},
-            {"t": "<b>One ownership rule, and one silence.</b> A certificant, or a person who owns part "
-                  "of one, may not hold an ownership interest in a permittee, which means a psilocybin "
-                  "producer or a testing laboratory. The rule says nothing about whether a certifying "
-                  "clinician, practitioner, or facilitator may own a healing center.",
-             "s": "open", "flag": "Unresolved",
-             "why": "The wall the rule builds runs between treatment and supply, not inside treatment. "
-                    "No provision permits a provider to own a center and none forbids it, so a person "
-                    "deciding whether to invest has nothing in the text to rely on. Nothing in the rule "
-                    "addresses a certifying clinician certifying a patient into a center the clinician "
-                    "holds an interest in.",
-             "src": L("published rule 7.35.3.23, p.18", J7 + "18")},
+             "src": R("20", 14) + " &middot; " + L("pp. 15 to 16", J7 + "15")},
+            {"t": "<b>Renew every two years</b>, filing the renewal packet no more than 60 and no "
+                  "less than 30 calendar days before the certification expires.",
+             "s": "set",
+             "src": R("11 (C)", 7)},
+            {"t": "<b>One ownership rule.</b> A certificant, or a person who owns part of one, may "
+                  "not hold an ownership interest in a permittee, which means a psilocybin producer "
+                  "or a testing laboratory.",
+             "s": "open", "flag": "Ask the department",
+             "why": "The rule does not say whether a practitioner or facilitator may own a healing "
+                    "center, or whether a practitioner may certify a patient into a center the "
+                    "practitioner holds an interest in. Both are questions for the department.",
+             "src": R("23", 16)},
         ],
     },
 }
 
 # ---------------------------------------------------------------------------
-# The five starting licenses, in the order the picker offers them. `elig` is the
-# band on eligibility.html whose rows this profile summarizes; `cs` marks the
-# two profiles whose certifying-clinician verdict turns on the
-# controlled-substance number. Routes are listed in the order they are shown,
-# and the first route that is not a dead end is the one whose steps open.
+# The starting licenses, in the order the picker offers them. `elig` is the
+# band on eligibility.html whose rows this profile summarizes. Routes are
+# listed in the order they are shown, and the first route that is not a dead
+# end is the one whose steps open. The ids are addresses other pages link to
+# (pathways.html#start=<id>); they are kept when a title changes.
 # ---------------------------------------------------------------------------
+
+HC_LINE = ("Open. No license is required of the applicant, and holding one adds nothing to this "
+           "application.")
+LETTER = ("A license not on the list at 7.35.3.9 (D)(1)(a) may be offered with a letter from the "
+          "licensing body that the utilization of medical psilocybin is within its scope of "
+          "practice, 7.35.3.9 (D)(1)(b).")
 
 STARTS = [
     {"elig": "band-community", "id": "none", "title": "No health license",
      "ex": "Community, peer, lived experience, chaplain, hospice, spiritual care, end-of-life doula "
            "(death doula), traditional healer.",
      "routes": [
-         {"permit": "dc", "state": "nopath", "line": "Needs a NM professional license."},
-         {"permit": "prac", "state": "nopath", "line": "Needs a NM professional license."},
+         {"permit": "prac", "state": "nopath",
+          "line": "Needs a New Mexico professional license, 7.35.3.9 (D)(1)."},
          {"permit": "fac", "state": "open",
           "line": "No professional license required. An end-of-life doula enters here, on the same "
-                  "terms as any other applicant. The rule gives a doula no permit or scope of their "
-                  "own; it allows any other individual to be present at an administration session on "
-                  "each patient's prior written consent, at 7.35.3.20 (D)."},
+                  "terms as any other applicant. The rule gives a doula no certification of its "
+                  "own; any other individual may be present at an administration session on each "
+                  "patient's prior written consent, 7.35.3.20 (D)."},
          {"permit": "hc", "state": "open",
-          "line": "Open to anyone. The rule sets no license, training, or examination for the applicant; the certification is held by the center, and the people who work in it are certified separately."},
+          "line": "Open to anyone. The rule sets no license, training, or examination for the "
+                  "applicant; the center is certified, and the people who work in it are certified "
+                  "separately."},
      ]},
-    {"elig": "band-behavioral", "cs": True, "id": "therapy", "title": "Therapy or counseling license",
-     "ex": "Psychologist, LCSW, LPCC, LMFT, psychiatric NP.",
+    {"elig": "band-behavioral", "id": "therapy", "title": "Therapy or counseling license",
+     "ex": "Psychologist, clinical or independent social worker, professional clinical or mental "
+           "health counselor, alcohol and drug abuse counselor, psychiatric nurse practitioner.",
      "routes": [
-         {"permit": "dc", "state": "part",
-          "line": "Only with a NM Controlled Substance number, and the August 25 text requires a "
-                  "license that permits diagnosing the qualifying conditions. The number requirement "
-                  "was contested and kept by the department on July 17."},
-         {"permit": "prac", "state": "open", "line": "Direct route."},
-         {"permit": "fac", "state": "open", "line": "Also open. No license needed for this one."},
-         {"permit": "hc", "state": "open",
-          "line": "Open. No license is required of the applicant, and holding one adds nothing to this application."},
+         {"permit": "prac", "state": "open",
+          "line": "Direct route for a license named at 7.35.3.9 (D)(1)(a). " + LETTER},
+         {"permit": "fac", "state": "open", "line": "Also open. No license is needed for this one."},
+         {"permit": "hc", "state": "open", "line": HC_LINE},
      ]},
-    {"elig": "band-medical", "cs": True, "id": "diagnose", "title": "License to diagnose",
+    {"elig": "band-medical", "id": "diagnose", "title": "Medical or prescribing license",
      "ex": "Physician (MD/DO), psychiatrist, nurse practitioner, physician assistant.",
      "routes": [
-         {"permit": "dc", "state": "open",
-          "line": "Direct route, for a licensee holding a NM Controlled Substance number, a "
-                  "requirement the department kept on July 17."},
          {"permit": "prac", "state": "part",
-          "line": "Requires a license to practice therapy, counseling, or behavioral services, "
-                  "stated in the August 25 text (examples PSY, LSW, LCSW)."},
+          "line": "A psychiatrist, a psychiatric nurse practitioner, and an advanced practice nurse "
+                  "practitioner certified to conduct psychotherapy are named at 7.35.3.9 (D)(1)(a). "
+                  "Another medical license is not. " + LETTER},
          {"permit": "fac", "state": "open", "line": "Also open."},
-         {"permit": "hc", "state": "open",
-          "line": "Open. No license is required of the applicant, and holding one adds nothing to this application."},
+         {"permit": "hc", "state": "open", "line": HC_LINE},
      ]},
     {"elig": "band-otherhealth", "id": "otherhealth", "title": "Other health license",
-     "ex": "Registered nurse, pharmacist, licensed massage therapist. No diagnosis or therapy scope.",
+     "ex": "Registered nurse, pharmacist, licensed massage therapist. No therapy scope.",
      "routes": [
-         {"permit": "dc", "state": "nopath", "line": "Needs a diagnosing license."},
-         {"permit": "prac", "state": "nopath", "line": "Needs a therapy license."},
+         {"permit": "prac", "state": "part",
+          "line": "Not named at 7.35.3.9 (D)(1)(a). " + LETTER},
          {"permit": "fac", "state": "open", "line": "Direct route."},
-         {"permit": "hc", "state": "open",
-          "line": "Open. No license is required of the applicant, and holding one adds nothing to this application."},
+         {"permit": "hc", "state": "open", "line": HC_LINE},
      ]},
     {"elig": "endoflife-roles", "id": "palliative", "title": "A specialty rather than a license",
      "ex": "Palliative care specialist, hospice clinician, and anyone whose field of practice is not "
            "itself a New Mexico license.",
      "routes": [
-         {"permit": "dc", "state": "part",
-          "line": "Set by the license held. A hospice and palliative medicine physician or nurse "
-                  "practitioner reads on the prescribing and medical group; a palliative care social "
-                  "worker reads on the behavioral health group."},
          {"permit": "prac", "state": "part",
-          "line": "Set by the license held. A palliative care social worker has a direct route; a "
-                  "palliative care physician's license is not one to practice therapy, counseling, "
-                  "or behavioral services, which the August 25 text requires for this permit."},
+          "line": "Set by the license held. A palliative care social worker holding a clinical or "
+                  "independent social work license is named at 7.35.3.9 (D)(1)(a); a hospice "
+                  "physician is not, and may offer the license with a letter from the licensing "
+                  "body, 7.35.3.9 (D)(1)(b)."},
          {"permit": "fac", "state": "open",
-          "line": "Open whatever license is held, because this route turns on no license at all. It is "
-                  "the one route the whole palliative care team shares."},
-         {"permit": "hc", "state": "open",
-          "line": "Open. No license is required of the applicant, and holding one adds nothing to this application."},
+          "line": "Open whatever license is held, because this route turns on no license. It is the "
+                  "one route the whole palliative care team shares."},
+         {"permit": "hc", "state": "open", "line": HC_LINE},
      ]},
     {"elig": "band-outofstate", "id": "elsewhere", "title": "Trained outside New Mexico",
-     "ex": "Out-of-state, international, or Tribal, Pueblo, and Nation programs NMDOH approves.",
+     "ex": "Out-of-state, international, or Tribal, Pueblo, and Nation programs the department "
+           "approves.",
      "routes": [
          {"permit": "recip", "state": "recip",
-          "line": "Enter by reciprocity, as practitioner or facilitator."},
-         {"permit": "dc", "state": "part",
-          "line": "The published rule names certifying clinicians as eligible under 7.35.3.10, but the "
-                  "application items listed there are for practitioners and facilitators. Unresolved in "
-                  "the draft."},
+          "line": "Enter by reciprocity, as practitioner or facilitator, 7.35.3.10."},
          {"permit": "hc", "state": "open",
-          "line": "Open. No New Mexico license is required of the applicant, but the location itself must be in New Mexico and carry a certificate of occupancy."},
+          "line": "Open. No New Mexico license is required of the applicant, but the location must "
+                  "be in New Mexico and carry a certificate of occupancy."},
      ]},
 ]
 

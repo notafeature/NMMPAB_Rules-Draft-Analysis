@@ -20,12 +20,13 @@ Every claim has three parts. Two of them are usually visible.
 | **Authority** | Where it comes from, specific enough that a reader can check it without asking |
 | **Limit** | What it does not establish. Stated when a reader could otherwise over-read it |
 
-> The published rule requires the certifying clinician to hold a New Mexico controlled
-> substance number. 7.35.3.9 (D)(2), p. 3. It does not require a federal DEA registration,
-> and the relationship between the two is not addressed in the rule.
+> The adopted rule requires a practitioner, before certifying a patient, to "utilize the most
+> current department screening tool". 7.35.3.8 (F), p. 2. The rule lists the seventeen items
+> the tool must cover; the tool itself is a department document, and none is held in this
+> repository.
 
 Proposition, authority, limit. The reader can act on that sentence or check it in thirty
-seconds. Neither is true of "the CS number requirement is a significant access barrier."
+seconds. Neither is true of "the screening tool is a significant access barrier."
 
 ### Signal the strength of every claim
 
@@ -33,10 +34,10 @@ Four tiers. A reader must always be able to tell which one they are reading.
 
 | Tier | Form | Example |
 |---|---|---|
-| **Quoted** | in quotation marks, verbatim, cited to page | "a minimum of 100 hours of supervised practice training for facilitators", 7.35.3.19 (A), p. 13 |
-| **Stated** | the source says this in substance, cited, not quoted | The practicum may not begin before half the didactic hours are complete. 7.35.3.19 (A), p. 12 |
-| **Derived** | follows from cited material, with the reasoning shown | A certifying clinician has no practicum requirement, because 7.35.3.19 reaches only practitioners and facilitators |
-| **Unsourced** | asserted with no document in this repository, and said to be | The rule hearing is set for August 28, 2026. No hearing notice is held in this repository |
+| **Quoted** | in quotation marks, verbatim, cited to page | "10 business days", 7.35.3.8 (C), p. 2 |
+| **Stated** | the source says this in substance, cited, not quoted | A reciprocity applicant's practicum waiver requires two individual sessions and one group session. 7.35.3.10 (D)(1), p. 5 |
+| **Derived** | follows from cited material, with the reasoning shown | A group session of nine patients needs at least four people from the certified staff and qualified students, because 7.35.3.20 (H)(5) requires one practitioner for every nine patients and one more practitioner, facilitator, or qualified student for every three |
+| **Unsourced** | asserted with no document in this repository, and said to be | The rule hearing is set for August 28, 2026. No hearing notice is held in this repository (July 2026, before the notice was held) |
 
 The failure is not using a weak tier. The failure is using a strong label for a weak claim, or
 a weak label for a strong one. Both misinform.
@@ -45,13 +46,28 @@ a weak label for a strong one. Both misinform.
 
 | Source | Form |
 |---|---|
-| The rule | `7.35.3.19 (A), p. 13`, linked to `documents/rules-draft-2026-07-23-published.pdf#page=13` |
-| A superseded draft | same, naming the draft: `July 9 draft, p. 10` |
+| The rule in force | `7.35.3.19 (A), p. 13`, linked to `/documents/rules-7.35.3-adopted-2026-12-08-approved.pdf#page=13`, and to the New Mexico Register issue once it is held |
+| A proposed or superseded text | same, naming it: `August 25 text, p. 14`, `July 9 draft, p. 10` |
+| A proposed rule not yet adopted | same, naming it as proposed: `proposed 7.35.4.14 (A), p. 3` |
 | A transcript | the meeting, the date, and whether it carries speaker labels |
 | Statute | `NMSA 1978, Section 30-31-12(A)` |
 | Anything external | enough that the reader can find it without a search |
 
-Cite to the subsection, never to the document alone. "7.35.3.19 (A), p. 13" is a citation.
+Cite to the subsection, never to the document alone.
+
+### The rule in force and the history
+
+A rule in force is stated as law, in the present tense, from the adopted text: "The rule
+requires". A proposal, a recommendation, or a comment is stated in the past tense once the
+rule is adopted, and named: "The August 25 text required"; "The committee recommended". The
+two are never blended in one sentence without each carrying its own citation. A page of the
+rule in force states what the rule requires; it says what changed at adoption only where a
+reader would otherwise act on the earlier text, and links the history for the rest.
+
+History pages keep the tense and the dates they were written with, including statements
+that were true when written and are not now, such as "the rule is not adopted". The banner at
+the top of each history page supplies the present. A history page is corrected only for an
+error in what it said at the time, by a dated revision entry. "7.35.3.19 (A), p. 13" is a citation.
 "the practicum section" is not.
 
 ---
@@ -262,4 +278,4 @@ gets ignored, and a rule that named a real defect gets followed.
 
 ## Committee material and the rule
 
-A requirement is stated only where the adopted rule states it, cited to the subsection and the page of the published text. Minutes, framework outlines, presentations, and any other document that predates a rule's promulgation never support a requirement, a process, or a department position on a page. They may appear in one form only: a block labeled as committee material, in which each item is set beside the adopted text and the result stated (required, required elsewhere, not required), with the rule cited per item. A proposed rule is cited as proposed and marked as not in effect. Where the rule is silent, the page says so and names the question to put to the department.
+A requirement is stated only where the adopted rule states it, in the present tense, cited to the subsection and the page of the published text. Minutes, framework outlines, presentations, and any other document that predates a rule's promulgation never support a requirement, a process, or a department position on a page. They may appear in one form only: a block labeled as committee material, in which each item is set beside the adopted text and the result stated (required, required elsewhere, not required), with the rule cited per item. A proposed rule is cited as proposed and marked as not in effect. Where the rule is silent, the page says so and names the question to put to the department.

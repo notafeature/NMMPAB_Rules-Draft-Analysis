@@ -43,21 +43,23 @@ MENU_DOCUMENTS = [
 
 # The nav groups. Each entry is (href, data-nav slug or None, sub-line[, label]).
 GROUPS = [
-    ("start", "Start here", [
+    ("rule", "The rule in force", [
         ("/", None, "Every Part of Chapter 35, and where each stands", "All parts of 7.35 NMAC"),
         ("index.html", "index", "In effect since June 23; amendment adopted, effective December 8"),
-        ("/about/", None, "Sources, method, and how to report an error", "How this site is built"),
-    ]),
-    ("who", "Who the rule reaches", [
+        ("rule.html", "rule", "All twenty-seven sections, verbatim"),
         ("producers.html", "producers", "The permit, the premises, testing, labeling, transport"),
         ("laboratories.html", "laboratories", "Accreditation, sampling, the required tests, reporting"),
-    ]),
-    ("rule", "The rule", [
-        ("rule.html", "rule", "All twenty-seven sections, verbatim, the proposed amendments noted"),
-    ]),
-    ("record", "The record", [
         ("record.html", "record", "The dated chain, newest first"),
         ("record.html#documents", None, "The register: every document and its status", "All documents"),
+        ("/about/", None, "Sources, method, and corrections", "How this site is built"),
+    ]),
+    ("history", "How the rule was made", [
+        ("record.html#e-2026-03-24", None, "The March 24 notice through adoption on June 23",
+         "The rule of June 23, 2026"),
+        ("record.html#e-2026-08-25", None, "The August 25 proposal through adoption on November 19",
+         "The amendment effective December 8"),
+        ("/7.35.3/history/changes.html", None, "Heard with this amendment on October 2, 2026",
+         "How 7.35.3 NMAC was made"),
     ]),
 ]
 

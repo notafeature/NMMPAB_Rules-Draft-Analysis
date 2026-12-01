@@ -55,34 +55,44 @@ docs/
   statute/            Article 2D section by section, and which part carries each section
   about/              how the site is built: method, verification tiers, the counter, corrections; site-wide
   board/              the board and its seven committees; five have no rule part yet
-  7.35.2/             Part 2 pages
-  7.35.3/             Part 3 pages: everything that is at the root of docs/ today
+  7.35.2/             Part 2 pages: the rule in force
+  7.35.3/             Part 3 pages: the rule in force
+  7.35.3/history/     How the rule was made: the comparative pages of the Part 3 rulemaking
+  7.35.4/             Part 4 pages: the proposed rule
 ```
 
-Every address at the root of `docs/` today becomes a redirect stub pointing into `7.35.3/`,
-the same pattern the four existing stubs use, and `check-site.py` verifies each stub's
-target.
+Every address the site has used still answers. The root addresses of the site before
+September 7, 2026 are redirect stubs into the Parts, and the Part 3 addresses of the pages
+moved to `history/` on December 1, 2026 are redirect stubs into `history/`. A stub into
+`history/` carries the reader's `#fragment` forward with `location.replace`, so an old link
+to an anchor still lands on it, and `check-site.py` verifies each stub's target and anchor.
 
 ### 2.2 What a part contains
 
 Every part follows the same shape, so a reader who has learned one can read the other and a
-session that has built one can build the next.
+session that has built one can build the next. A Part's own folder holds the rule in force;
+its `history/` folder holds How the rule was made.
 
 | Page | Owns | Built by |
 |---|---|---|
-| `index.html` | Where this part stands: adopted, proposed, amendments pending, next fixed date | status tool |
-| `rule.html` | The operative text, every section verbatim, annotated at the contested provisions | `tools/build-rule-page.py` from the official extraction |
-| `changes.html` | What each publication changed, one layer per transition, newest on top | hand-maintained |
+| `index.html` | Where this part stands: in effect, amended, adopted and awaiting its effective date, or proposed; the next fixed date | status tool |
+| `rule.html` | The rule in force, every section verbatim; for a proposed Part, the proposed text, marked as proposed | `tools/build-rule-page.py` from the official extraction |
 | `record.html` | The dated chain of meetings and filings for this part, and its document rows | record tool |
 | Pages by audience | One page per kind of reader the rule reaches ("For producers", "For testing laboratories", "Routes to a permit") | hand-maintained or a content tool |
-| `comment.html` | How public comment works for this part, and the input channel | hand-maintained |
+| `history/changes.html` | What each publication changed, one layer per transition, newest on top, through the adopted text | hand-maintained |
+| `history/` pages | The comparative pages of the rulemaking: recommendations beside the text, comments and responses, models of contested quantities | hand-maintained, unedited once moved |
 
-Part 3 has fourteen content pages; Part 2, built September 7, 2026, has six: `index`,
-`rule` with the August 25 amendments noted at the three sections they would change,
-`producers`, `laboratories`, `record`, and `comment`. Part 4, built October 22, 2026, has six:
-`index`, `rule`, `fund` (by who the rule reaches), `recommendation` (the September 11 board
-vote beside the proposed text, in the committee-material form of `WRITING-STANDARD.md`),
-`record`, and `comment`.
+Part 3 has five pages of the rule in force, `index`, `rule`, `pathways`, `eligibility`, and
+`record`, and eight in `history/`: `changes`, `recommendation`, `comments`, `hours`,
+`training-hours-record`, `deferred`, `cs-number`, and `specialization`. Part 2, built
+September 7, 2026, has five: `index`, `rule`, `producers`, `laboratories`, and `record`; it
+has no history pages, and its menu's How the rule was made group links its record's events and
+the Part 3 history, with which its amendment was heard. Part 4, built October 22, 2026, has
+five: `index`, `rule`, `fund` (by who the rule reaches), `recommendation` (the September 11
+board vote beside the proposed text, in the committee-material form of `WRITING-STANDARD.md`),
+and `record`. When Part 4 is adopted, its `recommendation` page moves to `7.35.4/history/`.
+The `comment` page of each Part was withdrawn on October 22, 2026; its address is a stub and
+the page is kept in `archive/comment-pages/`.
 
 ### 2.3 The tools are per part
 
@@ -96,6 +106,13 @@ only. A tool with no data for a Part stops with a plain message rather than writ
 Part's content into another's folder, and the pathways tool does nothing for a Part with no
 routes. `tools/check-all.py` runs the checks for every Part.
 
+The tools find a Part's pages through `partlib.page_paths()`, which lists the Part's folder
+and then its `history/` folder, and key them by their path inside the Part (`rule.html`,
+`history/hours.html`). A slug names one page across both folders, so `NAMES` and `REVISIONS`
+are keyed by slug alone. The generated blocks are written for a page at the top of the Part;
+`partlib.relink()` adds the `../` a history page's copy needs, and `check-site.py` takes it
+off again before comparing menus.
+
 ### 2.4 The statute layer
 
 The statute is NMSA 1978, Sections 26-2D-1 through 26-2D-11, Article 2D of Chapter 26,
@@ -105,7 +122,7 @@ section: "Section 26-2D-7 NMSA 1978". The bill number, Senate Bill 219, is cited
 legislative history and for the bill's Sections 12 through 14, which amended other chapters.
 
 `docs/statute/` carries Article 2D section by section, and for each section the part that
-carries it, built September 7, 2026: 26-2D-7 is cited as authority by Parts 2, 3, and 4;
+carries it, built September 7, 2026: 26-2D-7 is cited as authority by Parts 2, 3, and 4, two adopted and one proposed;
 26-2D-11 by the proposed Part 4, from October 22, 2026; 26-2D-8, -9, and -10 are carried by
 no published part. The statute folder is a
 site-wide page outside any Part, listed in `SITE_DIRS` in `tools/partlib.py` and checked by
@@ -119,6 +136,21 @@ Research and Continuous Improvement; Equity, Access and Cultural Considerations;
 Care; Training and Education. Two committees have produced a rule part. The other five have a
 page that states their meetings on the record and that no rule part is published. A committee
 page never predicts a part number.
+
+### 2.6 The history section
+
+How the rule was made is each Part's account of the rulemaking that produced its rule in
+force: the comparative pages written while the rule was proposed, moved into `history/` when
+the rule was adopted, unedited. Each history page opens with one banner, generated by
+`tools/sync-nav.py` from `HISTORY_BANNER` in the Part's data, saying that the page documents
+the rulemaking and naming the adopted rule and its effective date. The menu has two groups
+per Part, The rule in force and How the rule was made.
+
+A history page is never revised to the rule in force. Its prose, its dates, and its tense
+stay as written; the banner supplies the present. Its menu, banner, links, and provenance
+block change with the tools, and a correction of fact is a dated revision entry. The top
+layer of `history/changes.html` is the last proposed text against the adopted text, and an
+amendment to an adopted Part adds a layer above it (`UPDATING.md` Event F).
 
 ---
 

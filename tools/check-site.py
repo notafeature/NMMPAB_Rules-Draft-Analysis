@@ -37,7 +37,7 @@ five panels on pathways.html are written into the page from the data in
 that file, and this check fails if the page has drifted from it.
 
 A sixth reads tools/sync-status.py: the four status surfaces, on
-index.html, hours.html, eligibility.html, and training-hours-record.html,
+index.html, history/hours.html, eligibility.html, and history/training-hours-record.html,
 are written into the pages from the STATUS data in that file, and this
 check fails if any of them has drifted from it.
 """
@@ -116,22 +116,53 @@ def basic(name, path, src):
             fail(f"{name}: broken link {href}")
 
 
+# Pages are keyed by their path inside the Part's folder: rule.html at the top,
+# history/hours.html in the history section. A retired address at the top and
+# the history page it redirects to share a file name, so the key carries the folder.
+def key_of(path):
+    return os.path.relpath(path, DOCS)
+
+
+def stub_target(src, page_dir):
+    """The file a redirect stub sends its reader to, and the fragment it names."""
+    m = re.search(r'url=([^">]+)', src)
+    if not m:
+        return None, ""
+    target, _, frag = m.group(1).partition("#")
+    return partlib.resolve(target, page_dir), frag
+
+
 navs = {}
 navjs = {}
 srcs = {}
-for path in sorted(glob.glob(os.path.join(DOCS, "*.html"))):
-    name = os.path.basename(path)
+paths = {}
+for path in partlib.page_paths(PART):
+    name = key_of(path)
     src = open(path).read()
     srcs[name] = src
+    paths[name] = path
     basic(name, path, src)
 
     if 'http-equiv="refresh"' in src:
         continue
 
-    # shared chrome and its script, normalized for the current-page marker
+    history = partlib.in_history(path)
+    # the history banner: on every history page, exactly as the tool writes it,
+    # and on no other page
+    has_banner = syncnav.BANNER_OPEN in src
+    if history and syncnav.HISTORY_BANNER:
+        if syncnav.build_banner() not in src:
+            fail(f"{name}: the history banner is missing or differs from tools/sync-nav.py; "
+                 "run it")
+    elif has_banner:
+        fail(f"{name}: carries the history banner outside history/; run tools/sync-nav.py")
+
+    # shared chrome and its script, normalized for the current-page marker and,
+    # on a history page, for the ../ that reaches the Part's folder
     m = re.search(r'<header class="topbar">.*?</header>', src, re.S)
     if m:
-        navs[name] = re.sub(r' aria-current="page"', "", m.group(0))
+        navs[name] = partlib.unlink(re.sub(r' aria-current="page"', "", m.group(0)),
+                                    1 if history else 0)
     else:
         fail(f"{name}: shared menu missing")
     m = re.search(r'<script id="navjs">.*?</script>', src, re.S)
@@ -241,8 +272,17 @@ for n in syncstatus.stale():
          "run it without --check")
 
 # titles, headings, and menu labels say the same words
+def live_page(slug):
+    """The key of the page a slug names: at the top of the Part, or in history/."""
+    for k in (slug + ".html", partlib.HISTORY + "/" + slug + ".html"):
+        if k in srcs and 'http-equiv="refresh"' not in srcs[k]:
+            return k
+    return None
+
+
 for page, name in syncnav.NAMES.items():
-    src = srcs.get(page + ".html")
+    key = live_page(page)
+    src = srcs.get(key) if key else None
     if src is None:
         fail(f"sync-nav.NAMES lists {page}, which is not a page in docs/")
         continue
@@ -277,6 +317,24 @@ for page, name in syncnav.NAMES.items():
 pw_states = {st["id"]: set(syncpathways.live_routes(st))
              for st in syncpathways.STARTS}
 ids = {n: set(re.findall(r'id="([^"]+)"', s)) for n, s in srcs.items()}
+
+
+def key_for(href, n):
+    """The key of the page an href on page n names, following one redirect
+    stub, since a stub carries the fragment forward to its target. None when
+    the href leaves the Part."""
+    target = href.split("#")[0]
+    path = partlib.resolve(target, os.path.dirname(paths[n])) if target else paths[n]
+    if not path:
+        return None
+    k = os.path.relpath(path, DOCS)
+    if k in srcs and 'http-equiv="refresh"' in srcs[k]:
+        tpath, _ = stub_target(srcs[k], os.path.dirname(path))
+        if tpath:
+            k = os.path.relpath(tpath, DOCS)
+    return k if k in srcs else None
+
+
 for n, s in srcs.items():
     body = re.sub(r"<script.*?</script>", "", s, flags=re.S)
     for href in sorted(set(re.findall(r'href="([^"]+)"', body))):
@@ -285,7 +343,7 @@ for n, s in srcs.items():
         target, _, frag = href.partition("#")
         if not frag:
             continue
-        page = os.path.basename(target) or n
+        page = key_for(href, n)
         if page == "pathways.html" and frag.startswith("start="):
             m = re.fullmatch(r"start=([a-z]+)(?:&(?:amp;)?permit=([a-z]+))?", frag)
             if not m or m.group(1) not in pw_states:
@@ -295,7 +353,7 @@ for n, s in srcs.items():
                 fail(f"{n}: links {href}, and the {m.group(1)} start has no "
                      f"{m.group(2)} route in tools/sync-pathways.py")
             continue
-        if page not in ids:
+        if page is None or page not in ids:
             continue          # a missing file is already reported as a broken link
         if frag not in ids[page]:
             fail(f"{n}: links {href}, and {page} has no id=\"{frag}\"")
@@ -308,8 +366,9 @@ for n, s in srcs.items():
     if n in stubs:
         continue
     for href in re.findall(r'href="([^"#?]+\.html)', s):
-        if os.path.basename(href) != n:
-            linked.add(os.path.basename(href))
+        k = key_for(href, n)
+        if k and k != n:
+            linked.add(k)
 for n in srcs:
     if n not in stubs and n not in linked:
         fail(f"{n}: reachable from no other page")
@@ -321,11 +380,16 @@ for n in stubs:
         fail(f"{n}: stub with no url=")
         continue
     target, _, frag = m.group(1).partition("#")
-    tpath = partlib.resolve(target, DOCS)
+    tpath = partlib.resolve(target, os.path.dirname(paths[n]))
     if not tpath or not os.path.exists(tpath):
         fail(f"{n}: stub target {target} missing")
+    elif 'http-equiv="refresh"' in open(tpath).read():
+        fail(f"{n}: stub target {target} is itself a stub; point it at the page")
     elif frag and f'id="{frag}"' not in open(tpath).read():
         fail(f"{n}: stub target {target} lacks anchor #{frag}")
+    if 'url=' in srcs[n] and "location.hash" not in srcs[n] and partlib.in_history(tpath or ""):
+        fail(f"{n}: a stub into history/ carries the reader's #fragment forward; "
+             "it has no location.replace(...+location.hash)")
 
 if failures:
     print(f"\n{len(failures)} failure(s).")

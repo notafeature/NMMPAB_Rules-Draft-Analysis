@@ -159,16 +159,17 @@ def main():
     check = "--check" in sys.argv
     changed, ok, stubs, missing = [], [], [], []
 
-    for path in sorted(glob.glob(os.path.join(DOCS, "*.html"))):
-        name = os.path.basename(path)
-        page = name[:-5]
+    for path in partlib.page_paths(PART):
+        name = partlib.page_key(path, PART)
+        page = os.path.basename(name)[:-5]
         src = open(path).read()
         if 'http-equiv="refresh"' in src:
             stubs.append(name)
             continue
 
         new = src
-        block = build(page)
+        # a page in history/ reaches the record through ../
+        block = partlib.relink(build(page), 1 if partlib.in_history(path) else 0)
         anchor = '<div class="sitefoot">'
         if anchor in src:
             # A restored page: the block sits before the sitefoot, and its

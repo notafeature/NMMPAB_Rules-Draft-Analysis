@@ -15,16 +15,19 @@ STATUS = [
         "id": "proposed",
         "state": "open",
         "date": DATES["proposed"],
-        "summary": "7.35.4 NMAC, Treatment Equity Fund, was proposed October 20 and goes to a "
-                   "rule hearing on November 20",
+        "summary": "7.35.4 NMAC, Treatment Equity Fund, was proposed October 20 and heard "
+                   "November 20; it is proposed and not adopted",
         "stand": "The department published the proposed 7.35.4 NMAC, Treatment Equity Fund, on "
                  "October 20, 2026, with a proposed amendment to the definitions at 7.35.2.7 NMAC "
-                 "and a notice fixing the rule hearing for November 20, 2026, 9:00 AM, in the "
-                 "Harold Runnels Building auditorium in Santa Fe, in person, by video conference, "
-                 "and by telephone. The rule is proposed and not in effect. Written comment must "
-                 "be received by the close of the hearing; the <a href=\"/documents/hearing-notice-7.35.4-2026-10-20.pdf\" target=\"_blank\" rel=\"noopener\">notice</a> carries the video conference "
-                 "code, the telephone number, and the written comment address. The text is on "
-                 "<a href=\"rule.html\">The proposed rule</a>.",
+                 "and a <a href=\"/documents/hearing-notice-7.35.4-2026-10-20.pdf\" target=\"_blank\" "
+                 "rel=\"noopener\">notice</a> fixing the rule hearing for November 20, 2026, 9:00 AM, "
+                 "in the Harold Runnels Building auditorium in Santa Fe, in person, by video "
+                 "conference, and by telephone. The hearing was held that day; written comment was "
+                 "due by its close. The department's exhibit binder with the written public "
+                 "comments is dated November 23, 2026 by its metadata and is on "
+                 "<a href=\"record.html#e-2026-11-20\">Meetings and filings</a>. As of December 1, "
+                 "2026 no hearing officer's report and no adoption is posted. The rule is proposed "
+                 "and not adopted. The text is on <a href=\"rule.html\">The proposed rule</a>.",
     },
     {
         "id": "board",
@@ -43,12 +46,7 @@ STATUS = [
 ]
 
 # The scheduled dates, oldest first, as the front page lists them.
-SCHEDULED = [
-    (DATES["hearing"], "Rule hearing on the proposed 7.35.4 NMAC and the proposed amendment to "
-                       "7.35.2.7 NMAC, 9:00 AM, Harold Runnels Building auditorium, Santa Fe, "
-                       "and by video conference and telephone; fixed by the notice published "
-                       "October 20. Written comment is due by the close of the hearing."),
-]
+SCHEDULED = []
 
 ANTICIPATED = []
 
@@ -56,8 +54,8 @@ ANTICIPATED = []
 STAGES = [
     ("Committee vote", "EACC AUG 18", ""),
     ("Board vote", "SEP 11 · 7-0", ""),
-    ("Proposed", "PUBLISHED OCT 20", "here"),
-    ("Rule hearing", "NOV 20 · BY NOTICE", "todo"),
+    ("Proposed", "PUBLISHED OCT 20", ""),
+    ("Rule hearing", "HELD NOV 20", "here"),
     ("Adopted", "NOT YET", "todo"),
 ]
 
