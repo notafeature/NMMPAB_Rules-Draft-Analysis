@@ -98,7 +98,21 @@ def esc(s):
 
 def build(page):
     cur = next(c for c in CHAIN if c["status"] == "current")
-    superseded = len(CHAIN) - 1
+    # The chain documents the current one supersedes, directly or through a
+    # document it superseded. An amendment supersedes its proposal, not the
+    # rule it amends, so a superseded row whose line ends elsewhere is not counted.
+    by_slug = {c["slug"]: c for c in CHAIN}
+
+    def leads_to_current(c):
+        seen = set()
+        while c.get("superseded_by") and c["slug"] not in seen:
+            seen.add(c["slug"])
+            if c["superseded_by"] == cur["slug"]:
+                return True
+            c = by_slug.get(c["superseded_by"], {})
+        return False
+
+    superseded = sum(1 for c in CHAIN if leads_to_current(c))
     chain = (
         '          <p class="cd">{date}</p>\n'
         '          <p class="cn"><a href="{file}" target="_blank" rel="noopener">{name}</a>'

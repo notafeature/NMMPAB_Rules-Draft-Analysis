@@ -13,6 +13,92 @@ tools/partlib.py; the tool holds the code, this file holds what is true of the P
 
 DOCUMENTS = [
     {
+        "slug": "rules-7.35.3-adopted-2026-12-08-approved",
+        "name": "The adopted rule, 7.35.3 NMAC",
+        "file": "documents/rules-7.35.3-adopted-2026-12-08-approved.pdf",
+        "cite": "7.35.3 NMAC Approved Rule, effective December 8, 2026, 20 pages",
+        "date": "2026-12-08",
+        "event": "e-2026-11-19",
+        "what": "Patients, Practitioners, Facilitators, Healing Centers, Other Approved Locations, "
+                "and Educational Programs, as adopted by the Secretary of Health on the revisions "
+                "of the November 9 response, effective December 8, 2026; the adopted text",
+        "status": "current",
+        "chain": True,
+        "notes": "20 pages. Sections 7.35.3.1 through .28, each with the history note N, 12/8/2026. "
+                 "Posted on the department's rules page as \"7.35.3 NMAC Approved Rule\" and held "
+                 "from it on November 30, 2026. As of that day it does not appear in the New Mexico "
+                 "Register through Volume XXXVII, Issue 22. The rule page of this site still "
+                 "typesets the August 25 text. Every difference from the August 25 text is in "
+                 "analysis/2026-12-08-adopted-7.35.3-delta.md",
+    },
+    {
+        "slug": "rules-7.35.2-amendments-adopted-2026-12-08-approved",
+        "name": "The adopted amendment to 7.35.2 NMAC",
+        "file": "documents/rules-7.35.2-amendments-adopted-2026-12-08-approved.pdf",
+        "cite": "7.35.2 NMAC Approved Amendment, Sections 7, 10, and 24, effective December 8, 2026",
+        "date": "2026-12-08",
+        "event": "e-2026-11-19",
+        "what": "The amendment to 7.35.2.7, .10, and .24 NMAC as adopted, effective December 8, "
+                "2026: the definitions that 7.35.3.7 imports, with the certifying clinician removed",
+        "status": "current",
+        "notes": "6 pages, strike-and-add text against the rule adopted June 23, 2026. Identical to "
+                 "the August 25 proposal except that the certifying clinician definition and its "
+                 "references are removed, with minor corrections of wording. Posted on the "
+                 "department's rules page as \"7.35.2 NMAC Approved Amendment\" and held from it on "
+                 "November 30, 2026. The comparison is "
+                 "analysis/2026-12-08-adopted-7.35.2-delta.md",
+    },
+    {
+        "slug": "rules-7.35.3-statement-of-reasons-2026-11-19",
+        "name": "Statement of Reasons for adoption",
+        "file": "documents/rules-7.35.3-statement-of-reasons-2026-11-19.pdf",
+        "cite": "Statement of Reasons for adoption of 7.35.3 NMAC and amendments to 7.35.2 NMAC, "
+                "executed, dated November 19, 2026",
+        "date": "2026-11-19",
+        "event": "e-2026-11-19",
+        "what": "The Secretary's findings adopting 7.35.3 NMAC and the amendments to 7.35.2.7, "
+                "10, and 24 NMAC as revised in response to public comments, adopting the "
+                "reasoning of the November 9 response and the hearing officer's recommendations",
+        "status": "record",
+        "notes": "5 pages, a scan with no text layer. Its text was taken by optical character "
+                 "recognition and is in the repository at "
+                 "source-text/rules-7.35.3-statement-of-reasons-2026-11-19.txt. The scan frames each "
+                 "page so that lines at its edges are lost: the end of finding 2, the end of finding "
+                 "7 and the start of finding 8, the end of finding 12, and the signature block. The "
+                 "handwritten date on page 5 reads 11/19/2026. Posted on the department's rules page "
+                 "as \"7.35.3 NMAC Statement of Reasons, Executed\"",
+    },
+    {
+        "slug": "rules-7.35.3-hearing-officer-report-2026-11-13",
+        "name": "Report of the hearing officer",
+        "file": "documents/rules-7.35.3-hearing-officer-report-2026-11-13.pdf",
+        "cite": "Report of Hearing Officer, rule hearing of October 2, 2026, Craig T. Erickson, "
+                "November 13, 2026",
+        "date": "2026-11-13",
+        "event": "e-2026-11-13",
+        "what": "The hearing officer's summary of the hearing, the written comments, and the "
+                "November 9 response, with his analysis and recommendation to the Secretary",
+        "status": "record",
+        "notes": "66 pages. Recommends adopting 7.35.3 NMAC \"as set forth in DOH Exhibit 1 as "
+                 "revised by the written Response of the Department found in DOH Exhibit 9\", and "
+                 "the 7.35.2 amendments except the certifying clinician definition, p. 66. Posted "
+                 "on the department's rules page and held from it on November 30, 2026",
+    },
+    {
+        "slug": "rules-7.35.3-transmittal-letter-2026-11-13",
+        "name": "The hearing officer's transmittal letter",
+        "file": "documents/rules-7.35.3-transmittal-letter-2026-11-13.pdf",
+        "cite": "Letter of Craig T. Erickson to Cabinet Secretary Gina DeBlassie, November 13, 2026",
+        "date": "2026-11-13",
+        "event": "e-2026-11-13",
+        "what": "The letter transmitting the hearing officer's report and the official file of "
+                "the hearing to the Secretary",
+        "status": "record",
+        "notes": "1 page. States that the original recording of the hearing is held by the "
+                 "department's Office of General Counsel. Posted on the department's rules page as "
+                 "\"Transmittal Letter to Secretary DeBlassie\"",
+    },
+    {
         "slug": "rules-7.35.3-response-to-comments-2026-11-09",
         "name": "The department's response to public comments",
         "file": "documents/rules-7.35.3-response-to-comments-2026-11-09.pdf",
@@ -88,9 +174,10 @@ DOCUMENTS = [
         "date": "2026-08-25",
         "event": "e-2026-08-25",
         "what": "The revised proposed rule as published August 25, with the October 2 hearing "
-                "noticed the same day; the operative published text, and the text this site "
-                "cites for section numbers and rule text",
-        "status": "current",
+                "noticed the same day, heard October 2 and superseded by the adopted rule "
+                "effective December 8, 2026. The site's rule page and content pages still cite it",
+        "status": "superseded",
+        "superseded_by": "rules-7.35.3-adopted-2026-12-08-approved",
         "chain": True,
         "notes": "20 pages. Sections 7.35.3.1 through .28, typeset on this site at "
                  "<a href=\"rule.html\">The published rule</a>",
@@ -104,8 +191,10 @@ DOCUMENTS = [
         "event": "e-2026-08-25",
         "what": "Proposed amendments to the adopted producer and laboratory rule: the "
                 "program's definitions, producer sales to healing centers, and the "
-                "transportation of psilocybin",
-        "status": "current",
+                "transportation of psilocybin. Superseded by the amendment adopted effective "
+                "December 8, 2026, which removes the certifying clinician",
+        "status": "superseded",
+        "superseded_by": "rules-7.35.2-amendments-adopted-2026-12-08-approved",
         "notes": "6 pages. Strike-and-add text for 7.35.2.7, 7.35.2.10, and 7.35.2.24; the "
                  "definitions that 7.35.3.7 imports, certifying clinician and practitioner "
                  "among them",
@@ -391,19 +480,6 @@ DOCUMENTS = [
 
 GAPS = [
     {
-        "id": "gap-hearing-2026-10-02",
-        "name": "The record of the October 2 hearing",
-        "means": "No transcript or hearing officer's report of the October 2 hearing is posted. "
-                 "The department's recording is posted on the Sunshine Portal and is in the "
-                 "register, but no transcript of it is held, so what was said at the hearing, and "
-                 "whether the department announced revisions there, is not stated on this site. The department's written response to the "
-                 "comments on 7.35.3 NMAC, dated November 9, is held; it proposes revisions and "
-                 "is not adopted text",
-        "at_event": "No transcript or hearing officer's report of the hearing is held on this "
-                    "site; the department's recording is posted on the Sunshine Portal.",
-        "events": ["e-2026-10-02"],
-    },
-    {
         "id": "gap-minutes",
         "name": "Official minutes, any meeting",
         "means": "Nothing on this site is official minutes. One consequence: the mover of the "
@@ -457,6 +533,87 @@ GAPS = [
 
 EVENTS = [
     {
+        "id": "e-2026-11-19",
+        "date": "2026-11-19",
+        "kind": "document",
+        "what": "<b>The Secretary of Health adopted 7.35.3 NMAC and the amendments to 7.35.2.7, "
+                ".10, and .24 NMAC</b>, each \"as revised in response to public comments\", by a "
+                "Statement of Reasons in the name of Cabinet Secretary Gina DeBlassie whose "
+                "handwritten date reads November 19, 2026. The Statement adopts the reasoning of the "
+                "November 9 response and the hearing officer's recommendations (findings 11, 13, "
+                "and 16, pp. 3 to 4). Both texts are effective December 8, 2026, 7.35.3.5, p. 1. "
+                "The department posted the adopted texts, the Statement, the hearing officer's "
+                "report, and his transmittal letter on its rules page; they were held from it on "
+                "November 30, 2026. As of that day the adopted texts do not appear in the New Mexico "
+                "Register through Volume XXXVII, Issue 22, November 17, 2026; the Register's 2026 "
+                "schedule sets Issue 23 for December 8. The rule page and the content pages of this "
+                "site still state the August 25 text. Every difference is in "
+                "analysis/2026-12-08-adopted-7.35.3-delta.md, and the adopted text against the "
+                "November 9 response in analysis/2026-12-08-response-commitments-vs-adopted.md.",
+        "changed": [
+            ("<b>The certifying clinician.</b> Removed from the rule and from the 7.35.2.7 "
+             "definitions, with its controlled substance number, its module, its continuing "
+             "education, and the in-person examination. The patient's practitioner submits the "
+             "enrollment, 7.35.3.8, p. 1.",
+             "rule.html#s8", "7.35.3.8"),
+            ("<b>Screening and referral.</b> Before certifying a patient the practitioner uses the "
+             "department screening tool, which must list 17 conditions, treatments, devices, and "
+             "histories, and refers the patient to a medical provider where it indicates risk or "
+             "the patient has not seen one in 12 months, 7.35.3.8 (B)(7) and (F), pp. 2 to 3. The "
+             "November 9 response listed twelve.",
+             "rule.html#s8", "7.35.3.8"),
+            ("<b>Enrollment.</b> The department decides within 10 business days, 7.35.3.8 (C), p. 2.",
+             "rule.html#s8", "7.35.3.8"),
+            ("<b>Practitioner licenses.</b> A list of qualifying licenses, ending \"psychiatric nurse "
+             "practitioner, or an advanced practice nurse practitioner with certification to "
+             "conduct psychotherapy\", and a letter from a licensing body for any other, "
+             "7.35.3.9 (D)(1), p. 4.",
+             "eligibility.html", "Which licenses qualify"),
+            ("<b>The landlord statement.</b> Replaced by an attestation that the applicant is aware "
+             "of the legal risks concerning the property, 7.35.3.11 (A)(22)(b), p. 6, and (B)(10), "
+             "p. 7.",
+             "rule.html#s11", "7.35.3.11"),
+            ("<b>Records.</b> Healing center and educational program record retention plans must "
+             "require five years, 7.35.3.11 (A)(11), p. 6, and 7.35.3.12 (A)(9), p. 7. No five-year "
+             "requirement for practitioners or facilitators appears, though the November 9 "
+             "response proposed one.",
+             "rule.html#s11", "7.35.3.11"),
+            ("<b>Training.</b> \"suicidality response\" is added to the therapy module; the "
+             "social, cultural, and historical topic and the SERT topic move into it from the New "
+             "Mexico module, with the Native American wording unchanged, 7.35.3.18 (A) and (B)(1), "
+             "p. 12. The practicum hours are unchanged.",
+             "hours.html", "The training hours"),
+            ("<b>The reciprocity practicum.</b> Two individual sessions and one group session, "
+             "7.35.3.10 (D)(1), p. 5.",
+             "deferred.html", "What a practicum change touches"),
+            ("<b>Healing centers.</b> No person entering may possess firearms or other weapons, "
+             "7.35.3.20 (B), p. 14. Staffing: one practitioner for every nine patients and one "
+             "additional practitioner, facilitator, or qualified student for every three, "
+             "7.35.3.20 (H)(5), p. 15.",
+             "rule.html#s20", "7.35.3.20"),
+            ("<b>Appeals.</b> The appellant bears the burden only on the denial of an initial "
+             "application; in all other cases the department bears it, 7.35.3.27 (L), p. 19.",
+             "rule.html#s27", "7.35.3.27"),
+        ],
+        "attached": ["rules-7.35.3-adopted-2026-12-08-approved",
+                     "rules-7.35.2-amendments-adopted-2026-12-08-approved",
+                     "rules-7.35.3-statement-of-reasons-2026-11-19"],
+    },
+    {
+        "id": "e-2026-11-13",
+        "date": "2026-11-13",
+        "kind": "filing",
+        "what": "<b>The hearing officer, Craig T. Erickson, reported to the Secretary</b>, "
+                "recommending adoption of 7.35.3 NMAC as published, Exhibit 1, as revised by the "
+                "department's November 9 response, Exhibit 9, and of the amendments to 7.35.2.7, "
+                ".10, and .24 NMAC except the definition of certifying clinician. The report counts "
+                "approximately 30 comments at the hearing and 80 written comments, p. 65. He sent "
+                "the report and the official file of the hearing to the Secretary by letter the "
+                "same day.",
+        "attached": ["rules-7.35.3-hearing-officer-report-2026-11-13",
+                     "rules-7.35.3-transmittal-letter-2026-11-13"],
+    },
+    {
         "id": "e-2026-11-09",
         "date": "2026-11-09",
         "kind": "filing",
@@ -464,8 +621,8 @@ EVENTS = [
                 "substantive proposals in the public comments on 7.35.3 NMAC</b>, addressed to "
                 "the hearing officer, organized in eleven topics, stating the revisions the "
                 "department proposes to the text heard October 2 and the proposals it declines. "
-                "The revisions are proposed, not adopted; the text in force on this site remains "
-                "the August 25 publication. The response does not address the proposed "
+                "The revisions were proposed here and adopted, with differences, on "
+                "<a href=\"#e-2026-11-19\">November 19</a>. The response does not address the proposed "
                 "amendments to 7.35.2 NMAC. What the comments asked for, beside the response, is "
                 "on <a href=\"comments.html\">Comments and the response</a>.",
         "changed": [
@@ -537,9 +694,8 @@ EVENTS = [
                 "Harold Runnels Building auditorium, Santa Fe</b>, in person, by video "
                 "conference, and by telephone, after a first setting of August 28 was set aside "
                 "with the July 23 publication. Fixed by the <a href=\"#doc-hearing-notice-2026-08-25\">notice published "
-                "August 25</a>; written comment was due by the close of the hearing. The department's recording is posted on the Sunshine Portal; no transcript or hearing officer's report has been posted, and no adopted text appears in the New Mexico Register through Volume XXXVII, Issue 20, October 20, 2026. The department's written response to the comments on 7.35.3 NMAC followed on <a href=\"#e-2026-11-09\">November 9</a>.",
+                "August 25</a>; written comment was due by the close of the hearing. The department's recording is posted on the Sunshine Portal; no transcript by the department is posted. The department's written response to the comments on 7.35.3 NMAC followed on <a href=\"#e-2026-11-09\">November 9</a>, the hearing officer's report on <a href=\"#e-2026-11-13\">November 13</a>, and the adoption on <a href=\"#e-2026-11-19\">November 19</a>.",
         "attached": ["recording-2026-10-02-hearing"],
-        "absent": ["gap-hearing-2026-10-02"],
     },
     {
         "id": "e-2026-10-01",

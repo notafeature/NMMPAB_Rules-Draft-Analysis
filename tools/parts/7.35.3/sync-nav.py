@@ -32,19 +32,24 @@ MENU_DOCUMENTS = [
         "sub": "The register: what each one is and whether it is current",
     },
     {
-        "href": "/documents/rules-draft-2026-08-25-published.pdf",
-        "label": "Revised proposed rule &middot; August 25",
-        "sub": "The current proposed rule, 7.35.3.1 through .28",
+        "href": "/documents/rules-7.35.3-adopted-2026-12-08-approved.pdf",
+        "label": "The adopted rule &middot; effective December 8",
+        "sub": "7.35.3 NMAC as approved, 7.35.3.1 through .28",
     },
     {
-        "href": "/documents/rules-7.35.2-amendments-2026-08-25-published.pdf",
-        "label": "7.35.2 amendments &middot; August 25",
-        "sub": "The definitions, producer sales, and transportation",
+        "href": "/documents/rules-7.35.2-amendments-adopted-2026-12-08-approved.pdf",
+        "label": "7.35.2 amendment &middot; effective December 8",
+        "sub": "The definitions 7.35.3.7 imports, as adopted",
     },
     {
-        "href": "/documents/rules-7.35.3-response-to-comments-2026-11-09.pdf",
-        "label": "Response to comments &middot; November 9",
-        "sub": "The revisions the department proposes to the text heard October 2",
+        "href": "/documents/rules-7.35.3-statement-of-reasons-2026-11-19.pdf",
+        "label": "Statement of Reasons &middot; November 19",
+        "sub": "The Secretary's findings adopting both texts",
+    },
+    {
+        "href": "/documents/rules-7.35.3-hearing-officer-report-2026-11-13.pdf",
+        "label": "Hearing officer's report &middot; November 13",
+        "sub": "The recommendation the Secretary adopted",
     },
 ]
 

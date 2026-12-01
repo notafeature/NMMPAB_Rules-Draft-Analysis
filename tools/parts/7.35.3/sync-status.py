@@ -22,6 +22,11 @@ DATES = {
     "binder":    "2026-10-01",   # the department's exhibit binder for the hearing
     "hearing4":  "2026-11-20",   # the rule hearing on 7.35.4 and a further 7.35.2.7 amendment
     "response":  "2026-11-09",   # the department's written response to the comments on 7.35.3
+    "report":    "2026-11-13",   # the hearing officer's report to the Secretary
+    "adopted":   "2026-11-19",   # the Statement of Reasons adopting 7.35.3 and the 7.35.2
+                                 # amendment, by its handwritten date
+    "effective": "2026-12-08",   # both adopted texts take effect, 7.35.3.5 and the 7.35.2
+                                 # amendment's cover line
 }
 
 
@@ -37,53 +42,48 @@ DATES = {
 STATUS = [
     {
         "id": "text",
-        "state": "open",
-        "date": DATES["response"],
-        "summary": "The revised proposed rule published August 25 went to the October 2 rule "
-                   "hearing; on November 9 the department proposed revisions in its response "
-                   "to comments, and the rule is not adopted",
-        "stand": "The department published the revised proposed rule for 7.35.3 NMAC on "
-                 "August 25, with proposed amendments to 7.35.2 NMAC and the notice fixing "
-                 "the rule hearing for October 2, 9:00 AM, in the Harold Runnels Building "
-                 "auditorium in Santa Fe, in person, by video conference, and by telephone. "
-                 "The revised rule supersedes the set-aside July 23 publication and is "
-                 "typeset in full at <a href=\"rule.html\">The published rule</a>; what it "
-                 "changed is on <a href=\"changes.html\">Section by section</a>. Written "
-                 "comment was due by the close of the hearing. The department's exhibit binder, "
-                 "posted October 1, carries the rule in the words published August 25 and "
-                 "lists no anticipated revisions; the final binder, dated October 5 and posted "
-                 "on the Sunshine Portal, carries all 75 written comments. The department's recording of the hearing is posted on the Sunshine Portal; no transcript or hearing officer's report has been posted, and no adopted text appears in the New Mexico Register through October 20. "
-                 "On November 9 the department's office of general counsel responded in writing "
-                 "to the public comments, addressed to the hearing officer, and proposed "
-                 "revisions to the text heard October 2: among them, removing the certifying "
-                 "clinician and the in-person examination in favor of practitioner screening and "
-                 "referral, striking the landlord statement, and revising the staffing ratios. "
-                 "The revisions are proposed, not adopted. What the comments asked for, beside the response, is on <a href=\"comments.html\">Comments and the response</a>. The record is on "
-                 "<a href=\"record.html#e-2026-11-09\">Meetings and filings</a>.",
+        "state": "settled",
+        "date": DATES["adopted"],
+        "summary": "7.35.3 NMAC and the amendment to 7.35.2.7, .10, and .24 were adopted on "
+                   "November 19, 2026, effective December 8, 2026; the pages of this site still "
+                   "state the August 25 text",
+        "stand": "The Secretary of Health adopted 7.35.3 NMAC and the amendment to 7.35.2.7, "
+                 ".10, and .24 NMAC \"as revised in response to public comments\", by a Statement "
+                 "of Reasons dated November 19, 2026, adopting the hearing officer's November 13 "
+                 "recommendation and the reasoning of the department's November 9 response. Both "
+                 "texts are effective December 8, 2026, 7.35.3.5, p. 1. The department posted the "
+                 "<a href=\"/documents/rules-7.35.3-adopted-2026-12-08-approved.pdf\" "
+                 "target=\"_blank\" rel=\"noopener\">adopted rule</a> and the adopted amendment on "
+                 "its rules page; as of November 30, 2026 neither appears in the New Mexico "
+                 "Register, through Volume XXXVII, Issue 22. The adopted rule removes the "
+                 "certifying clinician and the in-person examination in favor of practitioner "
+                 "screening and referral, replaces the landlord statement with an attestation, "
+                 "and revises the staffing ratios; in places it departs from the November 9 "
+                 "response. <a href=\"rule.html\">The published rule</a> and the other pages of "
+                 "this site still state the August 25 text and have not been revised to the "
+                 "adopted rule. The record is on "
+                 "<a href=\"record.html#e-2026-11-19\">Meetings and filings</a>.",
     },
     {
         "id": "cs-number",
-        "state": "open",
-        "date": DATES["response"],
-        "summary": "The department proposes to remove the certifying clinician and its "
-                   "controlled-substance number; the August 25 text still carries both",
-        "stand": "The certifying clinician's controlled-substance number, kept July 17, "
-                 "sits inside the definition of certifying clinician in the amended "
-                 "7.35.2.7 as well as in the <a href=\"rule.html#s9\">application "
-                 "requirements</a> of the August 25 text. On November 9 the department "
-                 "proposed, in its response to comments, to remove the certifying clinician "
-                 "from the rule and stated that the provider who certifies a patient will not "
-                 "be required to hold a controlled-substances registration. The response does "
-                 "not address the definition in the proposed amendments to 7.35.2.7. The "
-                 "reciprocity deadlines, set to December 31, 2027 on July 9, stand unchanged.",
+        "state": "settled",
+        "date": DATES["adopted"],
+        "summary": "The adopted rule removes the certifying clinician and its controlled-substance "
+                   "number, and the adopted 7.35.2.7 does not define the role",
+        "stand": "The adopted rule removes the certifying clinician, its controlled-substance "
+                 "number, and its application requirements; the practitioner submits a patient's "
+                 "enrollment with \"professional licensure of the practitioner\", 7.35.3.8 (B)(3), "
+                 "p. 2. The adopted amendment to 7.35.2.7 does not define certifying clinician. "
+                 "The reciprocity deadlines, set to December 31, 2027 on July 9, stand unchanged in "
+                 "the adopted rule, 7.35.3.10 (D)(1), p. 5. The pages of this site that state the "
+                 "number as a requirement have not been revised.",
     },
     {
         "id": "hours",
-        "state": "open",
-        "date": DATES["republish"],
-        "summary": "The revised text doubles the therapy module to 65 didactic hours with 10 "
-                   "simulated patient hours and keeps the 100 and 120 practicum hours; the "
-                   "recommendation stands at its August 21 position",
+        "state": "settled",
+        "date": DATES["adopted"],
+        "summary": "The adopted rule keeps the 65 didactic hours, the 10 simulated patient "
+                   "hours, and the 100 and 120 practicum hours of the August 25 text",
         "stand": "The revised text answers the hours question the board sent to committee: "
                  "the therapy module doubles to 65 didactic hours, at least one third in "
                  "person, with 10 simulated patient hours, an 80-hour module total matching "
@@ -93,21 +93,26 @@ STATUS = [
                  "committee's recommendation stands at its "
                  "<a href=\"recommendation.html\">August 21 position</a>, and the two "
                  "positions can be compared on the <a href=\"hours.html\">working model of "
-                 "the hours</a>. Written comment was due by the close of the October 2 hearing.",
+                 "the hours</a>. The rule adopted November 19, effective December 8, keeps these "
+                 "hours, 7.35.3.18 (B), p. 12, and 7.35.3.19, pp. 13 to 14, and adds "
+                 "\"suicidality response\" to the didactic topics.",
     },
     {
         "id": "defects",
         "state": "defect",
         "date": DATES["republish"],
-        "summary": "Five defect notes across four sections, re-verified against the August 25 "
-                   "text; three practicum provisions flagged as not working as written",
+        "summary": "Five defect notes across four sections, verified against the August 25 "
+                   "text and not yet against the adopted rule",
         "stand": "The published text carries five defect notes across four sections, each "
                  "<a href=\"rule.html#s14\">at the provision it sits in</a>, re-verified "
                  "against the August 25 text. Three provisions a "
                  "practicum change reaches are flagged as not working as written on "
                  "<a href=\"deferred.html\">What a practicum change touches</a>. Two of those "
                  "three are among the five; the third, a conflict between the two waivers that "
-                 "set 40 contact hours, is analyzed there and carries no note in the rule.",
+                 "set 40 contact hours, is analyzed there and carries no note in the rule. The "
+                 "adopted rule makes both waivers read one group session, 7.35.3.10 (D)(1), p. 5, "
+                 "and 7.35.3.19 (H)(4)(b), p. 14; the notes have not been checked against the "
+                 "rest of the adopted text.",
     },
 ]
 
@@ -118,11 +123,8 @@ STATUS = [
 # stated but no notice fixes belongs in ANTICIPATED, under its own label.
 
 SCHEDULED = [
-    (DATES["hearing4"], "Rule hearing on the proposed 7.35.4 NMAC, Treatment Equity Fund, and a "
-                        "further proposed amendment to 7.35.2.7 NMAC, the definitions this Part "
-                        "imports, 9:00 AM, Harold Runnels Building auditorium, Santa Fe, and by "
-                        "video conference and telephone; fixed by the notice published October 20. "
-                        "<a href=\"/7.35.4/index.html\">Its pages</a>."),
+    (DATES["effective"], "7.35.3 NMAC and the amendment to 7.35.2.7, .10, and .24 NMAC take "
+                         "effect, as fixed by the adopted texts, 7.35.3.5, p. 1."),
 ]
 
 ANTICIPATED = []
@@ -135,8 +137,8 @@ STAGES = [
     ("Committee recommendation", "JAN – AUG 21", ""),
     ("First published text", "JUL 23 · SET ASIDE", ""),
     ("Revised rules", "PUBLISHED AUG 25", ""),
-    ("Rule hearing", "OCT 2", "here"),
-    ("Adopted rule", "NOT YET", "todo"),
+    ("Rule hearing", "OCT 2", ""),
+    ("Adopted rule", "NOV 19 · EFFECTIVE DEC 8", "here"),
 ]
 
 
@@ -146,11 +148,12 @@ STAGES = [
 
 LEGEND = [
     ("set", "Settled", "The published text of August 25 states it, and it was not changed "
-                       "on the record."),
-    ("open", "Open", "The published text of August 25 states it, and it is still moving: "
-                     "the didactic, practicum, mentoring, and supervisory hours carry the "
-                     "committee's August 21 recommendation beside the revised text, and "
-                     "the rule is not adopted."),
+                       "on the record before adoption. These tables have not yet been checked "
+                       "against the rule adopted November 19, effective December 8."),
+    ("open", "Open", "The published text of August 25 states it, and it was still moving "
+                     "before adoption: the didactic, practicum, mentoring, and supervisory hours "
+                     "carried the committee's August 21 recommendation beside the revised text. "
+                     "The adopted rule keeps the August 25 hours."),
 ]
 
 
@@ -161,7 +164,8 @@ def render_kicker():
     """The kicker line on the training-hours page."""
     return ('    <p class="kicker">7.35.3.17, .18, and .19 · '
             f'<b>revised text published {abbr_date(DATES["republish"])}</b> · '
-            f'rule hearing held {abbr_date(DATES["hearing"])}</p>')
+            f'rule hearing held {abbr_date(DATES["hearing"])} · '
+            f'<b>adopted {abbr_date(DATES["adopted"])}, effective {abbr_date(DATES["effective"])}</b></p>')
 
 
 def render_strip():
@@ -188,8 +192,9 @@ def render_strip():
         "proposed rule: the therapy module <b>doubled to 65 didactic hours</b> with 10 "
         "simulated patient hours, the practicum <b>unchanged at 100 and 120 hours</b> with "
         "a case-presentation evaluation added inside them. The rule hearing was "
-        f'<b>{short_date(DATES["hearing"])}</b>, fixed by notice; the rule is not adopted. '
-        "The figures below are "
+        f'<b>{short_date(DATES["hearing"])}</b>, fixed by notice. The rule was adopted on '
+        f'<b>{short_date(DATES["adopted"])}</b>, effective <b>{long_date(DATES["effective"])}</b>, '
+        "with the didactic and practicum hours <b>unchanged</b>. The figures below are "
         "from the August 25 published text. The current state of the rulemaking is on "
         '<a href="index.html">Where things stand</a>.</p>\n'
         "      </div>"

@@ -2,6 +2,14 @@
 tools/partlib.py; the tool holds the code, this file holds what is true of the Part."""
 
 CHANGED = {
+    "rules-7.35.2-amendments-adopted-2026-12-08-approved":
+        "The amendment to 7.35.2.7, .10, and .24 adopted by the Secretary of Health on November "
+        "19, 2026, effective December 8, 2026. It amends the rule adopted June 23, 2026, which "
+        "stands in its other twenty-four sections. It adopts the August 25 proposal except that "
+        "the certifying clinician is not defined and is struck from the definitions that named "
+        "it, as the hearing officer recommended on November 13. Not yet in the New Mexico "
+        "Register as of November 30, 2026; the rule page of this site still typesets the June 23 "
+        "text.",
     "rules-7.35.2-adopted-2026-06-23-published":
         "The adopted rule, published in the New Mexico Register on June 23, 2026 and in effect "
         "from that day: twenty-seven sections governing producer and laboratory permits, "
@@ -16,6 +24,7 @@ CHANGED = {
 # Per-page revision entries, newest first.
 REVISIONS = {
     "index": [
+        ("November 30, 2026", "The status surfaces state that the amendment to 7.35.2.7, .10, and .24 was adopted November 19, 2026, effective December 8, 2026, without the certifying clinician; the Scheduled column carries the effective date."),
         ("November 15, 2026", "The status surface states that the department's recording of the October 2 hearing is posted on the Sunshine Portal; no transcript or hearing officer's report is posted."),
         ("October 22, 2026", "The portal to comment states the October 2 hearing as past and the amendments as not adopted, and names the November 20 hearing on the further 7.35.2.7 amendment."),
         ("October 22, 2026", "The status surfaces carry the further amendment to 7.35.2.7 proposed October 20 with 7.35.4 NMAC, and the November 20 hearing on it."),
@@ -35,6 +44,7 @@ REVISIONS = {
         ("September 7, 2026", "Created: what the adopted rule requires of a psilocybin testing laboratory, from the accreditation the permit rests on through the five required tests, the additional services the rule allows, reporting, and discipline, each cited to its subsection and page."),
     ],
     "record": [
+        ("November 30, 2026", "The hearing officer's report of November 13, his transmittal letter, the Statement of Reasons of November 19, and the adopted amendment are registered with two events; the August 25 proposed amendments are restated as superseded, and the hearing gap is closed."),
         ("November 15, 2026", "The department's recording of the October 2 hearing, found posted on the Sunshine Portal, is registered and attached to the hearing; the hearing gap counts the missing transcript, hearing officer's report, and response on the 7.35.2 amendments."),
         ("October 22, 2026", "The October 1 exhibit binder is registered with its own event; the October 2 hearing is restated as past and named in the gaps register."),
         ("October 22, 2026", "The October 20 proposed amendment to 7.35.2.7 is registered, with its event."),
