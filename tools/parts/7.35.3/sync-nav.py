@@ -7,7 +7,7 @@ tools/partlib.py; the tool holds the code, this file holds what is true of the P
 # this tool.
 NAMES = {
     "index": "Where things stand",
-    "rule": "The published rule",
+    "rule": "The adopted rule",
     "record": "Meetings and filings",
     "hours": "The training hours",
     "recommendation": "The committee recommendation",
