@@ -180,7 +180,7 @@ def body_of(title):
 
 def date_of(title):
     """The meeting date a title states, as YYYY-MM-DD, or None."""
-    for m in re.finditer(r"(?<![A-Za-z])([A-Za-z]{3,9})\.?,? (\d{1,2}),? ?(\d{4})\b", title):
+    for m in re.finditer(r"(?<![A-Za-z])([A-Za-z]{3,9})\.?,? (\d{1,2})(?:st|nd|rd|th)?,? ?(\d{4})\b", title):
         month = [n for name, n in MONTHS.items() if name.startswith(m.group(1).lower())]
         if len(month) == 1:
             return "%04d-%02d-%02d" % (int(m.group(3)), month[0], int(m.group(2)))

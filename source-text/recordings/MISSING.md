@@ -17,6 +17,7 @@ None.
 - 2026-06-23, eacc, Medical Psilocybin:  Equity, Access and Cultural Considerations Committee Meeting on June 23, 2026, `U235JMJBhmw`, https://www.youtube.com/watch?v=U235JMJBhmw
 - 2026-08-21, tae, Medical Psilocybin: Training and Education Committee Meeting on August 21, 2026, `Wwpm3mb-6TA`, https://www.youtube.com/watch?v=Wwpm3mb-6TA
 - 2026-09-11, board, Medical Psilocybin: Advisory Board Meeting on September 11, 2026, `HYyUImvtYGQ`, https://www.youtube.com/watch?v=HYyUImvtYGQ
+- 2026-10-02, hearing, Medical Psilocybin: Rules Hearing - October 2nd, 2026, `9kY3Qy0vLCM`, https://www.youtube.com/watch?v=9kY3Qy0vLCM
 - 2026-10-16, raci, Medical Psilocybin: Research & Continuous Improvement Committee Meeting on October 16, 2026, `iul4FTTrQC0`, https://www.youtube.com/watch?v=iul4FTTrQC0
 - 2026-10-30, board, Medical Psilocybin: Advisory Board Meeting - October 30, 2026, `Op_vqDDU4_w`, https://www.youtube.com/watch?v=Op_vqDDU4_w
 
