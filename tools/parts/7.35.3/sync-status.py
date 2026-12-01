@@ -45,8 +45,7 @@ STATUS = [
         "state": "settled",
         "date": DATES["adopted"],
         "summary": "7.35.3 NMAC and the amendment to 7.35.2.7, .10, and .24 were adopted on "
-                   "November 19, 2026, effective December 8, 2026; the pages of this site still "
-                   "state the August 25 text",
+                   "November 19, 2026, effective December 8, 2026",
         "stand": "The Secretary of Health adopted 7.35.3 NMAC and the amendment to 7.35.2.7, "
                  ".10, and .24 NMAC \"as revised in response to public comments\", by a Statement "
                  "of Reasons dated November 19, 2026, adopting the hearing officer's November 13 "
@@ -59,9 +58,9 @@ STATUS = [
                  "certifying clinician and the in-person examination in favor of practitioner "
                  "screening and referral, replaces the landlord statement with an attestation, "
                  "and revises the staffing ratios; in places it departs from the November 9 "
-                 "response. <a href=\"rule.html\">The published rule</a> and the other pages of "
-                 "this site still state the August 25 text and have not been revised to the "
-                 "adopted rule. The record is on "
+                 "response. <a href=\"rule.html\">The adopted rule</a> is on this site in full, "
+                 "with the routes to each certification and the license tables read from it. "
+                 "The record is on "
                  "<a href=\"record.html#e-2026-11-19\">Meetings and filings</a>.",
     },
     {
@@ -75,8 +74,9 @@ STATUS = [
                  "enrollment with \"professional licensure of the practitioner\", 7.35.3.8 (B)(3), "
                  "p. 2. The adopted amendment to 7.35.2.7 does not define certifying clinician. "
                  "The reciprocity deadlines, set to December 31, 2027 on July 9, stand unchanged in "
-                 "the adopted rule, 7.35.3.10 (D)(1), p. 5. The pages of this site that state the "
-                 "number as a requirement have not been revised.",
+                 "the adopted rule, 7.35.3.10 (D)(1), p. 5. The account of the requirement before "
+                 "its removal is on <a href=\"cs-number.html\">the controlled-substance number "
+                 "page</a>.",
     },
     {
         "id": "hours",
@@ -99,20 +99,20 @@ STATUS = [
     },
     {
         "id": "defects",
-        "state": "defect",
-        "date": DATES["republish"],
-        "summary": "Five defect notes across four sections, verified against the August 25 "
-                   "text and not yet against the adopted rule",
-        "stand": "The published text carries five defect notes across four sections, each "
-                 "<a href=\"rule.html#s14\">at the provision it sits in</a>, re-verified "
-                 "against the August 25 text. Three provisions a "
-                 "practicum change reaches are flagged as not working as written on "
-                 "<a href=\"deferred.html\">What a practicum change touches</a>. Two of those "
-                 "three are among the five; the third, a conflict between the two waivers that "
-                 "set 40 contact hours, is analyzed there and carries no note in the rule. The "
-                 "adopted rule makes both waivers read one group session, 7.35.3.10 (D)(1), p. 5, "
-                 "and 7.35.3.19 (H)(4)(b), p. 14; the notes have not been checked against the "
-                 "rest of the adopted text.",
+        "state": "open",
+        "date": DATES["adopted"],
+        "summary": "Two points the adopted rule leaves unstated at 7.35.3.14: authority for "
+                   "practicum students, and the registration of healing center owners and "
+                   "employees",
+        "stand": "The adopted rule authorizes practitioners, facilitators, and registered healing "
+                 "center owners and employees to possess and provide medical psilocybin, and "
+                 "names no authority for a practicum student, although 7.35.3.20 (H)(5), p. 15, "
+                 "counts a qualified student toward staffing. It conditions owner and employee "
+                 "authority on registration \"with the department\" and creates no such "
+                 "registration. Both are noted, with the question for the department, "
+                 "<a href=\"rule.html#s14\">at 7.35.3.14</a>, p. 9. The analysis of these "
+                 "provisions against the August 25 text is on "
+                 "<a href=\"deferred.html\">What a practicum change touches</a>.",
     },
 ]
 
@@ -147,13 +147,10 @@ STAGES = [
 # verdict vocabulary of the tables and stays with the page.
 
 LEGEND = [
-    ("set", "Settled", "The published text of August 25 states it, and it was not changed "
-                       "on the record before adoption. These tables have not yet been checked "
-                       "against the rule adopted November 19, effective December 8."),
-    ("open", "Open", "The published text of August 25 states it, and it was still moving "
-                     "before adoption: the didactic, practicum, mentoring, and supervisory hours "
-                     "carried the committee's August 21 recommendation beside the revised text. "
-                     "The adopted rule keeps the August 25 hours."),
+    ("set", "Required", "The adopted rule, effective December 8, 2026, states it, cited to "
+                        "subsection and page."),
+    ("open", "Ask the department", "The adopted rule leaves it unstated. The cell or the note "
+                                   "beneath the table names the question."),
 ]
 
 
