@@ -76,7 +76,41 @@ def read_sections():
         body = re.sub(r"===== PAGE \d+ =====", "", body)
         sections.append({"n": n, "title": title, "page": page_of(start), "body": body,
                          "misprint": misprint})
+    # A Part whose adopted rule has since been amended names the amending document
+    # in its data (AMENDED_SOURCE, AMENDED_DOC, AMENDED_SECTIONS). Each amended
+    # section's body is then taken verbatim from the amendment, in its
+    # strike-and-add notation, and the page links both documents.
+    if globals().get("AMENDED_SECTIONS"):
+        amended = read_amended()
+        for s in sections:
+            if s["n"] in amended:
+                a = amended[s["n"]]
+                s.update({"orig_page": s["page"], "page": a["page"], "body": a["body"],
+                          "amended": True})
     return sections
+
+
+def read_amended():
+    """The sections an amendment restates, each with the amendment PDF page it starts on."""
+    raw = open(AMENDED_SOURCE).read()
+    pages = [(m.start(), int(m.group(1))) for m in re.finditer(r"===== PAGE (\d+) =====", raw)]
+    def page_of(i):
+        p = 1
+        for start, n in pages:
+            if start <= i: p = n
+            else: break
+        return p
+    heads = [(m.start(), m.end(), int(m.group(1))) for m in
+             re.finditer(rf"(?m)^{re.escape(PART)}\.(\d+)\s+(?!NMAC)[A-Z][^a-z\n]*?:", raw)]
+    out = {}
+    for i, (start, bodystart, n) in enumerate(heads):
+        end = heads[i + 1][0] if i + 1 < len(heads) else len(raw)
+        out[n] = {"page": page_of(start),
+                  "body": re.sub(r"===== PAGE \d+ =====", "", raw[bodystart:end])}
+    missing = [n for n in AMENDED_SECTIONS if n not in out]
+    if missing:
+        raise SystemExit(f"amended sections {missing} not found in {AMENDED_SOURCE}")
+    return {n: out[n] for n in AMENDED_SECTIONS}
 
 def read_definitions():
     """The program-side definitions from the amendments extraction, verbatim,
@@ -159,8 +193,12 @@ def render_defs_section():
 </section>"""
 
 
-def render_body(body):
-    """Split on subsection letters at line starts; collapse whitespace inside."""
+def render_body(body, struck=False):
+    """Split on subsection letters at line starts; collapse whitespace inside.
+
+    With struck=True the body is in strike-and-add notation: bracketed text is
+    struck and is shown struck through, brackets kept. A bracketed [RESERVED]
+    that is the whole of its subsection is the rule's own text, not a strike."""
     lines = body.split("\n")
     paras, cur = [], []
     for ln in lines:
@@ -175,9 +213,23 @@ def render_body(body):
         if not p: continue
         p = html.escape(p)
         p = re.sub(r"^([A-Z]\.)\s", r"<b>\1</b> ", p)
+        if struck:
+            p = re.sub(r"\[(?!7\.35\.\d+\.\d+ NMAC)(?!RESERVED\]\s*(?:$|\[7\.35\.))([^\]]*)\]",
+                       r"<s class='struck'>[\1]</s>", p)
         p = re.sub(r"\[(7\.35\.\d+\.\d+ NMAC[^\]]*)\]", r"<span class='hist'>[\1]</span>", p)
         out.append(f"<p>{p}</p>")
     return "\n".join(out)
+
+
+def pdflinks(s):
+    """The section's PDF link; an amended section links the amendment and the text it amended."""
+    if s.get("amended"):
+        return (f'<a class="pdf" href="{AMENDED_DOC}#page={s["page"]}" target="_blank" rel="noopener" '
+                f'data-cite="{AMENDED_CITE}, page {s["page"]}">Amendment p. {s["page"]}</a>'
+                f'<a class="pdf" href="{DOC}#page={s["orig_page"]}" target="_blank" rel="noopener" '
+                f'data-cite="{CITE}, {DOCDATE}, page {s["orig_page"]}">{DOCDATE} p. {s["orig_page"]}</a>')
+    return (f'<a class="pdf" href="{DOC}#page={s["page"]}" target="_blank" rel="noopener" '
+            f'data-cite="{CITE}, {DOCDATE}, page {s["page"]}">PDF p. {s["page"]}</a>')
 
 
 def main():
@@ -209,8 +261,8 @@ def main():
         body.append(f"""
 <section class="rsec" id="s{n}">
   <div class="rhead"><span class="rnum">{PART}.{n}</span><h2 class="rtitle">{title.title()}</h2>
-  <a class="pdf" href="{DOC}#page={page}" target="_blank" rel="noopener" data-cite="{CITE}, {DOCDATE}, page {page}">PDF p. {page}</a></div>
-  <div class="verbatim">{render_body(s['body'])}</div>
+  {pdflinks(s)}</div>
+  <div class="verbatim">{render_body(s['body'], s.get('amended', False))}</div>
   {notehtml}
 </section>""")
 
@@ -252,7 +304,7 @@ a.pdf:hover{{color:var(--blue)}}
 .defhead{{display:flex;gap:12px;align-items:baseline}}
 .dterm{{font:650 14px var(--sans);color:var(--ink);flex:1}}
 .deftext{{font-size:14px;color:var(--ink2);line-height:1.6;margin:5px 0 0;max-width:74ch}}
-.deftext s,.defslede s{{color:var(--faint)}}
+.deftext s,.defslede s,s.struck{{color:var(--faint)}}
 @media(max-width:760px){{.toclist{{grid-template-columns:1fr}}}}
 </style>
 <noscript><style>.tnav{{display:flex}}</style></noscript>
@@ -270,7 +322,7 @@ a.pdf:hover{{color:var(--blue)}}
     <p class="kicker">{KICKER}</p>
     <h1>{name}</h1>
     <p class="lede">{LEDE}</p>
-    <p class="stamp">Text from the official PDF published {DOCDATE}. Regenerated by tools/build-rule-page.py.</p>
+    <p class="stamp">{STAMP}</p>
   </div>
   <div class="toclist">
   {"".join(toc)}

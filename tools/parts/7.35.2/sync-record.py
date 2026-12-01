@@ -24,8 +24,8 @@ DOCUMENTS = [
                  "analysis/2026-12-08-adopted-7.35.2-delta.md. Posted on the department's rules "
                  "page as \"7.35.2 NMAC Approved Amendment\" and held from it on November 30, 2026. "
                  "As of that day it does not appear in the New Mexico Register through Volume "
-                 "XXXVII, Issue 22. The rule page of this site still typesets the June 23 text "
-                 "with the August 25 proposals noted at each section",
+                 "XXXVII, Issue 22; Issue 23 is scheduled for December 8, 2026. The rule page of "
+                 "this site typesets Sections 7, 10, and 24 from it",
     },
     {
         "slug": "rules-7.35.3-statement-of-reasons-2026-11-19",
@@ -312,8 +312,8 @@ EVENTS = [
                 "effective December 8, 2026. The department posted it on its rules page, where it "
                 "was held on November 30, 2026; as of that day it does not appear in the New Mexico "
                 "Register through Volume XXXVII, Issue 22, November 17, 2026, and the Register's "
-                "2026 schedule sets Issue 23 for December 8. The rule page of this site still "
-                "typesets the June 23 text. The comparison with the August 25 proposal is "
+                "2026 schedule sets Issue 23 for December 8. The rule page of this site typesets "
+                "the three sections from it. The comparison with the August 25 proposal is "
                 "analysis/2026-12-08-adopted-7.35.2-delta.md.",
         "changed": [
             ("<b>Definitions.</b> Adopted as proposed August 25 except that \"Certifying "
