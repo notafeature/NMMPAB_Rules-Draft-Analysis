@@ -546,8 +546,9 @@ EVENTS = [
                 "report, and his transmittal letter on its rules page; they were held from it on "
                 "November 30, 2026. As of that day the adopted texts do not appear in the New Mexico "
                 "Register through Volume XXXVII, Issue 22, November 17, 2026; the Register's 2026 "
-                "schedule sets Issue 23 for December 8. The rule page and the content pages of this "
-                "site still state the August 25 text. Every difference is in "
+                "schedule sets Issue 23 for December 8. On that day the rule page and the content pages "
+                "of this site stated the August 25 text; they were revised to the adopted text on "
+                "December 1, 2026. Every difference is in "
                 "analysis/2026-12-08-adopted-7.35.3-delta.md, and the adopted text against the "
                 "November 9 response in analysis/2026-12-08-response-commitments-vs-adopted.md.",
         "changed": [
