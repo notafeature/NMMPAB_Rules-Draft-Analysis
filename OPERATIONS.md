@@ -118,6 +118,16 @@ The hub answers only once the apex redirect rule (1.1) is disabled.
 | Deploy | `python3 tools/build.py && npx wrangler@4 deploy --config ./wrangler.jsonc` from that repository |
 | Counter | **not counted**, decided September 11, 2026 and recorded in that repository's README (4.1 step 3, the written alternative); no beacon, not in `ALLOWED_ORIGINS` |
 
+### 1.4d New Mexico front door: the `medical-psilocybin-nm` Worker
+
+| Item | Value |
+|---|---|
+| Repository | `github.com/notafeature/nm.medical-psilocybin.org`, private, created December 5, 2026; local clone `~/Projects/Medical-Psilocybin/nm.medical-psilocybin.org/` |
+| Hosting | a Worker with static assets, name `medical-psilocybin-nm`, custom domain `nm.medical-psilocybin.org` created by Wrangler; deployed December 4, 2026 |
+| Content | one page under `public/`, with its fonts beside it; every status on the page comes from `data/status.json` through `tools/build.py`; the page is marked as a preview and carries `noindex` until the mark is removed |
+| Deploy | `python3 tools/build.py && npx wrangler@4 deploy --config ./wrangler.jsonc` from that repository |
+| Counter | carries the beacon; in `ALLOWED_ORIGINS` since December 5, 2026 |
+
 ### 1.5 The input form (withdrawn)
 
 Withdrawn October 22, 2026. No page under `docs/` carries a form or links Formspree, and the
